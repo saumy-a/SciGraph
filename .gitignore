@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Environment variables / secrets
+.env
+
+# Raw downloaded data
+data/raw/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
