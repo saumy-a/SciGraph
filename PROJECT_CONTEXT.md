@@ -362,11 +362,11 @@ class Extraction(BaseModel):
 
 Update this as work progresses.
 
-- [ ] Topic finalized: `________`
+- [x] Topic finalized: `Retrieval-Augmented Generation (RAG) in cs.CL, cs.IR, cs.AI, cs.LG`
 - [ ] Repo created and structured
 - [ ] Neo4j running (Docker/AuraDB)
-- [ ] arXiv collection script working
-- [ ] 2,000+ abstracts collected
+- [x] arXiv collection script working
+- [x] 2,000+ abstracts collected (3,471 abstracts in `data/raw/papers.json`)
 - [ ] 20 abstracts hand-labeled
 - [ ] SciSpaCy baseline implemented
 - [ ] LLM extractor implemented (with caching)
