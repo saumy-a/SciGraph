@@ -1,0 +1,120 @@
+paper_id,entity_text,entity_type
+2005.11401v4,RAG,Method
+2005.11401v4,knowledge-intensive NLP tasks,Task
+2005.11401v4,open domain QA,Task
+2005.11401v4,language generation,Task
+2005.11401v4,Wikipedia,Dataset
+2102.04643v1,Retrieval Augmented Generation,Method
+2102.04643v1,Dense Knowledge Retrieval,Method
+2102.04643v1,task-oriented dialog,Task
+2102.04643v1,DSTC 9,Dataset
+2102.04643v1,R@1,Metric
+2204.03985v2,retrieval augmented generation,Method
+2204.03985v2,knowledge-intensive language tasks,Task
+2204.03985v2,slot filling,Task
+2204.03985v2,open domain question answering,Task
+2204.03985v2,dialogue,Task
+2204.03985v2,fact-checking,Task
+2204.03985v2,accuracy,Metric
+2305.15344v1,AS2,Method
+2305.15344v1,GenQA,Method
+2305.15344v1,GAVA,Method
+2305.15344v1,sentence-level extractive QA,Task
+2305.15344v1,answering accuracy,Metric
+2403.04317v2,MAC,Method
+2403.04317v2,amortization-based meta-learning,Method
+2403.04317v2,RAGs,Method
+2403.04317v2,online learning,Task
+2403.04317v2,online adaptation,Task
+2506.17644v1,CTFAgent,Method
+2506.17644v1,RAG,Method
+2506.17644v1,Environmental Augmentation,Method
+2506.17644v1,CTF challenge solving,Task
+2506.17644v1,CTF problem-solving,Task
+2506.17644v1,CTFKnow,Dataset
+2611.39967v1,ViBES,Method
+2611.39967v1,ViBES-Lens,Method
+2611.39967v1,one-shot RAG,Method
+2611.39967v1,evidence-grounded reasoning,Task
+2611.39967v1,MC-Search,Dataset
+2611.39967v1,WebQA,Dataset
+2611.39967v1,SAGE,Dataset
+2611.39967v1,answer accuracy,Metric
+2611.39967v1,gold-evidence recall,Metric
+2611.39967v1,AUROC,Metric
+2104.08610v1,RAG,Method
+2104.08610v1,KGI0,Method
+2104.08610v1,slot filling,Task
+2104.08610v1,automatic knowledge base population,Task
+2104.08610v1,KILT,Dataset
+2104.08610v1,T-REx,Dataset
+2104.08610v1,zsRE,Dataset
+2210.04873v2,CORE,Method
+2210.04873v2,CDA,Method
+2210.04873v2,natural language inference,Task
+2210.04873v2,sentiment analysis,Task
+2311.04177v1,RAG,Method
+2311.04177v1,ARM-RAG,Method
+2311.04177v1,grade-school math problems,Task
+2501.14733v1,HyCE,Method
+2501.14733v1,RAG,Method
+2508.05660v1,GraphRAG,Method
+2508.05660v1,VectorRAG,Method
+2508.05660v1,all-MiniLM-L6-v2,Method
+2508.05660v1,Llama-3.3-70B,Method
+2508.05660v1,DPO,Method
+2508.05660v1,Context Recall,Metric
+2508.05660v1,Context Precision,Metric
+2508.05660v1,Faithfulness,Metric
+2508.05660v1,Precision,Metric
+2508.05660v1,Answer Relevance,Metric
+2612.01132v1,CARE,Method
+2612.01132v1,Question Answering,Task
+2112.08688v2,Retrieval-augmented generation,Method
+2112.08688v2,evidentiality-guided generator,Method
+2112.08688v2,silver evidentiality mining,Method
+2112.08688v2,knowledge-intensive NLP tasks,Task
+2112.08688v2,open question answering,Task
+2112.08688v2,fact verification,Task
+2112.08688v2,FaVIQ-Ambig,Dataset
+2209.14290v1,FiD-Light,Method
+2209.14290v1,FiD,Method
+2209.14290v1,text generation,Task
+2209.14290v1,provenance retrieval,Task
+2209.14290v1,knowledge intensive tasks,Task
+2209.14290v1,KILT,Dataset
+2209.14290v1,query latency,Metric
+2209.14290v1,top-ranked provenance precision,Metric
+2310.09089v2,SFT,Method
+2310.09089v2,DCPT,Method
+2310.09089v2,DPO,Method
+2310.09089v2,Qilin-Med,Method
+2310.09089v2,Baichuan-7B,Method
+2310.09089v2,RAG,Method
+2310.09089v2,Qilin-Med-RAG,Method
+2310.09089v2,medical question answering,Task
+2310.09089v2,ChiMed,Dataset
+2310.09089v2,CMExam,Dataset
+2310.09089v2,Huatuo-26M,Dataset
+2310.09089v2,accuracy,Metric
+2310.09089v2,BLEU-1,Metric
+2310.09089v2,ROUGE-1,Metric
+2406.11460v1,RAG,Method
+2406.11460v1,TRACE,Method
+2406.11460v1,question answering,Task
+2406.11460v1,multi-hop reasoning,Task
+2505.17447v1,OpenAI-o1,Method
+2505.17447v1,DeepSeek-R1,Method
+2505.17447v1,RAG,Method
+2505.17447v1,LeTS,Method
+2611.41053v1,RAG,Method
+2611.41053v1,ESG KPI extraction,Task
+2611.41053v1,response-level completeness,Metric
+2611.41053v1,field-level completeness,Metric
+2611.41053v1,disclosure-conditional completeness,Metric
+2611.41053v1,output completeness,Metric
+2611.41053v1,factual accuracy,Metric
+2109.07263v2,FloNet,Method
+2109.07263v2,retrieval-augmented generation,Method
+2109.07263v2,task-oriented dialogs,Task
+2109.07263v2,FloDial,Dataset

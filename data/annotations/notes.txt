@@ -1,0 +1,57 @@
+# Annotation Notes & Edge Cases
+# Format: <paper_id> | <doubt / decision made>
+2204.03985v2 | "KGI" appears only in the title, not the abstract, so it was omitted.
+
+2204.03985v2 | "retrieval augmented generation" appears in lowercase ("retrieval augmented generation models"); labeled as Method for consistency with 2005.11401v4 and 2102.04643v1.
+
+2305.15344v1 | "(a la retrieval-augmented generation style)" was skipped as an analogy rather than a method used or compared against.
+
+2305.15344v1 | "AS2" was labeled as Method (used in "AS2 models" and outperformed by GenQA).
+
+2305.15344v1 | "two academic and one industrial dataset" is unnamed and skipped.
+
+2403.04317v2 | "MAC can be combined with and improve the performance of popular alternatives such as retrieval augmented generations (RAGs)" -> skipped IMPROVES because "combined with and improve" describes augmentation rather than head-to-head outperforming.
+
+2506.17644v1 | "picoCTF2024" was labeled as Dataset (consistent with "DSTC 9" in 2102.04643v1).
+
+2506.17644v1 | Did not add (CTFAgent, EVALUATED_ON, CTFKnow) because CTFKnow was used to measure LLMs, while CTFAgent was evaluated on "two popular CTF datasets" (unnamed) and picoCTF2024.
+
+2104.08610v1 | "DPR" appears only in the title, not the abstract, so it was omitted.
+
+2104.08610v1 | Did not add (KGI0, IMPROVES, RAG) because no explicit head-to-head comparison is stated in the abstract.
+
+2210.04873v2 | "CDA" (Counterfactual data augmentation) was labeled as Task ("creating diverse counterfactual perturbations for CDA"), though it can also be viewed as a technique.
+
+2210.04873v2 | "natural language inference and sentiment analysis benchmarks" has no named datasets; only the tasks were labeled.
+
+2311.04177v1 | No named dataset in the abstract ("grade-school math problems" only).
+
+2501.14733v1 | No standard NLP Task, Dataset, or Metric is explicitly named ("HPC tasks" and "evaluation metrics relevant for HPC tasks" are generic).
+
+2501.14733v1 | "HyCE" extends "RAG" rather than explicitly outperforming it, so no IMPROVES relation was added.
+
+2508.05660v1 | Evaluation is on unnamed "synthetic benchmarks" against an unnamed "baseline", so no relations were added.
+
+2508.05660v1 | "PubMed", "arXiv", and "Google Scholar APIs" were skipped as ingested data sources rather than evaluation datasets; "Neo4j", "FAISS", and "Cypher" were skipped as database/query tooling.
+
+2612.01132v1 | "retrieval-based and conflict-mitigation baselines" and "Question Answering (QA) benchmarks" are unnamed.
+
+2612.01132v1 | Added (CARE, USED_FOR, Question Answering) based on evaluating CARE across QA benchmarks.
+
+2112.08688v2 | "evidentiality-guided generator" is descriptive ("our new evidentiality-guided generator") rather than a proper name, but was included as Method so FaVIQ-Ambig has an explicit EVALUATED_ON link.
+
+2209.14290v1 | "FiD-Light with source pointing" was treated as a feature/variant of "FiD-Light" rather than a separate Method entity.
+
+2310.09089v2 | Included (Qilin-Med-RAG, IMPROVES, Qilin-Med) based on "further enhanced the model's performance" (42.8% vs. 40.0% on CMExam).
+
+2310.09089v2 | Did not add USED_FOR for "medical question answering" because that phrase only appears inside the description of the ChiMed dataset.
+
+2406.11460v1 | Included named sub-modules "KG Generator" and "Autoregressive Reasoning Chain Constructor" as Method; "three multi-hop QA datasets" is unnamed and skipped.
+
+2505.17447v1 | "OpenAI-o1" and "DeepSeek-R1" were skipped because they are background examples, not methods used or compared against.
+
+2505.17447v1 | "reasoning" was labeled as Task; "various RAG benchmarks" is unnamed.
+
+2611.41053v1 | "a multi-layer completeness framework" has no proper name and was skipped as Method; its three named completeness metrics and "factual accuracy" were labeled as Metric.
+
+2109.07263v2 | Skipped (FloNet, EVALUATED_ON, FloDial): while "unseen flowcharts" in the experiments sentence likely refers to FloDial, FloDial is not explicitly named as the evaluation dataset in that sentence.

@@ -150,8 +150,10 @@ SciSpaCy is installed separately (model wheel from the SciSpaCy releases page).
 
 ```
 scigraph/
-├── PROJECT_CONTEXT.md        # this file
 ├── README.md
+├── docs/
+│   ├── PROJECT_CONTEXT.md    # this file
+│   └── ANNOTATION_GUIDELINES.md
 ├── requirements.txt
 ├── .env.example              # API keys template (never commit .env)
 ├── docker-compose.yml        # Neo4j
@@ -367,7 +369,7 @@ Update this as work progresses.
 - [ ] Neo4j running (Docker/AuraDB)
 - [x] arXiv collection script working
 - [x] 2,000+ abstracts collected (3,471 abstracts in `data/raw/papers.json`)
-- [ ] 20 abstracts hand-labeled
+- [x] 20 abstracts hand-labeled (119 entities, 50 relations in `data/annotations/`)
 - [ ] SciSpaCy baseline implemented
 - [ ] LLM extractor implemented (with caching)
 - [ ] Entity resolution implemented

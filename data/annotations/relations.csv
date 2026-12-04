@@ -1,0 +1,51 @@
+paper_id,head,relation,tail
+2005.11401v4,RAG,USED_FOR,knowledge-intensive NLP tasks
+2005.11401v4,RAG,USED_FOR,open domain QA
+2005.11401v4,RAG,USED_FOR,language generation
+2102.04643v1,Retrieval Augmented Generation,USED_FOR,task-oriented dialog
+2102.04643v1,Dense Knowledge Retrieval,USED_FOR,task-oriented dialog
+2102.04643v1,Retrieval Augmented Generation,EVALUATED_ON,DSTC 9
+2102.04643v1,Dense Knowledge Retrieval,EVALUATED_ON,DSTC 9
+2204.03985v2,retrieval augmented generation,USED_FOR,knowledge-intensive language tasks
+2204.03985v2,retrieval augmented generation,USED_FOR,slot filling
+2204.03985v2,retrieval augmented generation,USED_FOR,open domain question answering
+2204.03985v2,retrieval augmented generation,USED_FOR,dialogue
+2204.03985v2,retrieval augmented generation,USED_FOR,fact-checking
+2305.15344v1,GenQA,IMPROVES,AS2
+2403.04317v2,MAC,USED_FOR,online adaptation
+2506.17644v1,CTFAgent,USED_FOR,CTF problem-solving
+2611.39967v1,ViBES,USED_FOR,evidence-grounded reasoning
+2611.39967v1,ViBES,EVALUATED_ON,MC-Search
+2611.39967v1,ViBES,EVALUATED_ON,WebQA
+2611.39967v1,ViBES,EVALUATED_ON,SAGE
+2611.39967v1,ViBES,IMPROVES,one-shot RAG
+2104.08610v1,RAG,USED_FOR,slot filling
+2104.08610v1,RAG,EVALUATED_ON,KILT
+2104.08610v1,KGI0,USED_FOR,slot filling
+2104.08610v1,KGI0,EVALUATED_ON,KILT
+2104.08610v1,KGI0,EVALUATED_ON,T-REx
+2104.08610v1,KGI0,EVALUATED_ON,zsRE
+2210.04873v2,CORE,USED_FOR,natural language inference
+2210.04873v2,CORE,USED_FOR,sentiment analysis
+2311.04177v1,ARM-RAG,USED_FOR,grade-school math problems
+2612.01132v1,CARE,USED_FOR,Question Answering
+2112.08688v2,Retrieval-augmented generation,USED_FOR,knowledge-intensive NLP tasks
+2112.08688v2,Retrieval-augmented generation,USED_FOR,open question answering
+2112.08688v2,Retrieval-augmented generation,USED_FOR,fact verification
+2112.08688v2,evidentiality-guided generator,EVALUATED_ON,FaVIQ-Ambig
+2209.14290v1,FiD-Light,EVALUATED_ON,KILT
+2209.14290v1,FiD-Light,USED_FOR,text generation
+2209.14290v1,FiD-Light,USED_FOR,provenance retrieval
+2209.14290v1,FiD-Light,IMPROVES,FiD
+2310.09089v2,Qilin-Med,EVALUATED_ON,CMExam
+2310.09089v2,Baichuan-7B,EVALUATED_ON,CMExam
+2310.09089v2,Qilin-Med,IMPROVES,Baichuan-7B
+2310.09089v2,Qilin-Med,EVALUATED_ON,Huatuo-26M
+2310.09089v2,Qilin-Med-RAG,EVALUATED_ON,CMExam
+2310.09089v2,Qilin-Med-RAG,IMPROVES,Qilin-Med
+2406.11460v1,RAG,USED_FOR,question answering
+2406.11460v1,TRACE,USED_FOR,multi-hop reasoning
+2406.11460v1,TRACE,USED_FOR,question answering
+2611.41053v1,RAG,USED_FOR,ESG KPI extraction
+2109.07263v2,FloNet,USED_FOR,task-oriented dialogs
+2109.07263v2,retrieval-augmented generation,USED_FOR,task-oriented dialogs
