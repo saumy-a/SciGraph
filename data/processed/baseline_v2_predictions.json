@@ -1,0 +1,1596 @@
+[
+  {
+    "paper_id": "2005.11401v4",
+    "entities": [
+      {
+        "text": "state-of-the-art results",
+        "type": "Method"
+      },
+      {
+        "text": "NLP",
+        "type": "Method"
+      },
+      {
+        "text": "tasks",
+        "type": "Task"
+      },
+      {
+        "text": "knowledge-intensive tasks",
+        "type": "Task"
+      },
+      {
+        "text": "task-specific architectures",
+        "type": "Task"
+      },
+      {
+        "text": "Pre-trained models",
+        "type": "Method"
+      },
+      {
+        "text": "non-parametric memory",
+        "type": "Method"
+      },
+      {
+        "text": "extractive downstream tasks",
+        "type": "Task"
+      },
+      {
+        "text": "general-purpose fine-tuning recipe",
+        "type": "Method"
+      },
+      {
+        "text": "retrieval-augmented generation",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Wikipedia",
+        "type": "Dataset"
+      },
+      {
+        "text": "state-of-the-art",
+        "type": "Method"
+      },
+      {
+        "text": "parametric seq2seq models",
+        "type": "Method"
+      },
+      {
+        "text": "task-specific retrieve-and-extract architectures",
+        "type": "Task"
+      },
+      {
+        "text": "generation tasks",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "NLP",
+        "relation": "USED_FOR",
+        "tail": "task-specific retrieve-and-extract architectures"
+      },
+      {
+        "head": "NLP",
+        "relation": "USED_FOR",
+        "tail": "tasks"
+      },
+      {
+        "head": "Pre-trained models",
+        "relation": "USED_FOR",
+        "tail": "extractive downstream tasks"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "Wikipedia"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "generation tasks"
+      },
+      {
+        "head": "non-parametric memory",
+        "relation": "EVALUATED_ON",
+        "tail": "Wikipedia"
+      },
+      {
+        "head": "non-parametric memory",
+        "relation": "USED_FOR",
+        "tail": "extractive downstream tasks"
+      },
+      {
+        "head": "parametric seq2seq models",
+        "relation": "USED_FOR",
+        "tail": "task-specific retrieve-and-extract architectures"
+      },
+      {
+        "head": "parametric seq2seq models",
+        "relation": "USED_FOR",
+        "tail": "tasks"
+      },
+      {
+        "head": "state-of-the-art",
+        "relation": "USED_FOR",
+        "tail": "task-specific retrieve-and-extract architectures"
+      },
+      {
+        "head": "state-of-the-art",
+        "relation": "USED_FOR",
+        "tail": "tasks"
+      },
+      {
+        "head": "state-of-the-art results",
+        "relation": "USED_FOR",
+        "tail": "tasks"
+      }
+    ]
+  },
+  {
+    "paper_id": "2102.04643v1",
+    "entities": [
+      {
+        "text": "ninth Dialog System Technology Challenge",
+        "type": "Dataset"
+      },
+      {
+        "text": "DSTC",
+        "type": "Dataset"
+      },
+      {
+        "text": "Domain",
+        "type": "Method"
+      },
+      {
+        "text": "APIs",
+        "type": "Method"
+      },
+      {
+        "text": "task-oriented",
+        "type": "Task"
+      },
+      {
+        "text": "Conversational Modeling",
+        "type": "Method"
+      },
+      {
+        "text": "Unstructured Knowledge Access",
+        "type": "Method"
+      },
+      {
+        "text": "task",
+        "type": "Task"
+      },
+      {
+        "text": "dialog",
+        "type": "Task"
+      },
+      {
+        "text": "subtasks",
+        "type": "Task"
+      },
+      {
+        "text": "hierarchical classification",
+        "type": "Task"
+      },
+      {
+        "text": "Dense Knowledge",
+        "type": "Method"
+      },
+      {
+        "text": "R@1",
+        "type": "Metric"
+      },
+      {
+        "text": "Retrieval",
+        "type": "Method"
+      },
+      {
+        "text": "Augmented",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "APIs",
+        "relation": "EVALUATED_ON",
+        "tail": "DSTC"
+      },
+      {
+        "head": "APIs",
+        "relation": "EVALUATED_ON",
+        "tail": "ninth Dialog System Technology Challenge"
+      },
+      {
+        "head": "APIs",
+        "relation": "USED_FOR",
+        "tail": "Task-oriented"
+      },
+      {
+        "head": "Conversational Modeling",
+        "relation": "EVALUATED_ON",
+        "tail": "DSTC"
+      },
+      {
+        "head": "Conversational Modeling",
+        "relation": "EVALUATED_ON",
+        "tail": "ninth Dialog System Technology Challenge"
+      },
+      {
+        "head": "Conversational Modeling",
+        "relation": "USED_FOR",
+        "tail": "Task-oriented"
+      },
+      {
+        "head": "Domain",
+        "relation": "EVALUATED_ON",
+        "tail": "DSTC"
+      },
+      {
+        "head": "Domain",
+        "relation": "EVALUATED_ON",
+        "tail": "ninth Dialog System Technology Challenge"
+      },
+      {
+        "head": "Domain",
+        "relation": "USED_FOR",
+        "tail": "Task-oriented"
+      },
+      {
+        "head": "Unstructured Knowledge Access",
+        "relation": "EVALUATED_ON",
+        "tail": "DSTC"
+      },
+      {
+        "head": "Unstructured Knowledge Access",
+        "relation": "EVALUATED_ON",
+        "tail": "ninth Dialog System Technology Challenge"
+      },
+      {
+        "head": "Unstructured Knowledge Access",
+        "relation": "USED_FOR",
+        "tail": "Task-oriented"
+      }
+    ]
+  },
+  {
+    "paper_id": "2204.03985v2",
+    "entities": [
+      {
+        "text": "state-of-the-art retrieval",
+        "type": "Method"
+      },
+      {
+        "text": "knowledge-intensive language",
+        "type": "Method"
+      },
+      {
+        "text": "tasks",
+        "type": "Task"
+      },
+      {
+        "text": "dialogue",
+        "type": "Task"
+      },
+      {
+        "text": "fact-checking",
+        "type": "Method"
+      },
+      {
+        "text": "cross-examine",
+        "type": "Method"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "fact-checking",
+        "relation": "USED_FOR",
+        "tail": "dialogue"
+      },
+      {
+        "head": "fact-checking",
+        "relation": "USED_FOR",
+        "tail": "tasks"
+      },
+      {
+        "head": "knowledge-intensive language",
+        "relation": "USED_FOR",
+        "tail": "dialogue"
+      },
+      {
+        "head": "knowledge-intensive language",
+        "relation": "USED_FOR",
+        "tail": "tasks"
+      },
+      {
+        "head": "state-of-the-art retrieval",
+        "relation": "USED_FOR",
+        "tail": "dialogue"
+      },
+      {
+        "head": "state-of-the-art retrieval",
+        "relation": "USED_FOR",
+        "tail": "tasks"
+      }
+    ]
+  },
+  {
+    "paper_id": "2305.15344v1",
+    "entities": [
+      {
+        "text": "QA",
+        "type": "Method"
+      },
+      {
+        "text": "Answer Sentence Selection",
+        "type": "Method"
+      },
+      {
+        "text": "AS2",
+        "type": "Method"
+      },
+      {
+        "text": "Generation-based QA",
+        "type": "Method"
+      },
+      {
+        "text": "GenQA",
+        "type": "Method"
+      },
+      {
+        "text": "AS2 models",
+        "type": "Method"
+      },
+      {
+        "text": "retrieval-augmented generation style",
+        "type": "Method"
+      },
+      {
+        "text": "GAVA",
+        "type": "Method"
+      },
+      {
+        "text": "answering",
+        "type": "Task"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2403.04317v2",
+    "entities": [
+      {
+        "text": "LLMs",
+        "type": "Method"
+      },
+      {
+        "text": "real-world",
+        "type": "Method"
+      },
+      {
+        "text": "Memory",
+        "type": "Method"
+      },
+      {
+        "text": "Amortized",
+        "type": "Method"
+      },
+      {
+        "text": "Contexts",
+        "type": "Method"
+      },
+      {
+        "text": "MAC",
+        "type": "Method"
+      },
+      {
+        "text": "memory-augmentation approach",
+        "type": "Method"
+      },
+      {
+        "text": "answering",
+        "type": "Task"
+      },
+      {
+        "text": "amortization-based meta-learning",
+        "type": "Method"
+      },
+      {
+        "text": "RAGs",
+        "type": "Method"
+      },
+      {
+        "text": "Code",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2506.17644v1",
+    "entities": [
+      {
+        "text": "Capture-the-Flag",
+        "type": "Method"
+      },
+      {
+        "text": "CTF",
+        "type": "Method"
+      },
+      {
+        "text": "LLMs'",
+        "type": "Method"
+      },
+      {
+        "text": "DARPA",
+        "type": "Method"
+      },
+      {
+        "text": "AIxCC competition",
+        "type": "Method"
+      },
+      {
+        "text": "AI-powered",
+        "type": "Method"
+      },
+      {
+        "text": "CTFKnow",
+        "type": "Method"
+      },
+      {
+        "text": "CTFAgent",
+        "type": "Method"
+      },
+      {
+        "text": "LLM-driven",
+        "type": "Method"
+      },
+      {
+        "text": "problem-solving",
+        "type": "Method"
+      },
+      {
+        "text": "two-stage Retrieval Augmented Generation (",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Environmental",
+        "type": "Method"
+      },
+      {
+        "text": "Augmentation",
+        "type": "Method"
+      },
+      {
+        "text": "CMU",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2611.39967v1",
+    "entities": [
+      {
+        "text": "agentic retrieval-augmented generation",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "image-text",
+        "type": "Method"
+      },
+      {
+        "text": "ViBES",
+        "type": "Method"
+      },
+      {
+        "text": "fine-tuning",
+        "type": "Method"
+      },
+      {
+        "text": "recall",
+        "type": "Metric"
+      },
+      {
+        "text": "ViBES-Lens",
+        "type": "Method"
+      },
+      {
+        "text": "reasoning-conditioned visual region selector",
+        "type": "Method"
+      },
+      {
+        "text": "image-patch",
+        "type": "Method"
+      },
+      {
+        "text": "bounding-box annotations",
+        "type": "Method"
+      },
+      {
+        "text": "general-purpose",
+        "type": "Method"
+      },
+      {
+        "text": "MC-Search",
+        "type": "Method"
+      },
+      {
+        "text": "WebQA",
+        "type": "Method"
+      },
+      {
+        "text": "SAGE",
+        "type": "Method"
+      },
+      {
+        "text": "plant-disease",
+        "type": "Method"
+      },
+      {
+        "text": "domain-specific reasoning",
+        "type": "Method"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "gold-evidence recall",
+        "type": "Method"
+      },
+      {
+        "text": "8B agent",
+        "type": "Method"
+      },
+      {
+        "text": "32B model",
+        "type": "Method"
+      },
+      {
+        "text": "ViBES-Lens's single-box variant",
+        "type": "Method"
+      },
+      {
+        "text": "correctness-discrimination",
+        "type": "Method"
+      },
+      {
+        "text": "AUROC",
+        "type": "Method"
+      },
+      {
+        "text": "dataset-model",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "AUROC",
+        "relation": "EVALUATED_ON",
+        "tail": "dataset-model"
+      },
+      {
+        "head": "ViBES-Lens's single-box variant",
+        "relation": "EVALUATED_ON",
+        "tail": "dataset-model"
+      },
+      {
+        "head": "correctness-discrimination",
+        "relation": "EVALUATED_ON",
+        "tail": "dataset-model"
+      }
+    ]
+  },
+  {
+    "paper_id": "2104.08610v1",
+    "entities": [
+      {
+        "text": "automatically extract Knowledge Graphs",
+        "type": "Method"
+      },
+      {
+        "text": "KG",
+        "type": "Method"
+      },
+      {
+        "text": "Artificial Intelligence",
+        "type": "Method"
+      },
+      {
+        "text": "Entity",
+        "type": "Method"
+      },
+      {
+        "text": "Slot",
+        "type": "Method"
+      },
+      {
+        "text": "task",
+        "type": "Task"
+      },
+      {
+        "text": "end-to-end fashion",
+        "type": "Method"
+      },
+      {
+        "text": "retrieval-based language models",
+        "type": "Method"
+      },
+      {
+        "text": "Models",
+        "type": "Method"
+      },
+      {
+        "text": "Retrieval Augmented Generation (",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "slot filling tasks",
+        "type": "Task"
+      },
+      {
+        "text": "KILT",
+        "type": "Method"
+      },
+      {
+        "text": "KGI0 system",
+        "type": "Method"
+      },
+      {
+        "text": "top-1 position",
+        "type": "Method"
+      },
+      {
+        "text": "T-REx",
+        "type": "Method"
+      },
+      {
+        "text": "zsRE",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "KILT",
+        "relation": "USED_FOR",
+        "tail": "slot filling tasks"
+      },
+      {
+        "head": "end-to-end fashion",
+        "relation": "USED_FOR",
+        "tail": "task"
+      },
+      {
+        "head": "retrieval-based language models",
+        "relation": "USED_FOR",
+        "tail": "task"
+      }
+    ]
+  },
+  {
+    "paper_id": "2210.04873v2",
+    "entities": [
+      {
+        "text": "Counterfactual data augmentation",
+        "type": "Method"
+      },
+      {
+        "text": "CDA",
+        "type": "Method"
+      },
+      {
+        "text": "out-of-distribution",
+        "type": "Method"
+      },
+      {
+        "text": "OOD",
+        "type": "Method"
+      },
+      {
+        "text": "COunterfactual Generation",
+        "type": "Method"
+      },
+      {
+        "text": "Retrieval",
+        "type": "Method"
+      },
+      {
+        "text": "Editing",
+        "type": "Method"
+      },
+      {
+        "text": "CORE",
+        "type": "Method"
+      },
+      {
+        "text": "retrieval-augmented generation framework",
+        "type": "Method"
+      },
+      {
+        "text": "task-related unlabeled text corpus",
+        "type": "Dataset"
+      },
+      {
+        "text": "bi-encoder",
+        "type": "Method"
+      },
+      {
+        "text": "few-shot learning",
+        "type": "Method"
+      },
+      {
+        "text": "Conditioning language",
+        "type": "Method"
+      },
+      {
+        "text": "Experiments",
+        "type": "Method"
+      },
+      {
+        "text": "DA approaches",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "CORE",
+        "relation": "EVALUATED_ON",
+        "tail": "task-related unlabeled text corpus"
+      },
+      {
+        "head": "bi-encoder",
+        "relation": "EVALUATED_ON",
+        "tail": "task-related unlabeled text corpus"
+      }
+    ]
+  },
+  {
+    "paper_id": "2311.04177v1",
+    "entities": [
+      {
+        "text": "LLMs",
+        "type": "Method"
+      },
+      {
+        "text": "human-level intelligence",
+        "type": "Method"
+      },
+      {
+        "text": "fine-tuning models",
+        "type": "Method"
+      },
+      {
+        "text": "problem-solving performance",
+        "type": "Method"
+      },
+      {
+        "text": "Zelikman",
+        "type": "Method"
+      },
+      {
+        "text": "Retrieval",
+        "type": "Method"
+      },
+      {
+        "text": "Augmented",
+        "type": "Method"
+      },
+      {
+        "text": "Generation",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ARM-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Auxiliary Rationale Memory",
+        "type": "Method"
+      },
+      {
+        "text": "Retrieval Augmented",
+        "type": "Method"
+      },
+      {
+        "text": "grade-school",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2501.14733v1",
+    "entities": [
+      {
+        "text": "HPC",
+        "type": "Method"
+      },
+      {
+        "text": "HPC-specific commands",
+        "type": "Method"
+      },
+      {
+        "text": "Hypothetical Command Embeddings",
+        "type": "Method"
+      },
+      {
+        "text": "HyCE",
+        "type": "Method"
+      },
+      {
+        "text": "Retrieval-Augmented Generation",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "real-time",
+        "type": "Method"
+      },
+      {
+        "text": "LLM",
+        "type": "Method"
+      },
+      {
+        "text": "fine-tuned models",
+        "type": "Method"
+      },
+      {
+        "text": "HPC tasks",
+        "type": "Task"
+      },
+      {
+        "text": "LLMs",
+        "type": "Method"
+      },
+      {
+        "text": "HPC clusters",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "HPC",
+        "relation": "USED_FOR",
+        "tail": "HPC tasks"
+      },
+      {
+        "head": "HyCE",
+        "relation": "USED_FOR",
+        "tail": "HPC tasks"
+      },
+      {
+        "head": "LLM",
+        "relation": "USED_FOR",
+        "tail": "HPC tasks"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "HPC tasks"
+      }
+    ]
+  },
+  {
+    "paper_id": "2508.05660v1",
+    "entities": [
+      {
+        "text": "full-text analysis",
+        "type": "Method"
+      },
+      {
+        "text": "Hybrid Retrieval Augmented Generation (",
+        "type": "Method"
+      },
+      {
+        "text": "hybrid RAG pipeline",
+        "type": "Method"
+      },
+      {
+        "text": "GraphRAG",
+        "type": "Method"
+      },
+      {
+        "text": "instruction-tuned generation",
+        "type": "Method"
+      },
+      {
+        "text": "PubMed",
+        "type": "Method"
+      },
+      {
+        "text": "arXiv",
+        "type": "Method"
+      },
+      {
+        "text": "Google Scholar APIs",
+        "type": "Method"
+      },
+      {
+        "text": "citation-based knowledge graph",
+        "type": "Method"
+      },
+      {
+        "text": "KG",
+        "type": "Method"
+      },
+      {
+        "text": "full-text",
+        "type": "Method"
+      },
+      {
+        "text": "PDFs",
+        "type": "Method"
+      },
+      {
+        "text": "FAISS vector store",
+        "type": "Method"
+      },
+      {
+        "text": "VS",
+        "type": "Method"
+      },
+      {
+        "text": "all-MiniLM-L6-v2 model",
+        "type": "Method"
+      },
+      {
+        "text": "Llama-3.3-70B agent",
+        "type": "Method"
+      },
+      {
+        "text": "Cypher",
+        "type": "Method"
+      },
+      {
+        "text": "VectorRAG",
+        "type": "Method"
+      },
+      {
+        "text": "re-ranking",
+        "type": "Method"
+      },
+      {
+        "text": "Instruction",
+        "type": "Method"
+      },
+      {
+        "text": "domain-specific generation",
+        "type": "Method"
+      },
+      {
+        "text": "Instruction-Tuned Agent",
+        "type": "Method"
+      },
+      {
+        "text": "Direct Preference Optimization",
+        "type": "Method"
+      },
+      {
+        "text": "DPO",
+        "type": "Method"
+      },
+      {
+        "text": "Context Recall",
+        "type": "Method"
+      },
+      {
+        "text": "Context Precision",
+        "type": "Method"
+      },
+      {
+        "text": "Faithfulness",
+        "type": "Method"
+      },
+      {
+        "text": "Precision",
+        "type": "Metric"
+      },
+      {
+        "text": "Relevance",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2612.01132v1",
+    "entities": [
+      {
+        "text": "Retrieval-Augmented Generation",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "LLMs",
+        "type": "Method"
+      },
+      {
+        "text": "Conflict-Aware Representation Editing (CARE",
+        "type": "Method"
+      },
+      {
+        "text": "inference-time representation editing method",
+        "type": "Method"
+      },
+      {
+        "text": "LLM",
+        "type": "Method"
+      },
+      {
+        "text": "CARE",
+        "type": "Method"
+      },
+      {
+        "text": "conflict-associated",
+        "type": "Method"
+      },
+      {
+        "text": "conflict-associated activation patterns",
+        "type": "Method"
+      },
+      {
+        "text": "Question Answering",
+        "type": "Task"
+      },
+      {
+        "text": "retrieval-based",
+        "type": "Method"
+      },
+      {
+        "text": "conflict-mitigation",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "CARE",
+        "relation": "USED_FOR",
+        "tail": "Question Answering"
+      },
+      {
+        "head": "LLMs",
+        "relation": "USED_FOR",
+        "tail": "Question Answering"
+      },
+      {
+        "head": "conflict-mitigation",
+        "relation": "USED_FOR",
+        "tail": "Question Answering"
+      },
+      {
+        "head": "retrieval-based",
+        "relation": "USED_FOR",
+        "tail": "Question Answering"
+      }
+    ]
+  },
+  {
+    "paper_id": "2112.08688v2",
+    "entities": [
+      {
+        "text": "Retrieval-augmented generation models",
+        "type": "Method"
+      },
+      {
+        "text": "state-of-the-art performance",
+        "type": "Method"
+      },
+      {
+        "text": "NLP",
+        "type": "Method"
+      },
+      {
+        "text": "tasks",
+        "type": "Task"
+      },
+      {
+        "text": "verification",
+        "type": "Task"
+      },
+      {
+        "text": "multi-task learning framework",
+        "type": "Task"
+      },
+      {
+        "text": "task-agnostic method",
+        "type": "Task"
+      },
+      {
+        "text": "knowledge-intensive tasks",
+        "type": "Task"
+      },
+      {
+        "text": "same-size model",
+        "type": "Method"
+      },
+      {
+        "text": "FaVIQ-Ambig",
+        "type": "Method"
+      },
+      {
+        "text": "auxiliary multi-task learning",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "FaVIQ-Ambig",
+        "relation": "USED_FOR",
+        "tail": "knowledge-intensive tasks"
+      },
+      {
+        "head": "NLP",
+        "relation": "USED_FOR",
+        "tail": "tasks"
+      },
+      {
+        "head": "NLP",
+        "relation": "USED_FOR",
+        "tail": "verification"
+      },
+      {
+        "head": "Retrieval-augmented generation models",
+        "relation": "USED_FOR",
+        "tail": "tasks"
+      },
+      {
+        "head": "Retrieval-augmented generation models",
+        "relation": "USED_FOR",
+        "tail": "verification"
+      },
+      {
+        "head": "same-size model",
+        "relation": "USED_FOR",
+        "tail": "knowledge-intensive tasks"
+      },
+      {
+        "head": "state-of-the-art performance",
+        "relation": "USED_FOR",
+        "tail": "tasks"
+      },
+      {
+        "head": "state-of-the-art performance",
+        "relation": "USED_FOR",
+        "tail": "verification"
+      }
+    ]
+  },
+  {
+    "paper_id": "2209.14290v1",
+    "entities": [
+      {
+        "text": "Retrieval-augmented generation",
+        "type": "Method"
+      },
+      {
+        "text": "state-of-the-art retrieval-augmented FiD",
+        "type": "Method"
+      },
+      {
+        "text": "re-ranking",
+        "type": "Method"
+      },
+      {
+        "text": "knowledge intensive tasks",
+        "type": "Task"
+      },
+      {
+        "text": "KILT",
+        "type": "Method"
+      },
+      {
+        "text": "Pareto frontier",
+        "type": "Method"
+      },
+      {
+        "text": "state-of-the-art results",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "KILT",
+        "relation": "USED_FOR",
+        "tail": "knowledge intensive tasks"
+      },
+      {
+        "head": "Pareto frontier",
+        "relation": "USED_FOR",
+        "tail": "knowledge intensive tasks"
+      }
+    ]
+  },
+  {
+    "paper_id": "2310.09089v2",
+    "entities": [
+      {
+        "text": "LLMs",
+        "type": "Method"
+      },
+      {
+        "text": "Pre-training",
+        "type": "Method"
+      },
+      {
+        "text": "resource-heavy",
+        "type": "Method"
+      },
+      {
+        "text": "Supervised Fine-tuning (",
+        "type": "Method"
+      },
+      {
+        "text": "SFT",
+        "type": "Method"
+      },
+      {
+        "text": "Domain-specific",
+        "type": "Method"
+      },
+      {
+        "text": "multi-stage training method",
+        "type": "Method"
+      },
+      {
+        "text": "DCPT",
+        "type": "Method"
+      },
+      {
+        "text": "Direct Preference Optimization",
+        "type": "Method"
+      },
+      {
+        "text": "DPO",
+        "type": "Method"
+      },
+      {
+        "text": "dialogues",
+        "type": "Task"
+      },
+      {
+        "text": "medical LLM",
+        "type": "Method"
+      },
+      {
+        "text": "Qilin-Med",
+        "type": "Method"
+      },
+      {
+        "text": "CPT",
+        "type": "Method"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "CMExam test set",
+        "type": "Method"
+      },
+      {
+        "text": "basemodel Baichuan-7B",
+        "type": "Method"
+      },
+      {
+        "text": "BLEU-1",
+        "type": "Method"
+      },
+      {
+        "text": "ROUGE-1",
+        "type": "Method"
+      },
+      {
+        "text": "Huatuo-26M test set",
+        "type": "Method"
+      },
+      {
+        "text": "Retrieval Augmented Generation (",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Experiments",
+        "type": "Method"
+      },
+      {
+        "text": "Qilin-Med-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "CMExam",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2406.11460v1",
+    "entities": [
+      {
+        "text": "Retrieval-augmented generation",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "QA",
+        "type": "Method"
+      },
+      {
+        "text": "multi-hop",
+        "type": "Method"
+      },
+      {
+        "text": "TRACE",
+        "type": "Method"
+      },
+      {
+        "text": "knowledge-grounded reasoning chains",
+        "type": "Method"
+      },
+      {
+        "text": "KG",
+        "type": "Method"
+      },
+      {
+        "text": "Generator",
+        "type": "Method"
+      },
+      {
+        "text": "Autoregressive Reasoning Chain Constructor",
+        "type": "Method"
+      },
+      {
+        "text": "Experimental results",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2505.17447v1",
+    "entities": [
+      {
+        "text": "LLMs'",
+        "type": "Method"
+      },
+      {
+        "text": "OpenAI-o1",
+        "type": "Method"
+      },
+      {
+        "text": "DeepSeek-R1",
+        "type": "Method"
+      },
+      {
+        "text": "retrieval-augmented generation",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "outcome-supervised reinforcement learning",
+        "type": "Method"
+      },
+      {
+        "text": "RL",
+        "type": "Method"
+      },
+      {
+        "text": "intermediate think-and-search",
+        "type": "Method"
+      },
+      {
+        "text": "outcome-level",
+        "type": "Method"
+      },
+      {
+        "text": "Learning",
+        "type": "Method"
+      },
+      {
+        "text": "Think-and-Search",
+        "type": "Method"
+      },
+      {
+        "text": "LeTS",
+        "type": "Method"
+      },
+      {
+        "text": "outcome-based reward",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2611.41053v1",
+    "entities": [
+      {
+        "text": "Retrieval-augmented generation",
+        "type": "Method"
+      },
+      {
+        "text": "ESG KPI",
+        "type": "Method"
+      },
+      {
+        "text": "ground-truth answers",
+        "type": "Method"
+      },
+      {
+        "text": "extractive ESG RAG",
+        "type": "Method"
+      },
+      {
+        "text": "reference-free evaluation framework",
+        "type": "Method"
+      },
+      {
+        "text": "multi-layer",
+        "type": "Method"
+      },
+      {
+        "text": "response-level",
+        "type": "Method"
+      },
+      {
+        "text": "disclosure-conditional completeness",
+        "type": "Method"
+      },
+      {
+        "text": "top-k retrieval",
+        "type": "Method"
+      },
+      {
+        "text": "European",
+        "type": "Method"
+      },
+      {
+        "text": "ESG questions",
+        "type": "Dataset"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "post-hoc",
+        "type": "Method"
+      },
+      {
+        "text": "multi-model audit",
+        "type": "Method"
+      },
+      {
+        "text": "reference-answer",
+        "type": "Method"
+      },
+      {
+        "text": "multi-layer reference-free completeness",
+        "type": "Method"
+      },
+      {
+        "text": "configuration-selection signal",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "European",
+        "relation": "EVALUATED_ON",
+        "tail": "ESG questions"
+      },
+      {
+        "head": "top-k retrieval",
+        "relation": "EVALUATED_ON",
+        "tail": "ESG questions"
+      }
+    ]
+  },
+  {
+    "paper_id": "2109.07263v2",
+    "entities": [
+      {
+        "text": "end-to-end learning",
+        "type": "Method"
+      },
+      {
+        "text": "TOD",
+        "type": "Method"
+      },
+      {
+        "text": "dialog system",
+        "type": "Task"
+      },
+      {
+        "text": "domain-specific flowcharts",
+        "type": "Method"
+      },
+      {
+        "text": "FloDial",
+        "type": "Method"
+      },
+      {
+        "text": "FloNet",
+        "type": "Method"
+      },
+      {
+        "text": "retrieval-augmented generation architecture",
+        "type": "Method"
+      },
+      {
+        "text": "dialog agent",
+        "type": "Task"
+      },
+      {
+        "text": "zero-shot transfer",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "FloNet",
+        "relation": "USED_FOR",
+        "tail": "dialog agent"
+      },
+      {
+        "head": "TOD",
+        "relation": "USED_FOR",
+        "tail": "dialog system"
+      },
+      {
+        "head": "end-to-end learning",
+        "relation": "USED_FOR",
+        "tail": "dialog system"
+      },
+      {
+        "head": "retrieval-augmented generation architecture",
+        "relation": "USED_FOR",
+        "tail": "dialog agent"
+      }
+    ]
+  }
+]
