@@ -371,7 +371,7 @@ Update this as work progresses.
 - [x] 2,000+ abstracts collected (3,471 abstracts in `data/raw/papers.json`)
 - [x] 20 abstracts hand-labeled (119 entities, 50 relations in `data/annotations/`)
 - [x] SciSpaCy baseline implemented (`v1: 0.09` typed / `0.14` span, `v2: 0.21` typed / `0.31` span on 20-abstract dev set; see `reports/results.md`)
-- [ ] LLM extractor implemented (with caching)
+- [x] LLM extractor implemented (with caching) (`20/20` gold abstracts cached in `data/cache/llm/`, `0` failures)
 - [ ] Entity resolution implemented
 - [ ] Graph loaded into Neo4j
 - [ ] Analytics (PageRank, Louvain)

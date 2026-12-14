@@ -4,8 +4,9 @@ venv/
 # Environment variables / secrets
 .env
 
-# Raw downloaded data
+# Raw downloaded data and LLM response cache
 data/raw/
+data/cache/
 
 # Python cache
 __pycache__/

@@ -44,3 +44,10 @@ Tested `python src/extraction/llm_extractor.py --n 3` (`data/processed/llm_test_
 3. **Conservative recall on lowercase/generic-looking names (`2204.03985v2`):** It skipped `'retrieval augmented generation'` (likely filtered out by the "names, not categories" rule), which caused all `5` `USED_FOR` relations in that paper to be missed, and also missed `'accuracy'` (`Metric`) and `'knowledge-intensive language tasks'` (`Task`).
 4. **Accurate, non-hallucinated relations (though conservative):** Every extracted relation has the right direction (`Method -> Task` and `(Dense Knowledge Retrieval, EVALUATED_ON, DSTC 9)`), with no spurious `(RAG, EVALUATED_ON, Wikipedia)` link; it missed `(Retrieval Augmented Generation, EVALUATED_ON, DSTC 9)` in `2102.04643v1`, and `IMPROVES` has not been tested yet (0 gold `IMPROVES` in the first 3 abstracts).
 
+
+## Day 7: Caching, retries, and 20-abstract timing (`openai/gpt-oss-120b` via Groq)
+
+- **Success rate:** `20 / 20` labeled abstracts succeeded on the first run (`0` failed; `1` abstract `2403.04317v2` had `1` entity and `1` relation dropped by `clean_output()`).
+- **Cache check:** Second `--all` run returned `From cache: 20, Real API calls: 0` in `0s` (`20` JSON files in `data/cache/llm/`).
+- **Timing & rate limits:** `7s` for the first `3` papers + `197s` for the remaining `17` papers (`204s` / `~3.4 min` total for `20` papers, `~10.2s/paper`). With `LLM_MIN_DELAY=2`, Groq returned `429 Too Many Requests` frequently and exponential backoff handled every retry automatically.
+- **Day 10 estimate:** At `~3.4 min` per 20 papers, all `3,471` collected abstracts would take `~9.8 hours` (and may hit Groq daily token/request limits). Before Day 10, raise `LLM_MIN_DELAY` (e.g., `5`–`10`s), check Groq's daily limits (or consider `openai/gpt-oss-20b` / splitting across days with the cache).

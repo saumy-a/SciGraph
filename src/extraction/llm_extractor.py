@@ -1,31 +1,65 @@
 """
-Day 6: LLM extractor (no caching yet; that is Day 7).
+Day 7: LLM extractor with caching, retry-with-backoff and batch modes.
+(Replaces the Day 6 version.)
 
-Run from the repo root on the first few labeled abstracts:
-    python src/extraction/llm_extractor.py --n 3
+Run from the repo root:
+    python src/extraction/llm_extractor.py --n 3            # first 3 labeled abstracts
+    python src/extraction/llm_extractor.py --all            # all 20 labeled abstracts
+    python src/extraction/llm_extractor.py --source full --n 50   # first 50 collected papers (Day 10 uses --all)
 
-Flow per abstract:
-    prompt -> LLM -> raw JSON text -> parse -> Pydantic validate -> clean -> Extraction
-If parsing or validation fails, it retries once, then logs the failure and skips.
+Run the same command twice: the second run should make ZERO API calls.
+
+Optional .env setting:
+    LLM_MIN_DELAY=2     # seconds between real API calls (raise it if you hit rate limits)
 """
 import argparse
 import json
 import logging
+import os
+import random
 import re
+import time
+from collections import Counter
 from pathlib import Path
 
 import pandas as pd
 from pydantic import ValidationError
 
+import cache
 from llm_client import call_llm
 from prompts import PROMPT_VERSION, build_system_prompt, build_user_prompt
 from schemas import Extraction, LLMOutput, clean_output
 
-logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", datefmt="%H:%M:%S")
 log = logging.getLogger("llm_extractor")
 
 ANN = Path("data/annotations")
+RAW = Path("data/raw/papers.json")
 OUT = Path("data/processed")
+
+MIN_DELAY = float(os.getenv("LLM_MIN_DELAY", "2"))
+_last_call = 0.0
+
+
+# ---------- API call with spacing and backoff ----------
+def call_with_backoff(system: str, user: str, max_retries: int = 5, base_delay: float = 4.0) -> str:
+    """Call the LLM; on temporary errors (rate limits, network) wait 4s, 8s, 16s... then retry."""
+    global _last_call
+    for attempt in range(max_retries + 1):
+        wait = MIN_DELAY - (time.time() - _last_call)   # keep a gap between calls
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            _last_call = time.time()
+            return call_llm(system, user)
+        except (RuntimeError, KeyError, ImportError):
+            raise                                       # config problems: retrying cannot help
+        except Exception as e:                          # provider/network errors
+            if attempt == max_retries:
+                raise
+            delay = base_delay * (2 ** attempt) + random.uniform(0, 1)
+            log.warning("API error (%s). Retry %d/%d in %.0fs", str(e)[:120], attempt + 1, max_retries, delay)
+            time.sleep(delay)
 
 
 def parse_json(text: str) -> dict:
@@ -37,45 +71,87 @@ def parse_json(text: str) -> dict:
     return json.loads(text[start: end + 1])
 
 
-def extract_one(paper_id: str, abstract: str, max_attempts: int = 2) -> Extraction | None:
+# ---------- One paper ----------
+def extract_one(paper_id: str, abstract: str, max_attempts: int = 2) -> tuple[Extraction | None, str]:
+    """Returns (result, source) where source is 'cache', 'api' or 'failed'."""
+    provider = os.getenv("LLM_PROVIDER", "gemini").lower()
+    model = os.getenv("LLM_MODEL", "")
     system, user = build_system_prompt(), build_user_prompt(abstract)
+    key = cache.make_key(provider, model, PROMPT_VERSION, system, user)
+
     for attempt in range(1, max_attempts + 1):
+        cached = cache.get(key) if attempt == 1 else None   # on a retry, skip the cache
         try:
-            raw = call_llm(system, user)
+            raw = cached if cached is not None else call_with_backoff(system, user)
             parsed = LLMOutput.model_validate(parse_json(raw))
             result, stats = clean_output(paper_id, abstract, parsed)
+            if cached is None:                               # only cache replies that parsed OK
+                cache.put(key, raw, {"paper_id": paper_id, "model": model,
+                                     "prompt_version": PROMPT_VERSION})
             if stats["entities_dropped"] or stats["relations_dropped"]:
-                log.info("%s: dropped %d entities and %d relations during cleaning",
+                log.info("%s: cleaning dropped %d entities, %d relations",
                          paper_id, stats["entities_dropped"], stats["relations_dropped"])
-            return result
-        except (ValueError, ValidationError, json.JSONDecodeError) as e:
-            log.warning("%s attempt %d failed: %s", paper_id, attempt, str(e)[:200])
-    log.error("%s: giving up after %d attempts", paper_id, max_attempts)
-    return None
+            return result, ("cache" if cached is not None else "api")
+        except (RuntimeError, KeyError, ImportError):
+            raise
+        except (ValueError, ValidationError) as e:           # bad JSON or schema mismatch
+            log.warning("%s attempt %d: invalid output (%s)", paper_id, attempt, str(e)[:150])
+        except Exception as e:                               # API still failing after all backoff retries
+            log.error("%s: API failed after retries (%s)", paper_id, str(e)[:150])
+            return None, "failed"
+    log.error("%s: invalid output after %d attempts", paper_id, max_attempts)
+    return None, "failed"
+
+
+# ---------- Batch ----------
+def load_items(source: str) -> list[tuple[str, str, str]]:
+    """Return (paper_id, title, abstract) tuples."""
+    if source == "gold":
+        df = pd.read_csv(ANN / "to_label.csv")
+        return [(r.paper_id, r.title, r.abstract) for r in df.itertuples()]
+    papers = json.loads(RAW.read_text(encoding="utf-8"))
+    return [(p["id"], p["title"], p["abstract"]) for p in papers]
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--n", type=int, default=3, help="how many abstracts to test")
+    ap.add_argument("--source", choices=["gold", "full"], default="gold")
+    ap.add_argument("--n", type=int, default=3, help="number of papers (default 3)")
+    ap.add_argument("--all", action="store_true", help="process every paper in the source")
     args = ap.parse_args()
 
-    papers = pd.read_csv(ANN / "to_label.csv").head(args.n)
-    results = []
-    for row in papers.itertuples():
-        res = extract_one(row.paper_id, row.abstract)
-        if res is None:
-            continue
-        results.append(res.model_dump())
-        print(f"\n=== {row.paper_id}: {row.title}")
-        for e in res.entities:
-            print(f"  [{e.type}] {e.text}")
-        for r in res.relations:
-            print(f"  ({r.head}) -{r.relation}-> ({r.tail})")
+    items = load_items(args.source)
+    if not args.all:
+        items = items[: args.n]
 
-    OUT.mkdir(parents=True, exist_ok=True)
-    out_path = OUT / f"llm_test_predictions_{PROMPT_VERSION}.json"
-    out_path.write_text(json.dumps(results, indent=2), encoding="utf-8")
-    log.info("Saved %d results to %s", len(results), out_path)
+    results, failed, sources = [], [], Counter()
+    started = time.time()
+    try:
+        for i, (pid, title, abstract) in enumerate(items, 1):
+            res, src = extract_one(pid, abstract)
+            sources[src] += 1
+            if res is None:
+                failed.append(pid)
+                continue
+            results.append(res.model_dump())
+            log.info("[%d/%d] %s | %d entities, %d relations | %s",
+                     i, len(items), pid, len(res.entities), len(res.relations), src)
+    finally:                                                 # save even if you press Ctrl+C
+        OUT.mkdir(parents=True, exist_ok=True)
+        out_path = OUT / f"llm_predictions_{args.source}_{PROMPT_VERSION}.json"
+        out_path.write_text(json.dumps(results, indent=2), encoding="utf-8")
+        if failed:
+            (OUT / f"llm_failures_{args.source}_{PROMPT_VERSION}.json").write_text(
+                json.dumps(failed, indent=2), encoding="utf-8")
+
+        print("\n" + "=" * 50)
+        print(f"Papers processed : {len(results)} OK, {len(failed)} failed")
+        print(f"From cache       : {sources['cache']}")
+        print(f"Real API calls   : {sources['api']}")
+        print(f"Time             : {time.time() - started:.0f}s")
+        print(f"Saved to         : {out_path}")
+        if failed:
+            print(f"Failed IDs       : {failed}  (rerun the same command to retry only these)")
 
 
 if __name__ == "__main__":
