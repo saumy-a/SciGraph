@@ -1,0 +1,757 @@
+[
+  {
+    "paper_id": "2005.11401v4",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "open domain QA",
+        "type": "Task"
+      },
+      {
+        "text": "Wikipedia",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "open domain QA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2102.04643v1",
+    "entities": [
+      {
+        "text": "Dense Knowledge Retrieval",
+        "type": "Method"
+      },
+      {
+        "text": "Retrieval Augmented Generation",
+        "type": "Method"
+      },
+      {
+        "text": "Task-oriented Conversational Modeling with Unstructured Knowledge Access",
+        "type": "Task"
+      },
+      {
+        "text": "DSTC 9",
+        "type": "Dataset"
+      },
+      {
+        "text": "R@1",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Dense Knowledge Retrieval",
+        "relation": "USED_FOR",
+        "tail": "Task-oriented Conversational Modeling with Unstructured Knowledge Access"
+      },
+      {
+        "head": "Retrieval Augmented Generation",
+        "relation": "USED_FOR",
+        "tail": "Task-oriented Conversational Modeling with Unstructured Knowledge Access"
+      },
+      {
+        "head": "Dense Knowledge Retrieval",
+        "relation": "EVALUATED_ON",
+        "tail": "DSTC 9"
+      },
+      {
+        "head": "Retrieval Augmented Generation",
+        "relation": "EVALUATED_ON",
+        "tail": "DSTC 9"
+      }
+    ]
+  },
+  {
+    "paper_id": "2204.03985v2",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "paper_id": "2305.15344v1",
+    "entities": [
+      {
+        "text": "AS2",
+        "type": "Method"
+      },
+      {
+        "text": "GenQA",
+        "type": "Method"
+      },
+      {
+        "text": "GAVA",
+        "type": "Method"
+      },
+      {
+        "text": "sentence-level extractive QA",
+        "type": "Task"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "AS2",
+        "relation": "USED_FOR",
+        "tail": "sentence-level extractive QA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2403.04317v2",
+    "entities": [
+      {
+        "text": "MAC",
+        "type": "Method"
+      },
+      {
+        "text": "RAGs",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "MAC",
+        "relation": "IMPROVES",
+        "tail": "RAGs"
+      }
+    ]
+  },
+  {
+    "paper_id": "2506.17644v1",
+    "entities": [
+      {
+        "text": "CTFAgent",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Environmental Augmentation",
+        "type": "Method"
+      },
+      {
+        "text": "CTFKnow",
+        "type": "Dataset"
+      },
+      {
+        "text": "CTF challenge solving",
+        "type": "Task"
+      },
+      {
+        "text": "CTF problem-solving",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "CTFAgent",
+        "relation": "USED_FOR",
+        "tail": "CTF challenge solving"
+      },
+      {
+        "head": "CTFAgent",
+        "relation": "USED_FOR",
+        "tail": "CTF problem-solving"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.39967v1",
+    "entities": [
+      {
+        "text": "ViBES",
+        "type": "Method"
+      },
+      {
+        "text": "ViBES-Lens",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "evidence-grounded reasoning",
+        "type": "Task"
+      },
+      {
+        "text": "MC-Search",
+        "type": "Dataset"
+      },
+      {
+        "text": "WebQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "SAGE",
+        "type": "Dataset"
+      },
+      {
+        "text": "answer accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "gold-evidence recall",
+        "type": "Metric"
+      },
+      {
+        "text": "AUROC",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "ViBES",
+        "relation": "USED_FOR",
+        "tail": "evidence-grounded reasoning"
+      },
+      {
+        "head": "ViBES",
+        "relation": "EVALUATED_ON",
+        "tail": "MC-Search"
+      },
+      {
+        "head": "ViBES",
+        "relation": "EVALUATED_ON",
+        "tail": "WebQA"
+      },
+      {
+        "head": "ViBES",
+        "relation": "EVALUATED_ON",
+        "tail": "SAGE"
+      },
+      {
+        "head": "ViBES",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2104.08610v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "KGI0",
+        "type": "Method"
+      },
+      {
+        "text": "slot filling",
+        "type": "Task"
+      },
+      {
+        "text": "KILT",
+        "type": "Dataset"
+      },
+      {
+        "text": "T-REx",
+        "type": "Dataset"
+      },
+      {
+        "text": "zsRE",
+        "type": "Dataset"
+      },
+      {
+        "text": "top-1",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "slot filling"
+      },
+      {
+        "head": "KGI0",
+        "relation": "USED_FOR",
+        "tail": "slot filling"
+      },
+      {
+        "head": "KGI0",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "KILT"
+      },
+      {
+        "head": "KGI0",
+        "relation": "EVALUATED_ON",
+        "tail": "T-REx"
+      },
+      {
+        "head": "KGI0",
+        "relation": "EVALUATED_ON",
+        "tail": "zsRE"
+      }
+    ]
+  },
+  {
+    "paper_id": "2210.04873v2",
+    "entities": [
+      {
+        "text": "CORE",
+        "type": "Method"
+      },
+      {
+        "text": "CDA",
+        "type": "Method"
+      },
+      {
+        "text": "natural language inference",
+        "type": "Task"
+      },
+      {
+        "text": "sentiment analysis",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "CORE",
+        "relation": "USED_FOR",
+        "tail": "natural language inference"
+      },
+      {
+        "head": "CORE",
+        "relation": "USED_FOR",
+        "tail": "sentiment analysis"
+      }
+    ]
+  },
+  {
+    "paper_id": "2311.04177v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ARM-RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2501.14733v1",
+    "entities": [
+      {
+        "text": "HyCE",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2508.05660v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GraphRAG",
+        "type": "Method"
+      },
+      {
+        "text": "VectorRAG",
+        "type": "Method"
+      },
+      {
+        "text": "Llama-3.3-70B",
+        "type": "Method"
+      },
+      {
+        "text": "Instruction-Tuned Agent",
+        "type": "Method"
+      },
+      {
+        "text": "DPO",
+        "type": "Method"
+      },
+      {
+        "text": "FAISS",
+        "type": "Method"
+      },
+      {
+        "text": "Neo4j",
+        "type": "Method"
+      },
+      {
+        "text": "all-MiniLM-L6-v2",
+        "type": "Method"
+      },
+      {
+        "text": "PubMed",
+        "type": "Dataset"
+      },
+      {
+        "text": "arXiv",
+        "type": "Dataset"
+      },
+      {
+        "text": "Google Scholar",
+        "type": "Dataset"
+      },
+      {
+        "text": "VS Context Recall",
+        "type": "Metric"
+      },
+      {
+        "text": "Context Precision",
+        "type": "Metric"
+      },
+      {
+        "text": "VS Faithfulness",
+        "type": "Metric"
+      },
+      {
+        "text": "VS Precision",
+        "type": "Metric"
+      },
+      {
+        "text": "KG Answer Relevance",
+        "type": "Metric"
+      },
+      {
+        "text": "Faithfulness",
+        "type": "Metric"
+      },
+      {
+        "text": "KG Context Recall",
+        "type": "Metric"
+      },
+      {
+        "text": "VS Answer Relevance",
+        "type": "Metric"
+      },
+      {
+        "text": "Precision",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2612.01132v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "CARE",
+        "type": "Method"
+      },
+      {
+        "text": "QA",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "CARE",
+        "relation": "USED_FOR",
+        "tail": "QA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2112.08688v2",
+    "entities": [
+      {
+        "text": "evidentiality-guided generator",
+        "type": "Method"
+      },
+      {
+        "text": "open question answering",
+        "type": "Task"
+      },
+      {
+        "text": "fact verification",
+        "type": "Task"
+      },
+      {
+        "text": "FaVIQ-Ambig",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "evidentiality-guided generator",
+        "relation": "USED_FOR",
+        "tail": "open question answering"
+      },
+      {
+        "head": "evidentiality-guided generator",
+        "relation": "USED_FOR",
+        "tail": "fact verification"
+      },
+      {
+        "head": "evidentiality-guided generator",
+        "relation": "EVALUATED_ON",
+        "tail": "FaVIQ-Ambig"
+      }
+    ]
+  },
+  {
+    "paper_id": "2209.14290v1",
+    "entities": [
+      {
+        "text": "FiD-Light",
+        "type": "Method"
+      },
+      {
+        "text": "FiD",
+        "type": "Method"
+      },
+      {
+        "text": "KILT",
+        "type": "Dataset"
+      },
+      {
+        "text": "query latency",
+        "type": "Metric"
+      },
+      {
+        "text": "provenance precision",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "FiD-Light",
+        "relation": "EVALUATED_ON",
+        "tail": "KILT"
+      },
+      {
+        "head": "FiD-Light",
+        "relation": "IMPROVES",
+        "tail": "FiD"
+      }
+    ]
+  },
+  {
+    "paper_id": "2310.09089v2",
+    "entities": [
+      {
+        "text": "DCPT",
+        "type": "Method"
+      },
+      {
+        "text": "SFT",
+        "type": "Method"
+      },
+      {
+        "text": "DPO",
+        "type": "Method"
+      },
+      {
+        "text": "Qilin-Med",
+        "type": "Method"
+      },
+      {
+        "text": "Baichuan-7B",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Qilin-Med-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "medical question answering",
+        "type": "Task"
+      },
+      {
+        "text": "ChiMed",
+        "type": "Dataset"
+      },
+      {
+        "text": "CMExam",
+        "type": "Dataset"
+      },
+      {
+        "text": "Huatuo-26M",
+        "type": "Dataset"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "BLEU-1",
+        "type": "Metric"
+      },
+      {
+        "text": "ROUGE-1",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Qilin-Med",
+        "relation": "EVALUATED_ON",
+        "tail": "CMExam"
+      },
+      {
+        "head": "Qilin-Med",
+        "relation": "EVALUATED_ON",
+        "tail": "Huatuo-26M"
+      },
+      {
+        "head": "Qilin-Med-RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "CMExam"
+      },
+      {
+        "head": "Baichuan-7B",
+        "relation": "EVALUATED_ON",
+        "tail": "CMExam"
+      },
+      {
+        "head": "Qilin-Med",
+        "relation": "IMPROVES",
+        "tail": "Baichuan-7B"
+      }
+    ]
+  },
+  {
+    "paper_id": "2406.11460v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "TRACE",
+        "type": "Method"
+      },
+      {
+        "text": "KG Generator",
+        "type": "Method"
+      },
+      {
+        "text": "Autoregressive Reasoning Chain Constructor",
+        "type": "Method"
+      },
+      {
+        "text": "QA",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "TRACE",
+        "relation": "USED_FOR",
+        "tail": "QA"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "QA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2505.17447v1",
+    "entities": [
+      {
+        "text": "OpenAI-o1",
+        "type": "Method"
+      },
+      {
+        "text": "DeepSeek-R1",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "LeTS",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2611.41053v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ESG KPI extraction",
+        "type": "Task"
+      },
+      {
+        "text": "completeness",
+        "type": "Metric"
+      },
+      {
+        "text": "cost",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "ESG KPI extraction"
+      }
+    ]
+  },
+  {
+    "paper_id": "2109.07263v2",
+    "entities": [
+      {
+        "text": "FloNet",
+        "type": "Method"
+      },
+      {
+        "text": "FloDial",
+        "type": "Dataset"
+      },
+      {
+        "text": "task-oriented dialogs",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "FloNet",
+        "relation": "USED_FOR",
+        "tail": "task-oriented dialogs"
+      }
+    ]
+  }
+]

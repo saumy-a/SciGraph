@@ -7,6 +7,7 @@
 | SciSpaCy v1 (naive) | 0.14 | 0.09 | 0.00 |
 | SciSpaCy v2 (name filter) | 0.31 | 0.21 | 0.02 |
 | LLM prompt v1 (`openai/gpt-oss-120b`) | 0.54 | 0.54 | 0.38 |
+| LLM prompt v2 (`openai/gpt-oss-120b`) | 0.74 | 0.74 | 0.57 |
 | LLM + entity resolution | ? | ? | ? |
 
 ### Per-type breakdown (Baseline v2, `288` predicted vs. `119` gold entities)
@@ -60,3 +61,13 @@ Tested `python src/extraction/llm_extractor.py --n 3` (`data/processed/llm_test_
 4. **Some generic/descriptive phrases still extracted as `Method`:** Examples include `'parametric seq2seq models'` and `'task-specific retrieve-and-extract architectures'` (`2005.11401v4`), `'multi-layer completeness framework'` (`2611.41053v1`), and `'outcome-supervised reinforcement learning'` (`2505.17447v1`).
 5. **Named `Metric` entities are under-extracted (`0.32` F1) or over-qualified:** Missed metrics like `'query latency'`, `'top-ranked provenance precision'` (`2209.14290v1`), `'Context Recall'`, `'Faithfulness'`, `'Answer Relevance'` (`2508.05660v1`), and `'response-level completeness'` (`2611.41053v1`); added extra modifiers in `2611.39967v1` (`'average answer accuracy'`, `'trajectory-level correctness-discrimination AUROC'`).
 6. **Occasional over-eager relations:** In `2403.04317v2`, extracted `(MAC) -IMPROVES-> (RAGs)` from *"combined with and improve"* (augmentation, not beating); in `2505.17447v1`, typed `'retrieval-augmented generation'` as `Task` instead of `Method`.
+
+## Day 9: Prompt tuning log (`20` dev abstracts; final held-out eval on abstracts `21`–`100`)
+
+| Version | What changed | Entity F1 (span+type) | Relation F1 |
+|---|---|---:|---:|
+| v1 | Initial prompt + 2 invented few-shot examples | 0.54 | 0.38 |
+| v2 | Added abbreviation-only rule (`ABBR` not `Full Name (ABBR)`), stripped trailing generic words (`system`, `dataset`, `benchmark`), added metric examples, tightened `IMPROVES` to explicit head-to-head outperformance, added 3rd invented few-shot example | 0.74 | 0.57 |
+
+- **Per-type gains in `v2`:** `Method` F1 `0.51 -> 0.87`, `Dataset` F1 `0.74 -> 0.91` (`1.00` recall), `Metric` F1 `0.32 -> 0.51`, `EVALUATED_ON` F1 `0.67 -> 0.97`, `USED_FOR` F1 `0.20 -> 0.37`.
+- **Decision:** Freeze `PROMPT_VERSION = "v2"` for the full dataset run (Day 10). Note that `v2` was tuned on the 20-abstract dev set; final unbiased numbers will come from the held-out `~100`-abstract evaluation set (Days 25–27).

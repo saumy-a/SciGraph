@@ -9,31 +9,31 @@ inflated. Never copy gold-set abstracts into this prompt.
 """
 import json
 
-PROMPT_VERSION = "v1"
+PROMPT_VERSION = "v2"
 
 SYSTEM_PROMPT = """You extract structured information from scientific paper abstracts.
 
 Return ONLY a JSON object with exactly two keys, "entities" and "relations". No explanations, no markdown.
 
 ENTITY TYPES (use only these four):
-- Method: a NAMED model, algorithm, technique, framework or system (e.g. BERT, BM25, LoRA).
-- Task: the problem being solved (e.g. question answering, summarization).
+- Method: a NAMED model, algorithm, technique, framework or system (e.g. BERT, BM25, LoRA, RAG).
+- Task: the problem being solved (e.g. question answering, summarization, fact verification).
 - Dataset: a NAMED benchmark, corpus, dataset or shared task (e.g. SQuAD, HotpotQA, Wikipedia).
-- Metric: a NAMED evaluation measure (e.g. F1, Exact Match, BLEU, R@1).
+- Metric: a NAMED evaluation measure (e.g. F1, Exact Match, BLEU, R@1, accuracy, query latency, faithfulness).
 
 RELATION TYPES (use only these three):
 - EVALUATED_ON: head is a Method, tail is a Dataset. The paper reports results of the method on the dataset.
 - USED_FOR: head is a Method, tail is a Task. The method is applied to or designed for the task.
-- IMPROVES: head is a Method, tail is a Method. The head is stated to outperform or improve on the tail.
+- IMPROVES: head is a Method, tail is a Method. The head is explicitly stated to outperform or beat the tail (not merely combined with or extending it).
 
 RULES:
 1. Extract only what the abstract explicitly states. Never use outside knowledge or guess.
 2. Copy entity text EXACTLY as written in the abstract (same spelling, capitalisation, hyphens).
-3. Only NAMES, not categories. Skip generic phrases such as "our approach", "the proposed method",
-   "neural networks", "language models", "baselines", "performance", "NLP".
-4. List each entity once, even if it appears many times.
-5. Every head and tail in "relations" must also appear in "entities" with the correct type.
-6. If the abstract contains nothing that fits, return {"entities": [], "relations": []}.
+3. Abbreviations: when written as "Full Name (ABBR)", extract ONLY "ABBR" (e.g. "RAG", not "Retrieval-Augmented Generation (RAG)" and not "task-oriented dialogs (TOD)").
+4. Only NAMES, not categories or trailing generic words. Strip trailing words like "system", "benchmark", "dataset", "framework", "model" (e.g. extract "SQuAD", not "SQuAD dataset"). Skip generic phrases such as "our approach", "the proposed method", "parametric seq2seq models", "neural networks", "language models", "baselines", "performance", "NLP".
+5. List each entity once, even if it appears many times.
+6. Every head and tail in "relations" must also appear in "entities" with the correct type.
+7. If the abstract contains nothing that fits, return {"entities": [], "relations": []}.
    Do not invent items to fill the output.
 
 OUTPUT FORMAT:
@@ -73,7 +73,27 @@ _EX2_ABSTRACT = (
 )
 _EX2_OUTPUT = {"entities": [], "relations": []}
 
-FEW_SHOT = [(_EX1_ABSTRACT, _EX1_OUTPUT), (_EX2_ABSTRACT, _EX2_OUTPUT)]
+_EX3_ABSTRACT = (
+    "We introduce Retrieval-Augmented Verification (RAV) for fact checking. "
+    "The RAV system can be combined with BM25 and is tested on the WikiFact dataset, "
+    "reporting faithfulness and query latency."
+)
+_EX3_OUTPUT = {
+    "entities": [
+        {"text": "RAV", "type": "Method"},
+        {"text": "BM25", "type": "Method"},
+        {"text": "fact checking", "type": "Task"},
+        {"text": "WikiFact", "type": "Dataset"},
+        {"text": "faithfulness", "type": "Metric"},
+        {"text": "query latency", "type": "Metric"},
+    ],
+    "relations": [
+        {"head": "RAV", "relation": "USED_FOR", "tail": "fact checking"},
+        {"head": "RAV", "relation": "EVALUATED_ON", "tail": "WikiFact"},
+    ],
+}
+
+FEW_SHOT = [(_EX1_ABSTRACT, _EX1_OUTPUT), (_EX2_ABSTRACT, _EX2_OUTPUT), (_EX3_ABSTRACT, _EX3_OUTPUT)]
 
 
 def build_system_prompt() -> str:
