@@ -6,7 +6,7 @@
 |---|---:|---:|---:|
 | SciSpaCy v1 (naive) | 0.14 | 0.09 | 0.00 |
 | SciSpaCy v2 (name filter) | 0.31 | 0.21 | 0.02 |
-| LLM (structured output) | ? | ? | ? |
+| LLM prompt v1 (`openai/gpt-oss-120b`) | 0.54 | 0.54 | 0.38 |
 | LLM + entity resolution | ? | ? | ? |
 
 ### Per-type breakdown (Baseline v2, `288` predicted vs. `119` gold entities)
@@ -51,3 +51,12 @@ Tested `python src/extraction/llm_extractor.py --n 3` (`data/processed/llm_test_
 - **Cache check:** Second `--all` run returned `From cache: 20, Real API calls: 0` in `0s` (`20` JSON files in `data/cache/llm/`).
 - **Timing & rate limits:** `7s` for the first `3` papers + `197s` for the remaining `17` papers (`204s` / `~3.4 min` total for `20` papers, `~10.2s/paper`). With `LLM_MIN_DELAY=2`, Groq returned `429 Too Many Requests` frequently and exponential backoff handled every retry automatically.
 - **Day 10 estimate:** At `~3.4 min` per 20 papers, all `3,471` collected abstracts would take `~9.8 hours` (and may hit Groq daily token/request limits). Before Day 10, raise `LLM_MIN_DELAY` (e.g., `5`–`10`s), check Groq's daily limits (or consider `openai/gpt-oss-20b` / splitting across days with the cache).
+
+## Day 8: LLM prompt v1 evaluation & observations (`reports/llm_predictions_gold_v1_failures.md`)
+
+1. **Big jump over baseline:** Typed Entity F1 rose from `0.21` (SciSpaCy v2) to `0.54`, and Relation F1 rose from `0.02` to `0.38`. `Entities (span)` and `Entities (span + type)` are both `0.54`, showing the LLM almost always assigns the right type when it gets the span right (`Dataset` F1 `0.74`, `EVALUATED_ON` F1 `0.67`, `IMPROVES` F1 `0.50`).
+2. **Parenthetical abbreviations (`Full Name (ABBR)`) are the #1 exact-match killer:** In 9+ papers (`2005.11401v4`, `2305.15344v1`, `2403.04317v2`, `2104.08610v1`, `2612.01132v1`, `2310.09089v2`, `2611.41053v1`, `2109.07263v2`), the LLM extracted `'Retrieval-Augmented Generation (RAG)'` or `'Supervised Fine-tuning (SFT)'` instead of `'RAG'` / `'SFT'` — which also breaks every relation using that entity (`USED_FOR` F1 is `0.20`).
+3. **Trailing generic words attached to names:** In `2104.08610v1`, the LLM included `'KGI0 system'`, `'KILT benchmark'`, and `'zsRE dataset'` instead of `'KGI0'`, `'KILT'`, and `'zsRE'`.
+4. **Some generic/descriptive phrases still extracted as `Method`:** Examples include `'parametric seq2seq models'` and `'task-specific retrieve-and-extract architectures'` (`2005.11401v4`), `'multi-layer completeness framework'` (`2611.41053v1`), and `'outcome-supervised reinforcement learning'` (`2505.17447v1`).
+5. **Named `Metric` entities are under-extracted (`0.32` F1) or over-qualified:** Missed metrics like `'query latency'`, `'top-ranked provenance precision'` (`2209.14290v1`), `'Context Recall'`, `'Faithfulness'`, `'Answer Relevance'` (`2508.05660v1`), and `'response-level completeness'` (`2611.41053v1`); added extra modifiers in `2611.39967v1` (`'average answer accuracy'`, `'trajectory-level correctness-discrimination AUROC'`).
+6. **Occasional over-eager relations:** In `2403.04317v2`, extracted `(MAC) -IMPROVES-> (RAGs)` from *"combined with and improve"* (augmentation, not beating); in `2505.17447v1`, typed `'retrieval-augmented generation'` as `Task` instead of `Method`.
