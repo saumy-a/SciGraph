@@ -1,0 +1,3365 @@
+[
+  {
+    "paper_id": "2612.04126v1",
+    "entities": [
+      {
+        "text": "BugHunter",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "automated GUI testing",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "BugHunter",
+        "relation": "USED_FOR",
+        "tail": "automated GUI testing"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.03679v1",
+    "entities": [
+      {
+        "text": "LEAN",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "context compression",
+        "type": "Task"
+      },
+      {
+        "text": "compression latency",
+        "type": "Metric"
+      },
+      {
+        "text": "compression rate",
+        "type": "Metric"
+      },
+      {
+        "text": "answer quality",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "LEAN",
+        "relation": "USED_FOR",
+        "tail": "context compression"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.03623v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "value-wise pipeline",
+        "type": "Method"
+      },
+      {
+        "text": "record-wise pipeline",
+        "type": "Method"
+      },
+      {
+        "text": "adaptive RAG pipeline",
+        "type": "Method"
+      },
+      {
+        "text": "Web-to-Table",
+        "type": "Method"
+      },
+      {
+        "text": "fill table cells",
+        "type": "Task"
+      },
+      {
+        "text": "W2T-Bench",
+        "type": "Dataset"
+      },
+      {
+        "text": "cell accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "precision",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "fill table cells"
+      },
+      {
+        "head": "value-wise pipeline",
+        "relation": "USED_FOR",
+        "tail": "fill table cells"
+      },
+      {
+        "head": "record-wise pipeline",
+        "relation": "USED_FOR",
+        "tail": "fill table cells"
+      },
+      {
+        "head": "adaptive RAG pipeline",
+        "relation": "USED_FOR",
+        "tail": "fill table cells"
+      },
+      {
+        "head": "value-wise pipeline",
+        "relation": "EVALUATED_ON",
+        "tail": "W2T-Bench"
+      },
+      {
+        "head": "record-wise pipeline",
+        "relation": "EVALUATED_ON",
+        "tail": "W2T-Bench"
+      },
+      {
+        "head": "adaptive RAG pipeline",
+        "relation": "EVALUATED_ON",
+        "tail": "W2T-Bench"
+      },
+      {
+        "head": "adaptive RAG pipeline",
+        "relation": "IMPROVES",
+        "tail": "value-wise pipeline"
+      },
+      {
+        "head": "adaptive RAG pipeline",
+        "relation": "IMPROVES",
+        "tail": "record-wise pipeline"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.03596v1",
+    "entities": [
+      {
+        "text": "ENCORE",
+        "type": "Method"
+      },
+      {
+        "text": "Tiptoe",
+        "type": "Method"
+      },
+      {
+        "text": "PACMANN",
+        "type": "Method"
+      },
+      {
+        "text": "PILLAR",
+        "type": "Method"
+      },
+      {
+        "text": "pr",
+        "type": "Method"
+      },
+      {
+        "text": "PIR",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Information retrieval",
+        "type": "Task"
+      },
+      {
+        "text": "NQ",
+        "type": "Dataset"
+      },
+      {
+        "text": "nDCG@10",
+        "type": "Metric"
+      },
+      {
+        "text": "ANN recall@10",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "ENCORE",
+        "relation": "USED_FOR",
+        "tail": "Information retrieval"
+      },
+      {
+        "head": "ENCORE",
+        "relation": "EVALUATED_ON",
+        "tail": "NQ"
+      },
+      {
+        "head": "ENCORE",
+        "relation": "IMPROVES",
+        "tail": "Tiptoe"
+      },
+      {
+        "head": "ENCORE",
+        "relation": "IMPROVES",
+        "tail": "PACMANN"
+      },
+      {
+        "head": "ENCORE",
+        "relation": "IMPROVES",
+        "tail": "PILLAR"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.03246v1",
+    "entities": [
+      {
+        "text": "Video-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ANCHOR",
+        "type": "Method"
+      },
+      {
+        "text": "answer questions about long videos",
+        "type": "Task"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "single-pass accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Video-RAG",
+        "relation": "USED_FOR",
+        "tail": "answer questions about long videos"
+      },
+      {
+        "head": "ANCHOR",
+        "relation": "USED_FOR",
+        "tail": "answer questions about long videos"
+      },
+      {
+        "head": "ANCHOR",
+        "relation": "IMPROVES",
+        "tail": "Video-RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.02878v1",
+    "entities": [
+      {
+        "text": "Loop2Scenic",
+        "type": "Method"
+      },
+      {
+        "text": "multimodal driving scenario generation",
+        "type": "Task"
+      },
+      {
+        "text": "compilation success rate",
+        "type": "Metric"
+      },
+      {
+        "text": "framework accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "Mean scenario quality",
+        "type": "Metric"
+      },
+      {
+        "text": "SafeBench scores",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Loop2Scenic",
+        "relation": "USED_FOR",
+        "tail": "multimodal driving scenario generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.02851v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "DS3001",
+        "type": "Dataset"
+      },
+      {
+        "text": "correctness",
+        "type": "Metric"
+      },
+      {
+        "text": "context recall",
+        "type": "Metric"
+      },
+      {
+        "text": "groundedness",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "DS3001"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.02668v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "generate assignments",
+        "type": "Task"
+      },
+      {
+        "text": "iterations needed to produce functional assignments",
+        "type": "Metric"
+      },
+      {
+        "text": "hallucination rate",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "generate assignments"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.02208v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GovernRAG",
+        "type": "Method"
+      },
+      {
+        "text": "task success",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2612.02053v1",
+    "entities": [
+      {
+        "text": "CIDER",
+        "type": "Method"
+      },
+      {
+        "text": "Clarifying SCIs",
+        "type": "Task"
+      },
+      {
+        "text": "correctness",
+        "type": "Metric"
+      },
+      {
+        "text": "completeness",
+        "type": "Metric"
+      },
+      {
+        "text": "faithfulness",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "CIDER",
+        "relation": "USED_FOR",
+        "tail": "Clarifying SCIs"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.01982v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "BM25",
+        "type": "Method"
+      },
+      {
+        "text": "BGE-M3",
+        "type": "Method"
+      },
+      {
+        "text": "hybrid retrieval",
+        "type": "Method"
+      },
+      {
+        "text": "Oracle retrieval",
+        "type": "Method"
+      },
+      {
+        "text": "question answering",
+        "type": "Task"
+      },
+      {
+        "text": "SQAD",
+        "type": "Dataset"
+      },
+      {
+        "text": "SiQuAD",
+        "type": "Dataset"
+      },
+      {
+        "text": "SinhalaMMLU",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      },
+      {
+        "head": "BM25",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      },
+      {
+        "head": "BGE-M3",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      },
+      {
+        "head": "hybrid retrieval",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      },
+      {
+        "head": "Oracle retrieval",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "SQAD"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "SiQuAD"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "SinhalaMMLU"
+      },
+      {
+        "head": "BM25",
+        "relation": "EVALUATED_ON",
+        "tail": "SQAD"
+      },
+      {
+        "head": "BM25",
+        "relation": "EVALUATED_ON",
+        "tail": "SiQuAD"
+      },
+      {
+        "head": "BM25",
+        "relation": "EVALUATED_ON",
+        "tail": "SinhalaMMLU"
+      },
+      {
+        "head": "BGE-M3",
+        "relation": "EVALUATED_ON",
+        "tail": "SQAD"
+      },
+      {
+        "head": "BGE-M3",
+        "relation": "EVALUATED_ON",
+        "tail": "SiQuAD"
+      },
+      {
+        "head": "BGE-M3",
+        "relation": "EVALUATED_ON",
+        "tail": "SinhalaMMLU"
+      },
+      {
+        "head": "hybrid retrieval",
+        "relation": "EVALUATED_ON",
+        "tail": "SQAD"
+      },
+      {
+        "head": "hybrid retrieval",
+        "relation": "EVALUATED_ON",
+        "tail": "SiQuAD"
+      },
+      {
+        "head": "hybrid retrieval",
+        "relation": "EVALUATED_ON",
+        "tail": "SinhalaMMLU"
+      },
+      {
+        "head": "BGE-M3",
+        "relation": "IMPROVES",
+        "tail": "BM25"
+      },
+      {
+        "head": "Oracle retrieval",
+        "relation": "IMPROVES",
+        "tail": "hybrid retrieval"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.01979v1",
+    "entities": [
+      {
+        "text": "SynCoRAG",
+        "type": "Method"
+      },
+      {
+        "text": "Personalized PageRank",
+        "type": "Method"
+      },
+      {
+        "text": "multi-hop question answering",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "SynCoRAG",
+        "relation": "USED_FOR",
+        "tail": "multi-hop question answering"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.01614v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "knowledge-intensive reasoning",
+        "type": "Task"
+      },
+      {
+        "text": "predictive accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "retrieval efficiency",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "knowledge-intensive reasoning"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.01339v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GFR",
+        "type": "Method"
+      },
+      {
+        "text": "ir",
+        "type": "Task"
+      },
+      {
+        "text": "NTCIR FairWeb-1/2",
+        "type": "Dataset"
+      },
+      {
+        "text": "TREC 2021/2022 Fair Ranking",
+        "type": "Dataset"
+      },
+      {
+        "text": "GF",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "ir"
+      },
+      {
+        "head": "GFR",
+        "relation": "EVALUATED_ON",
+        "tail": "NTCIR FairWeb-1/2"
+      },
+      {
+        "head": "GFR",
+        "relation": "EVALUATED_ON",
+        "tail": "TREC 2021/2022 Fair Ranking"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "NTCIR FairWeb-1/2"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "TREC 2021/2022 Fair Ranking"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.01304v1",
+    "entities": [
+      {
+        "text": "GenAI",
+        "type": "Method"
+      },
+      {
+        "text": "LLMs",
+        "type": "Method"
+      },
+      {
+        "text": "prompt engineering",
+        "type": "Method"
+      },
+      {
+        "text": "retrieval-augmented generation",
+        "type": "Method"
+      },
+      {
+        "text": "fine-tuning",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2612.01288v1",
+    "entities": [
+      {
+        "text": "CARVE",
+        "type": "Method"
+      },
+      {
+        "text": "CacheBlend",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Entity-Linked Planner",
+        "type": "Method"
+      },
+      {
+        "text": "Position-Aware KV Scaling",
+        "type": "Method"
+      },
+      {
+        "text": "F1",
+        "type": "Metric"
+      },
+      {
+        "text": "TTFT",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "CARVE",
+        "relation": "IMPROVES",
+        "tail": "CacheBlend"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.01200v1",
+    "entities": [
+      {
+        "text": "EGBO",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GRPO",
+        "type": "Method"
+      },
+      {
+        "text": "Base-GRPO",
+        "type": "Method"
+      },
+      {
+        "text": "QA",
+        "type": "Task"
+      },
+      {
+        "text": "HotpotQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "EM",
+        "type": "Metric"
+      },
+      {
+        "text": "F1",
+        "type": "Metric"
+      },
+      {
+        "text": "answer accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "support-chain retention",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "EGBO",
+        "relation": "USED_FOR",
+        "tail": "QA"
+      },
+      {
+        "head": "EGBO",
+        "relation": "EVALUATED_ON",
+        "tail": "HotpotQA"
+      },
+      {
+        "head": "EGBO",
+        "relation": "IMPROVES",
+        "tail": "Base-GRPO"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.01132v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "CARE",
+        "type": "Method"
+      },
+      {
+        "text": "QA",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "CARE",
+        "relation": "USED_FOR",
+        "tail": "QA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.01130v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "BM25",
+        "type": "Method"
+      },
+      {
+        "text": "Qwen2.5-1.5B",
+        "type": "Method"
+      },
+      {
+        "text": "Llama-3.2-1B",
+        "type": "Method"
+      },
+      {
+        "text": "Phi-3 Mini Q4",
+        "type": "Method"
+      },
+      {
+        "text": "legal RAG",
+        "type": "Task"
+      },
+      {
+        "text": "AILA",
+        "type": "Dataset"
+      },
+      {
+        "text": "structural usability rate",
+        "type": "Metric"
+      },
+      {
+        "text": "Citation-grounded response rate",
+        "type": "Metric"
+      },
+      {
+        "text": "citation precision",
+        "type": "Metric"
+      },
+      {
+        "text": "mean end-to-end throughput",
+        "type": "Metric"
+      },
+      {
+        "text": "mean time to first token",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "legal RAG"
+      },
+      {
+        "head": "BM25",
+        "relation": "USED_FOR",
+        "tail": "legal RAG"
+      },
+      {
+        "head": "Qwen2.5-1.5B",
+        "relation": "USED_FOR",
+        "tail": "legal RAG"
+      },
+      {
+        "head": "Llama-3.2-1B",
+        "relation": "USED_FOR",
+        "tail": "legal RAG"
+      },
+      {
+        "head": "Phi-3 Mini Q4",
+        "relation": "USED_FOR",
+        "tail": "legal RAG"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "AILA"
+      },
+      {
+        "head": "BM25",
+        "relation": "EVALUATED_ON",
+        "tail": "AILA"
+      },
+      {
+        "head": "Qwen2.5-1.5B",
+        "relation": "EVALUATED_ON",
+        "tail": "AILA"
+      },
+      {
+        "head": "Llama-3.2-1B",
+        "relation": "EVALUATED_ON",
+        "tail": "AILA"
+      },
+      {
+        "head": "Phi-3 Mini Q4",
+        "relation": "EVALUATED_ON",
+        "tail": "AILA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.00859v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Spar",
+        "type": "Method"
+      },
+      {
+        "text": "knowledge poisoning",
+        "type": "Task"
+      },
+      {
+        "text": "attack success rate",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Spar",
+        "relation": "USED_FOR",
+        "tail": "knowledge poisoning"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.00825v1",
+    "entities": [
+      {
+        "text": "PISCO",
+        "type": "Method"
+      },
+      {
+        "text": "xRAG",
+        "type": "Method"
+      },
+      {
+        "text": "ICAE",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2612.00801v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "TCACS",
+        "type": "Method"
+      },
+      {
+        "text": "knowledge extraction attacks",
+        "type": "Task"
+      },
+      {
+        "text": "Chunk Recovery Rate",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "TCACS",
+        "relation": "USED_FOR",
+        "tail": "knowledge extraction attacks"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.00323v1",
+    "entities": [
+      {
+        "text": "GLIMPSE",
+        "type": "Method"
+      },
+      {
+        "text": "gpt-5.5",
+        "type": "Method"
+      },
+      {
+        "text": "gpt-5.4-mini",
+        "type": "Method"
+      },
+      {
+        "text": "GeoPlan-Bench",
+        "type": "Dataset"
+      },
+      {
+        "text": "execution accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GLIMPSE",
+        "relation": "EVALUATED_ON",
+        "tail": "GeoPlan-Bench"
+      },
+      {
+        "head": "gpt-5.5",
+        "relation": "EVALUATED_ON",
+        "tail": "GeoPlan-Bench"
+      },
+      {
+        "head": "gpt-5.4-mini",
+        "relation": "EVALUATED_ON",
+        "tail": "GeoPlan-Bench"
+      },
+      {
+        "head": "GLIMPSE",
+        "relation": "IMPROVES",
+        "tail": "gpt-5.5"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.41367v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "BM25",
+        "type": "Method"
+      },
+      {
+        "text": "point-wise cross-encoder",
+        "type": "Method"
+      },
+      {
+        "text": "list-wise LLM reranker",
+        "type": "Method"
+      },
+      {
+        "text": "FEVER",
+        "type": "Dataset"
+      },
+      {
+        "text": "SICK",
+        "type": "Dataset"
+      },
+      {
+        "text": "MS MARCO",
+        "type": "Dataset"
+      },
+      {
+        "text": "TREC-DL",
+        "type": "Dataset"
+      },
+      {
+        "text": "F1",
+        "type": "Metric"
+      },
+      {
+        "text": "nDCG@10",
+        "type": "Metric"
+      },
+      {
+        "text": "precision",
+        "type": "Metric"
+      },
+      {
+        "text": "recall",
+        "type": "Metric"
+      },
+      {
+        "text": "answer accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "context F1",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "FEVER"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "SICK"
+      },
+      {
+        "head": "point-wise cross-encoder",
+        "relation": "EVALUATED_ON",
+        "tail": "TREC-DL"
+      },
+      {
+        "head": "list-wise LLM reranker",
+        "relation": "EVALUATED_ON",
+        "tail": "TREC-DL"
+      },
+      {
+        "head": "BM25",
+        "relation": "EVALUATED_ON",
+        "tail": "MS MARCO"
+      },
+      {
+        "head": "point-wise cross-encoder",
+        "relation": "IMPROVES",
+        "tail": "BM25"
+      },
+      {
+        "head": "list-wise LLM reranker",
+        "relation": "IMPROVES",
+        "tail": "BM25"
+      },
+      {
+        "head": "list-wise LLM reranker",
+        "relation": "IMPROVES",
+        "tail": "point-wise cross-encoder"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.41192v1",
+    "entities": [
+      {
+        "text": "Ledger",
+        "type": "Method"
+      },
+      {
+        "text": "HNSW",
+        "type": "Method"
+      },
+      {
+        "text": "Ball-tree",
+        "type": "Method"
+      },
+      {
+        "text": "retrieval-augmented generation",
+        "type": "Task"
+      },
+      {
+        "text": "recall",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Ledger",
+        "relation": "USED_FOR",
+        "tail": "retrieval-augmented generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.41116v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "$\\mathbf{P}^3 \\mathbf{A}$",
+        "type": "Method"
+      },
+      {
+        "text": "poisoning attacks",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "$\\mathbf{P}^3 \\mathbf{A}$",
+        "relation": "USED_FOR",
+        "tail": "poisoning attacks"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.41053v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ESG KPI extraction",
+        "type": "Task"
+      },
+      {
+        "text": "completeness",
+        "type": "Metric"
+      },
+      {
+        "text": "cost",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "ESG KPI extraction"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.40712v2",
+    "entities": [
+      {
+        "text": "Matrix",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "LAION",
+        "type": "Dataset"
+      },
+      {
+        "text": "Recall@100",
+        "type": "Metric"
+      },
+      {
+        "text": "throughput",
+        "type": "Metric"
+      },
+      {
+        "text": "distance computations",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Matrix",
+        "relation": "EVALUATED_ON",
+        "tail": "LAION"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.40458v1",
+    "entities": [
+      {
+        "text": "M2M100 1.2B",
+        "type": "Method"
+      },
+      {
+        "text": "LoRA",
+        "type": "Method"
+      },
+      {
+        "text": "Gemma 3 4B",
+        "type": "Method"
+      },
+      {
+        "text": "Gemma 3 4B with RAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "translation",
+        "type": "Task"
+      },
+      {
+        "text": "COMET",
+        "type": "Metric"
+      },
+      {
+        "text": "BLEU",
+        "type": "Metric"
+      },
+      {
+        "text": "chrF",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "M2M100 1.2B",
+        "relation": "USED_FOR",
+        "tail": "translation"
+      },
+      {
+        "head": "LoRA",
+        "relation": "USED_FOR",
+        "tail": "translation"
+      },
+      {
+        "head": "Gemma 3 4B",
+        "relation": "USED_FOR",
+        "tail": "translation"
+      },
+      {
+        "head": "Gemma 3 4B with RAG",
+        "relation": "USED_FOR",
+        "tail": "translation"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "translation"
+      },
+      {
+        "head": "Gemma 3 4B with RAG",
+        "relation": "IMPROVES",
+        "tail": "Gemma 3 4B"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.40413v1",
+    "entities": [
+      {
+        "text": "SieveVL-0.8B",
+        "type": "Method"
+      },
+      {
+        "text": "CLIP",
+        "type": "Method"
+      },
+      {
+        "text": "Null-Cal",
+        "type": "Method"
+      },
+      {
+        "text": "Multimodal retrieval-augmented generation",
+        "type": "Task"
+      },
+      {
+        "text": "MRAG-Bench",
+        "type": "Dataset"
+      },
+      {
+        "text": "XFUND",
+        "type": "Dataset"
+      },
+      {
+        "text": "MP-DocVQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "FUNSD",
+        "type": "Dataset"
+      },
+      {
+        "text": "ICDAR RRC MP-DocVQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "Hit@5",
+        "type": "Metric"
+      },
+      {
+        "text": "Recall@10",
+        "type": "Metric"
+      },
+      {
+        "text": "Band Hit@1",
+        "type": "Metric"
+      },
+      {
+        "text": "ANLS",
+        "type": "Metric"
+      },
+      {
+        "text": "isolated answer-page accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "Top-2 ANLS",
+        "type": "Metric"
+      },
+      {
+        "text": "latency",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "SieveVL-0.8B",
+        "relation": "USED_FOR",
+        "tail": "Multimodal retrieval-augmented generation"
+      },
+      {
+        "head": "Null-Cal",
+        "relation": "USED_FOR",
+        "tail": "Multimodal retrieval-augmented generation"
+      },
+      {
+        "head": "SieveVL-0.8B",
+        "relation": "EVALUATED_ON",
+        "tail": "MRAG-Bench"
+      },
+      {
+        "head": "SieveVL-0.8B",
+        "relation": "EVALUATED_ON",
+        "tail": "XFUND"
+      },
+      {
+        "head": "SieveVL-0.8B",
+        "relation": "EVALUATED_ON",
+        "tail": "MP-DocVQA"
+      },
+      {
+        "head": "SieveVL-0.8B",
+        "relation": "EVALUATED_ON",
+        "tail": "FUNSD"
+      },
+      {
+        "head": "SieveVL-0.8B",
+        "relation": "EVALUATED_ON",
+        "tail": "ICDAR RRC MP-DocVQA"
+      },
+      {
+        "head": "Null-Cal",
+        "relation": "EVALUATED_ON",
+        "tail": "MRAG-Bench"
+      },
+      {
+        "head": "Null-Cal",
+        "relation": "EVALUATED_ON",
+        "tail": "MP-DocVQA"
+      },
+      {
+        "head": "CLIP",
+        "relation": "EVALUATED_ON",
+        "tail": "MRAG-Bench"
+      },
+      {
+        "head": "SieveVL-0.8B",
+        "relation": "IMPROVES",
+        "tail": "CLIP"
+      }
+    ]
+  },
+  {
+    "paper_id": "2612.00061v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "C2PA",
+        "type": "Method"
+      },
+      {
+        "text": "provenance-aware retrieval",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "C2PA",
+        "relation": "USED_FOR",
+        "tail": "provenance-aware retrieval"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.39979v1",
+    "entities": [
+      {
+        "text": "TempoRAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "TempRALM",
+        "type": "Method"
+      },
+      {
+        "text": "DeBERTa-v3",
+        "type": "Method"
+      },
+      {
+        "text": "rule router",
+        "type": "Method"
+      },
+      {
+        "text": "regex-label router",
+        "type": "Method"
+      },
+      {
+        "text": "TimeQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "exact match",
+        "type": "Metric"
+      },
+      {
+        "text": "containment",
+        "type": "Metric"
+      },
+      {
+        "text": "counterfactual-probe accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "confidence ECE",
+        "type": "Metric"
+      },
+      {
+        "text": "latency",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "TempoRAG",
+        "relation": "EVALUATED_ON",
+        "tail": "TimeQA"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "TimeQA"
+      },
+      {
+        "head": "TempRALM",
+        "relation": "EVALUATED_ON",
+        "tail": "TimeQA"
+      },
+      {
+        "head": "TempoRAG",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      },
+      {
+        "head": "TempoRAG",
+        "relation": "IMPROVES",
+        "tail": "TempRALM"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.39967v1",
+    "entities": [
+      {
+        "text": "ViBES",
+        "type": "Method"
+      },
+      {
+        "text": "ViBES-Lens",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "evidence-grounded reasoning",
+        "type": "Task"
+      },
+      {
+        "text": "MC-Search",
+        "type": "Dataset"
+      },
+      {
+        "text": "WebQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "SAGE",
+        "type": "Dataset"
+      },
+      {
+        "text": "answer accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "gold-evidence recall",
+        "type": "Metric"
+      },
+      {
+        "text": "AUROC",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "ViBES",
+        "relation": "USED_FOR",
+        "tail": "evidence-grounded reasoning"
+      },
+      {
+        "head": "ViBES",
+        "relation": "EVALUATED_ON",
+        "tail": "MC-Search"
+      },
+      {
+        "head": "ViBES",
+        "relation": "EVALUATED_ON",
+        "tail": "WebQA"
+      },
+      {
+        "head": "ViBES",
+        "relation": "EVALUATED_ON",
+        "tail": "SAGE"
+      },
+      {
+        "head": "ViBES",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.39866v1",
+    "entities": [
+      {
+        "text": "FAIRP",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Clean-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "InfoSeek",
+        "type": "Dataset"
+      },
+      {
+        "text": "ASR",
+        "type": "Metric"
+      },
+      {
+        "text": "knowledge base (KB) poisoning attacks",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "FAIRP",
+        "relation": "USED_FOR",
+        "tail": "knowledge base (KB) poisoning attacks"
+      },
+      {
+        "head": "FAIRP",
+        "relation": "EVALUATED_ON",
+        "tail": "InfoSeek"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.38913v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "MAP-Bench",
+        "type": "Dataset"
+      },
+      {
+        "text": "OpenAlex",
+        "type": "Dataset"
+      },
+      {
+        "text": "latency",
+        "type": "Metric"
+      },
+      {
+        "text": "resource usage",
+        "type": "Metric"
+      },
+      {
+        "text": "query complexity",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2611.38590v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "PoliFrameQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "question answering",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "PoliFrameQA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.38297v1",
+    "entities": [
+      {
+        "text": "LARR",
+        "type": "Method"
+      },
+      {
+        "text": "LARR-S",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "SQuAD",
+        "type": "Dataset"
+      },
+      {
+        "text": "hit@10",
+        "type": "Metric"
+      },
+      {
+        "text": "mean latency",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "LARR",
+        "relation": "EVALUATED_ON",
+        "tail": "SQuAD"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.38190v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Sequential Monte Carlo",
+        "type": "Method"
+      },
+      {
+        "text": "Bayesian verification",
+        "type": "Method"
+      },
+      {
+        "text": "PPO",
+        "type": "Method"
+      },
+      {
+        "text": "Qwen3-235B",
+        "type": "Method"
+      },
+      {
+        "text": "noise-corrected contrast error",
+        "type": "Metric"
+      },
+      {
+        "text": "Brier score",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2611.37839v1",
+    "entities": [
+      {
+        "text": "score-entropy pilot",
+        "type": "Method"
+      },
+      {
+        "text": "open-domain question answering",
+        "type": "Task"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2611.37484v1",
+    "entities": [
+      {
+        "text": "reactive assistant",
+        "type": "Method"
+      },
+      {
+        "text": "proactive interviewer",
+        "type": "Method"
+      },
+      {
+        "text": "Voting Advice Applications",
+        "type": "Task"
+      },
+      {
+        "text": "usability ratings",
+        "type": "Metric"
+      },
+      {
+        "text": "political interest",
+        "type": "Metric"
+      },
+      {
+        "text": "vote certainty",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "reactive assistant",
+        "relation": "USED_FOR",
+        "tail": "Voting Advice Applications"
+      },
+      {
+        "head": "proactive interviewer",
+        "relation": "USED_FOR",
+        "tail": "Voting Advice Applications"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.37400v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "BGE-M3",
+        "type": "Method"
+      },
+      {
+        "text": "retrieval-augmented generation",
+        "type": "Task"
+      },
+      {
+        "text": "exact verification",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "retrieval-augmented generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.36773v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ShieldRAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2611.36485v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GRPO",
+        "type": "Method"
+      },
+      {
+        "text": "GDPO",
+        "type": "Method"
+      },
+      {
+        "text": "PubMedQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "RAGAS Faithfulness",
+        "type": "Metric"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2611.36349v1",
+    "entities": [
+      {
+        "text": "KVFocus",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Mistral",
+        "type": "Method"
+      },
+      {
+        "text": "Qwen2.5",
+        "type": "Method"
+      },
+      {
+        "text": "Qwen3",
+        "type": "Method"
+      },
+      {
+        "text": "TTFT",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2611.36150v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "SHAP-IQ",
+        "type": "Method"
+      },
+      {
+        "text": "R^2",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2611.35803v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "RLVR",
+        "type": "Method"
+      },
+      {
+        "text": "ReCon",
+        "type": "Method"
+      },
+      {
+        "text": "multi-hop QA",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "ReCon",
+        "relation": "USED_FOR",
+        "tail": "multi-hop QA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.35738v1",
+    "entities": [
+      {
+        "text": "FARAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Policy consultation",
+        "type": "Task"
+      },
+      {
+        "text": "tokens per turn",
+        "type": "Metric"
+      },
+      {
+        "text": "sensitive-value exposure",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "FARAG",
+        "relation": "USED_FOR",
+        "tail": "Policy consultation"
+      },
+      {
+        "head": "FARAG",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.35619v1",
+    "entities": [
+      {
+        "text": "MARO",
+        "type": "Method"
+      },
+      {
+        "text": "vanilla RAG",
+        "type": "Method"
+      },
+      {
+        "text": "LightRAG",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "MARO",
+        "relation": "IMPROVES",
+        "tail": "vanilla RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2611.35302v1",
+    "entities": [
+      {
+        "text": "UniCoRn",
+        "type": "Dataset"
+      },
+      {
+        "text": "retrieval-augmented generation",
+        "type": "Task"
+      },
+      {
+        "text": "preservation of answer-critical evidence",
+        "type": "Metric"
+      },
+      {
+        "text": "reranking-pruning alignment",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2611.34188v1",
+    "entities": [
+      {
+        "text": "MINE",
+        "type": "Method"
+      },
+      {
+        "text": "indirect prompt injection",
+        "type": "Task"
+      },
+      {
+        "text": "LC-Inj-SQuAD",
+        "type": "Dataset"
+      },
+      {
+        "text": "Inj-SQuAD",
+        "type": "Dataset"
+      },
+      {
+        "text": "Inj-TriviaQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "InjecAgent",
+        "type": "Dataset"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "inference latency",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "MINE",
+        "relation": "USED_FOR",
+        "tail": "indirect prompt injection"
+      },
+      {
+        "head": "MINE",
+        "relation": "EVALUATED_ON",
+        "tail": "LC-Inj-SQuAD"
+      },
+      {
+        "head": "MINE",
+        "relation": "EVALUATED_ON",
+        "tail": "Inj-SQuAD"
+      },
+      {
+        "head": "MINE",
+        "relation": "EVALUATED_ON",
+        "tail": "Inj-TriviaQA"
+      },
+      {
+        "head": "MINE",
+        "relation": "EVALUATED_ON",
+        "tail": "InjecAgent"
+      }
+    ]
+  },
+  {
+    "paper_id": "2005.11401v4",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "open domain QA",
+        "type": "Task"
+      },
+      {
+        "text": "Wikipedia",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "open domain QA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2102.04643v1",
+    "entities": [
+      {
+        "text": "Dense Knowledge Retrieval",
+        "type": "Method"
+      },
+      {
+        "text": "Retrieval Augmented Generation",
+        "type": "Method"
+      },
+      {
+        "text": "Task-oriented Conversational Modeling with Unstructured Knowledge Access",
+        "type": "Task"
+      },
+      {
+        "text": "DSTC 9",
+        "type": "Dataset"
+      },
+      {
+        "text": "R@1",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Dense Knowledge Retrieval",
+        "relation": "USED_FOR",
+        "tail": "Task-oriented Conversational Modeling with Unstructured Knowledge Access"
+      },
+      {
+        "head": "Retrieval Augmented Generation",
+        "relation": "USED_FOR",
+        "tail": "Task-oriented Conversational Modeling with Unstructured Knowledge Access"
+      },
+      {
+        "head": "Dense Knowledge Retrieval",
+        "relation": "EVALUATED_ON",
+        "tail": "DSTC 9"
+      },
+      {
+        "head": "Retrieval Augmented Generation",
+        "relation": "EVALUATED_ON",
+        "tail": "DSTC 9"
+      }
+    ]
+  },
+  {
+    "paper_id": "2106.11517v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "question answering",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      }
+    ]
+  },
+  {
+    "paper_id": "2104.08610v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "KGI0",
+        "type": "Method"
+      },
+      {
+        "text": "slot filling",
+        "type": "Task"
+      },
+      {
+        "text": "KILT",
+        "type": "Dataset"
+      },
+      {
+        "text": "T-REx",
+        "type": "Dataset"
+      },
+      {
+        "text": "zsRE",
+        "type": "Dataset"
+      },
+      {
+        "text": "top-1",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "slot filling"
+      },
+      {
+        "head": "KGI0",
+        "relation": "USED_FOR",
+        "tail": "slot filling"
+      },
+      {
+        "head": "KGI0",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "KILT"
+      },
+      {
+        "head": "KGI0",
+        "relation": "EVALUATED_ON",
+        "tail": "T-REx"
+      },
+      {
+        "head": "KGI0",
+        "relation": "EVALUATED_ON",
+        "tail": "zsRE"
+      }
+    ]
+  },
+  {
+    "paper_id": "2109.07263v2",
+    "entities": [
+      {
+        "text": "FloNet",
+        "type": "Method"
+      },
+      {
+        "text": "FloDial",
+        "type": "Dataset"
+      },
+      {
+        "text": "task-oriented dialogs",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "FloNet",
+        "relation": "USED_FOR",
+        "tail": "task-oriented dialogs"
+      }
+    ]
+  },
+  {
+    "paper_id": "2109.03754v2",
+    "entities": [
+      {
+        "text": "Retrieval Augmented Generation",
+        "type": "Method"
+      },
+      {
+        "text": "event salience",
+        "type": "Task"
+      },
+      {
+        "text": "Shmoop",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Retrieval Augmented Generation",
+        "relation": "USED_FOR",
+        "tail": "event salience"
+      },
+      {
+        "head": "Retrieval Augmented Generation",
+        "relation": "EVALUATED_ON",
+        "tail": "Shmoop"
+      }
+    ]
+  },
+  {
+    "paper_id": "2108.13934v2",
+    "entities": [
+      {
+        "text": "dense passage retrieval",
+        "type": "Method"
+      },
+      {
+        "text": "slot filling",
+        "type": "Task"
+      },
+      {
+        "text": "T-REx",
+        "type": "Dataset"
+      },
+      {
+        "text": "zsRE",
+        "type": "Dataset"
+      },
+      {
+        "text": "TACRED",
+        "type": "Dataset"
+      },
+      {
+        "text": "KILT",
+        "type": "Dataset"
+      },
+      {
+        "text": "top-1 position",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "dense passage retrieval",
+        "relation": "USED_FOR",
+        "tail": "slot filling"
+      },
+      {
+        "head": "dense passage retrieval",
+        "relation": "EVALUATED_ON",
+        "tail": "T-REx"
+      },
+      {
+        "head": "dense passage retrieval",
+        "relation": "EVALUATED_ON",
+        "tail": "zsRE"
+      },
+      {
+        "head": "dense passage retrieval",
+        "relation": "EVALUATED_ON",
+        "tail": "TACRED"
+      },
+      {
+        "head": "dense passage retrieval",
+        "relation": "EVALUATED_ON",
+        "tail": "KILT"
+      }
+    ]
+  },
+  {
+    "paper_id": "2112.08688v2",
+    "entities": [
+      {
+        "text": "evidentiality-guided generator",
+        "type": "Method"
+      },
+      {
+        "text": "open question answering",
+        "type": "Task"
+      },
+      {
+        "text": "fact verification",
+        "type": "Task"
+      },
+      {
+        "text": "FaVIQ-Ambig",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "evidentiality-guided generator",
+        "relation": "USED_FOR",
+        "tail": "open question answering"
+      },
+      {
+        "head": "evidentiality-guided generator",
+        "relation": "USED_FOR",
+        "tail": "fact verification"
+      },
+      {
+        "head": "evidentiality-guided generator",
+        "relation": "EVALUATED_ON",
+        "tail": "FaVIQ-Ambig"
+      }
+    ]
+  },
+  {
+    "paper_id": "2202.01110v2",
+    "entities": [
+      {
+        "text": "dialogue response generation",
+        "type": "Task"
+      },
+      {
+        "text": "machine translation",
+        "type": "Task"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2204.03985v2",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "paper_id": "2209.14290v1",
+    "entities": [
+      {
+        "text": "FiD-Light",
+        "type": "Method"
+      },
+      {
+        "text": "FiD",
+        "type": "Method"
+      },
+      {
+        "text": "KILT",
+        "type": "Dataset"
+      },
+      {
+        "text": "query latency",
+        "type": "Metric"
+      },
+      {
+        "text": "provenance precision",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "FiD-Light",
+        "relation": "EVALUATED_ON",
+        "tail": "KILT"
+      },
+      {
+        "head": "FiD-Light",
+        "relation": "IMPROVES",
+        "tail": "FiD"
+      }
+    ]
+  },
+  {
+    "paper_id": "2207.03030v1",
+    "entities": [
+      {
+        "text": "fid",
+        "type": "Method"
+      },
+      {
+        "text": "KILT",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "fid",
+        "relation": "EVALUATED_ON",
+        "tail": "KILT"
+      }
+    ]
+  },
+  {
+    "paper_id": "2211.07067v1",
+    "entities": [
+      {
+        "text": "R-GQA",
+        "type": "Method"
+      },
+      {
+        "text": "Event argument extraction",
+        "type": "Task"
+      },
+      {
+        "text": "JointEnc",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "R-GQA",
+        "relation": "USED_FOR",
+        "tail": "Event argument extraction"
+      }
+    ]
+  },
+  {
+    "paper_id": "2210.12777v4",
+    "entities": [
+      {
+        "text": "Re$^3$Writer",
+        "type": "Method"
+      },
+      {
+        "text": "faithful clinical texts",
+        "type": "Task"
+      },
+      {
+        "text": "patient discharge instructions",
+        "type": "Task"
+      },
+      {
+        "text": "fluency",
+        "type": "Metric"
+      },
+      {
+        "text": "faithfulness",
+        "type": "Metric"
+      },
+      {
+        "text": "comprehensiveness",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Re$^3$Writer",
+        "relation": "USED_FOR",
+        "tail": "faithful clinical texts"
+      },
+      {
+        "head": "Re$^3$Writer",
+        "relation": "USED_FOR",
+        "tail": "patient discharge instructions"
+      }
+    ]
+  },
+  {
+    "paper_id": "2210.04873v2",
+    "entities": [
+      {
+        "text": "CORE",
+        "type": "Method"
+      },
+      {
+        "text": "CDA",
+        "type": "Method"
+      },
+      {
+        "text": "natural language inference",
+        "type": "Task"
+      },
+      {
+        "text": "sentiment analysis",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "CORE",
+        "relation": "USED_FOR",
+        "tail": "natural language inference"
+      },
+      {
+        "head": "CORE",
+        "relation": "USED_FOR",
+        "tail": "sentiment analysis"
+      }
+    ]
+  },
+  {
+    "paper_id": "2210.02627v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG-end2end",
+        "type": "Method"
+      },
+      {
+        "text": "ODQA",
+        "type": "Task"
+      },
+      {
+        "text": "COVID-19",
+        "type": "Dataset"
+      },
+      {
+        "text": "news",
+        "type": "Dataset"
+      },
+      {
+        "text": "Conversations",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG-end2end",
+        "relation": "USED_FOR",
+        "tail": "ODQA"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "ODQA"
+      },
+      {
+        "head": "RAG-end2end",
+        "relation": "EVALUATED_ON",
+        "tail": "COVID-19"
+      },
+      {
+        "head": "RAG-end2end",
+        "relation": "EVALUATED_ON",
+        "tail": "news"
+      },
+      {
+        "head": "RAG-end2end",
+        "relation": "EVALUATED_ON",
+        "tail": "Conversations"
+      },
+      {
+        "head": "RAG-end2end",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2301.02401v1",
+    "entities": [
+      {
+        "text": "poly-encoder",
+        "type": "Method"
+      },
+      {
+        "text": "persona-knowledge chat",
+        "type": "Dataset"
+      },
+      {
+        "text": "grounding",
+        "type": "Task"
+      },
+      {
+        "text": "generation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "poly-encoder",
+        "relation": "USED_FOR",
+        "tail": "generation"
+      },
+      {
+        "head": "poly-encoder",
+        "relation": "EVALUATED_ON",
+        "tail": "persona-knowledge chat"
+      }
+    ]
+  },
+  {
+    "paper_id": "2306.06851v2",
+    "entities": [
+      {
+        "text": "UniPoll",
+        "type": "Method"
+      },
+      {
+        "text": "rag",
+        "type": "Method"
+      },
+      {
+        "text": "T5",
+        "type": "Method"
+      },
+      {
+        "text": "ChatGLM3",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-3.5",
+        "type": "Method"
+      },
+      {
+        "text": "generate polls",
+        "type": "Task"
+      },
+      {
+        "text": "Chinese WeiboPolls",
+        "type": "Dataset"
+      },
+      {
+        "text": "English RedditPolls",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "UniPoll",
+        "relation": "USED_FOR",
+        "tail": "generate polls"
+      },
+      {
+        "head": "UniPoll",
+        "relation": "EVALUATED_ON",
+        "tail": "Chinese WeiboPolls"
+      },
+      {
+        "head": "UniPoll",
+        "relation": "EVALUATED_ON",
+        "tail": "English RedditPolls"
+      },
+      {
+        "head": "UniPoll",
+        "relation": "IMPROVES",
+        "tail": "T5"
+      },
+      {
+        "head": "UniPoll",
+        "relation": "IMPROVES",
+        "tail": "ChatGLM3"
+      },
+      {
+        "head": "UniPoll",
+        "relation": "IMPROVES",
+        "tail": "GPT-3.5"
+      }
+    ]
+  },
+  {
+    "paper_id": "2306.02781v4",
+    "entities": [
+      {
+        "text": "DeepSeek-V3",
+        "type": "Method"
+      },
+      {
+        "text": "DeepSeek-R1",
+        "type": "Method"
+      },
+      {
+        "text": "DeepSeek-V3.2",
+        "type": "Method"
+      },
+      {
+        "text": "DeepSeek V4",
+        "type": "Method"
+      },
+      {
+        "text": "Qwen 3",
+        "type": "Method"
+      },
+      {
+        "text": "Qwen 3.5",
+        "type": "Method"
+      },
+      {
+        "text": "GLM-5",
+        "type": "Method"
+      },
+      {
+        "text": "Kimi K2.5",
+        "type": "Method"
+      },
+      {
+        "text": "MiniMax M2.5",
+        "type": "Method"
+      },
+      {
+        "text": "LLaMA 4",
+        "type": "Method"
+      },
+      {
+        "text": "Mistral Large 3",
+        "type": "Method"
+      },
+      {
+        "text": "Gemma 3",
+        "type": "Method"
+      },
+      {
+        "text": "Phi-4",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-5.4",
+        "type": "Method"
+      },
+      {
+        "text": "Gemini 3.1 Pro",
+        "type": "Method"
+      },
+      {
+        "text": "Grok 4.20",
+        "type": "Method"
+      },
+      {
+        "text": "Claude Opus 4.6",
+        "type": "Method"
+      },
+      {
+        "text": "Chatbot Arena",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "DeepSeek-V3",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      },
+      {
+        "head": "DeepSeek-R1",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      },
+      {
+        "head": "DeepSeek-V3.2",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      },
+      {
+        "head": "DeepSeek V4",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      },
+      {
+        "head": "Qwen 3",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      },
+      {
+        "head": "Qwen 3.5",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      },
+      {
+        "head": "GLM-5",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      },
+      {
+        "head": "Kimi K2.5",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      },
+      {
+        "head": "MiniMax M2.5",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      },
+      {
+        "head": "LLaMA 4",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      },
+      {
+        "head": "Mistral Large 3",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      },
+      {
+        "head": "Gemma 3",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      },
+      {
+        "head": "Phi-4",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      },
+      {
+        "head": "GPT-5.4",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      },
+      {
+        "head": "Gemini 3.1 Pro",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      },
+      {
+        "head": "Grok 4.20",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      },
+      {
+        "head": "Claude Opus 4.6",
+        "relation": "EVALUATED_ON",
+        "tail": "Chatbot Arena"
+      }
+    ]
+  },
+  {
+    "paper_id": "2305.18846v1",
+    "entities": [
+      {
+        "text": "SURGE",
+        "type": "Method"
+      },
+      {
+        "text": "dialogue generation",
+        "type": "Task"
+      },
+      {
+        "text": "OpendialKG",
+        "type": "Dataset"
+      },
+      {
+        "text": "KOMODIS",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "SURGE",
+        "relation": "USED_FOR",
+        "tail": "dialogue generation"
+      },
+      {
+        "head": "SURGE",
+        "relation": "EVALUATED_ON",
+        "tail": "OpendialKG"
+      },
+      {
+        "head": "SURGE",
+        "relation": "EVALUATED_ON",
+        "tail": "KOMODIS"
+      }
+    ]
+  },
+  {
+    "paper_id": "2305.17740v2",
+    "entities": [
+      {
+        "text": "rag",
+        "type": "Method"
+      },
+      {
+        "text": "question-answering",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "rag",
+        "relation": "USED_FOR",
+        "tail": "question-answering"
+      }
+    ]
+  },
+  {
+    "paper_id": "2305.15344v1",
+    "entities": [
+      {
+        "text": "AS2",
+        "type": "Method"
+      },
+      {
+        "text": "GenQA",
+        "type": "Method"
+      },
+      {
+        "text": "GAVA",
+        "type": "Method"
+      },
+      {
+        "text": "answering accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "sentence-level extractive QA",
+        "type": "Task"
+      },
+      {
+        "text": "Generation-based QA",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GenQA",
+        "relation": "USED_FOR",
+        "tail": "Generation-based QA"
+      },
+      {
+        "head": "AS2",
+        "relation": "USED_FOR",
+        "tail": "sentence-level extractive QA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2305.06983v2",
+    "entities": [
+      {
+        "text": "FLARE",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2305.03660v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "text-davinci-003",
+        "type": "Method"
+      },
+      {
+        "text": "gpt-3.5-turbo",
+        "type": "Method"
+      },
+      {
+        "text": "gpt-4",
+        "type": "Method"
+      },
+      {
+        "text": "automated radiology report writing",
+        "type": "Task"
+      },
+      {
+        "text": "BERTScore",
+        "type": "Metric"
+      },
+      {
+        "text": "Semb score",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "automated radiology report writing"
+      }
+    ]
+  },
+  {
+    "paper_id": "2305.02437v3",
+    "entities": [
+      {
+        "text": "selfmem",
+        "type": "Method"
+      },
+      {
+        "text": "neural machine translation",
+        "type": "Task"
+      },
+      {
+        "text": "abstractive text summarization",
+        "type": "Task"
+      },
+      {
+        "text": "dialogue generation",
+        "type": "Task"
+      },
+      {
+        "text": "JRC-Acquis",
+        "type": "Dataset"
+      },
+      {
+        "text": "XSum",
+        "type": "Dataset"
+      },
+      {
+        "text": "BigPatent",
+        "type": "Dataset"
+      },
+      {
+        "text": "ROUGE-1",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "selfmem",
+        "relation": "USED_FOR",
+        "tail": "neural machine translation"
+      },
+      {
+        "head": "selfmem",
+        "relation": "USED_FOR",
+        "tail": "abstractive text summarization"
+      },
+      {
+        "head": "selfmem",
+        "relation": "USED_FOR",
+        "tail": "dialogue generation"
+      },
+      {
+        "head": "selfmem",
+        "relation": "EVALUATED_ON",
+        "tail": "JRC-Acquis"
+      },
+      {
+        "head": "selfmem",
+        "relation": "EVALUATED_ON",
+        "tail": "XSum"
+      },
+      {
+        "head": "selfmem",
+        "relation": "EVALUATED_ON",
+        "tail": "BigPatent"
+      }
+    ]
+  },
+  {
+    "paper_id": "2305.01526v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "medical Question Answering",
+        "type": "Task"
+      },
+      {
+        "text": "Huatuo-26M",
+        "type": "Dataset"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2304.14732v7",
+    "entities": [
+      {
+        "text": "SearChain",
+        "type": "Method"
+      },
+      {
+        "text": "slot filling",
+        "type": "Task"
+      },
+      {
+        "text": "fact checking",
+        "type": "Task"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "credibility",
+        "type": "Metric"
+      },
+      {
+        "text": "traceability",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "SearChain",
+        "relation": "USED_FOR",
+        "tail": "slot filling"
+      },
+      {
+        "head": "SearChain",
+        "relation": "USED_FOR",
+        "tail": "fact checking"
+      }
+    ]
+  },
+  {
+    "paper_id": "2309.17415v3",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2310.01429v1",
+    "entities": [
+      {
+        "text": "OSM",
+        "type": "Dataset"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2310.01427v1",
+    "entities": [
+      {
+        "text": "attention sorting",
+        "type": "Method"
+      },
+      {
+        "text": "retrieval augmented generation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "attention sorting",
+        "relation": "USED_FOR",
+        "tail": "retrieval augmented generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2309.16035v3",
+    "entities": [
+      {
+        "text": "Vicuna-7B",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "QA",
+        "type": "Task"
+      },
+      {
+        "text": "MedQA-SMILE",
+        "type": "Dataset"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "QA"
+      },
+      {
+        "head": "Vicuna-7B",
+        "relation": "USED_FOR",
+        "tail": "QA"
+      },
+      {
+        "head": "Vicuna-7B",
+        "relation": "EVALUATED_ON",
+        "tail": "MedQA-SMILE"
+      }
+    ]
+  },
+  {
+    "paper_id": "2309.15427v2",
+    "entities": [
+      {
+        "text": "GNP",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2309.15217v2",
+    "entities": [
+      {
+        "text": "Ragas",
+        "type": "Method"
+      },
+      {
+        "text": "Rag",
+        "type": "Method"
+      },
+      {
+        "text": "reference-free evaluation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Ragas",
+        "relation": "USED_FOR",
+        "tail": "reference-free evaluation"
+      }
+    ]
+  }
+]

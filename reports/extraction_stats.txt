@@ -1,0 +1,64 @@
+Papers: 50
+Entities per paper: avg 5.9, min 2, max 17
+Relations per paper: avg 2.5
+Papers with zero entities: 0 (0.0%)
+Papers with zero relations: 11 (22.0%)
+
+Entities by type: {'Method': 135, 'Task': 34, 'Metric': 91, 'Dataset': 36}
+Relations by type: {'USED_FOR': 49, 'EVALUATED_ON': 57, 'IMPROVES': 21}
+
+Top 12 Methods (96 unique):
+    36  rag
+     3  bm25
+     2  bge-m3
+     2  grpo
+     1  bughunter
+     1  lean
+     1  value-wise pipeline
+     1  record-wise pipeline
+     1  adaptive rag pipeline
+     1  web-to-table
+     1  encore
+     1  tiptoe
+
+Top 12 Tasks (30 unique):
+     3  retrieval-augmented generation
+     2  question answering
+     2  qa
+     1  automated gui testing
+     1  context compression
+     1  fill table cells
+     1  information retrieval
+     1  answer questions about long videos
+     1  multimodal driving scenario generation
+     1  generate assignments
+     1  clarifying scis
+     1  multi-hop question answering
+
+Top 12 Datasets (36 unique):
+     1  w2t-bench
+     1  nq
+     1  ds3001
+     1  sqad
+     1  siquad
+     1  sinhalammlu
+     1  ntcir fairweb-1/2
+     1  trec 2021/2022 fair ranking
+     1  hotpotqa
+     1  aila
+     1  geoplan-bench
+     1  fever
+
+Top 12 Metrics (76 unique):
+     4  accuracy
+     3  f1
+     3  answer accuracy
+     3  latency
+     2  precision
+     2  ndcg@10
+     2  correctness
+     2  completeness
+     2  ttft
+     2  recall
+     1  compression latency
+     1  compression rate
