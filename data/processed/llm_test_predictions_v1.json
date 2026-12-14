@@ -1,0 +1,99 @@
+[
+  {
+    "paper_id": "2005.11401v4",
+    "entities": [
+      {
+        "text": "retrieval-augmented generation (RAG)",
+        "type": "Method"
+      },
+      {
+        "text": "Wikipedia",
+        "type": "Dataset"
+      },
+      {
+        "text": "open domain QA",
+        "type": "Task"
+      },
+      {
+        "text": "language generation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "retrieval-augmented generation (RAG)",
+        "relation": "USED_FOR",
+        "tail": "open domain QA"
+      },
+      {
+        "head": "retrieval-augmented generation (RAG)",
+        "relation": "USED_FOR",
+        "tail": "language generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2102.04643v1",
+    "entities": [
+      {
+        "text": "DSTC 9",
+        "type": "Dataset"
+      },
+      {
+        "text": "Task-oriented Conversational Modeling with Unstructured Knowledge Access",
+        "type": "Task"
+      },
+      {
+        "text": "Dense Knowledge Retrieval",
+        "type": "Method"
+      },
+      {
+        "text": "Retrieval Augmented Generation",
+        "type": "Method"
+      },
+      {
+        "text": "R@1",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Dense Knowledge Retrieval",
+        "relation": "USED_FOR",
+        "tail": "Task-oriented Conversational Modeling with Unstructured Knowledge Access"
+      },
+      {
+        "head": "Retrieval Augmented Generation",
+        "relation": "USED_FOR",
+        "tail": "Task-oriented Conversational Modeling with Unstructured Knowledge Access"
+      },
+      {
+        "head": "Dense Knowledge Retrieval",
+        "relation": "EVALUATED_ON",
+        "tail": "DSTC 9"
+      }
+    ]
+  },
+  {
+    "paper_id": "2204.03985v2",
+    "entities": [
+      {
+        "text": "slot filling",
+        "type": "Task"
+      },
+      {
+        "text": "open domain question answering",
+        "type": "Task"
+      },
+      {
+        "text": "dialogue",
+        "type": "Task"
+      },
+      {
+        "text": "fact-checking",
+        "type": "Task"
+      }
+    ],
+    "relations": []
+  }
+]

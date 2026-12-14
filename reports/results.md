@@ -34,3 +34,13 @@ From `reports/baseline_failures.md` and `data/processed/baseline_v2_predictions.
 ## Notes
 - v2 filter uses general rules (capitalization, acronyms, hyphens, digits) but was written after seeing v1 results on the same 20 abstracts.
 - Only 20 abstracts so far; the final evaluation will use ~100.
+
+## LLM prompt v1 first impressions (`--n 3`, `openai/gpt-oss-120b` via Groq)
+
+Tested `python src/extraction/llm_extractor.py --n 3` (`data/processed/llm_test_predictions_v1.json`) against `2005.11401v4`, `2102.04643v1`, and `2204.03985v2`:
+
+1. **Zero generic junk or hallucinations:** `clean_output()` dropped `0` entities and `0` relations across all 3 abstracts, and none of SciSpaCy's generic noise (`"models"`, `"NLP"`, `"tasks"`, `"demo"`) appeared.
+2. **Span boundaries differ on abbreviations and long task names:** In `2005.11401v4`, the LLM returned `'retrieval-augmented generation (RAG)'` instead of `'RAG'` (which breaks exact-match on both the entity and its `USED_FOR` relations), and in `2102.04643v1` it picked the track title `'Task-oriented Conversational Modeling with Unstructured Knowledge Access'` instead of `'task-oriented dialog'`.
+3. **Conservative recall on lowercase/generic-looking names (`2204.03985v2`):** It skipped `'retrieval augmented generation'` (likely filtered out by the "names, not categories" rule), which caused all `5` `USED_FOR` relations in that paper to be missed, and also missed `'accuracy'` (`Metric`) and `'knowledge-intensive language tasks'` (`Task`).
+4. **Accurate, non-hallucinated relations (though conservative):** Every extracted relation has the right direction (`Method -> Task` and `(Dense Knowledge Retrieval, EVALUATED_ON, DSTC 9)`), with no spurious `(RAG, EVALUATED_ON, Wikipedia)` link; it missed `(Retrieval Augmented Generation, EVALUATED_ON, DSTC 9)` in `2102.04643v1`, and `IMPROVES` has not been tested yet (0 gold `IMPROVES` in the first 3 abstracts).
+
