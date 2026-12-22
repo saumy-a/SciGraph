@@ -1,16 +1,26 @@
 """
-Day 7: LLM extractor with caching, retry-with-backoff and batch modes.
-(Replaces the Day 6 version.)
+LLM extractor with caching, retry-with-backoff, batch modes and quota protection.
+(Replaces the Day 7 version.)
 
 Run from the repo root:
     python src/extraction/llm_extractor.py --n 3            # first 3 labeled abstracts
     python src/extraction/llm_extractor.py --all            # all 20 labeled abstracts
-    python src/extraction/llm_extractor.py --source full --n 50   # first 50 collected papers (Day 10 uses --all)
+    python src/extraction/llm_extractor.py --source full --all
 
-Run the same command twice: the second run should make ZERO API calls.
+Run the same command again later: papers already done come from the cache (zero API calls),
+and previously failed papers are retried.
 
-Optional .env setting:
-    LLM_MIN_DELAY=2     # seconds between real API calls (raise it if you hit rate limits)
+What is new:
+  * Rate-limit errors that say "try again in 6m49s" are honored when the wait is short.
+  * If the provider asks for a LONG wait (default > 180s) or the error mentions a per-day limit,
+    the run STOPS CLEANLY instead of burning ~2 minutes of retries on every remaining paper.
+    Progress is saved; rerun after the limit resets.
+  * The run also stops after 5 papers fail in a row.
+
+Optional .env settings:
+    LLM_MIN_DELAY=2     # seconds between real API calls. For token-per-minute limits use:
+                        #   delay >= 60 * tokens_per_call / tokens_per_minute_limit
+    LLM_MAX_WAIT=180    # a provider-requested wait longer than this stops the run
 """
 import argparse
 import json
@@ -38,12 +48,27 @@ RAW = Path("data/raw/papers.json")
 OUT = Path("data/processed")
 
 MIN_DELAY = float(os.getenv("LLM_MIN_DELAY", "2"))
+MAX_WAIT = float(os.getenv("LLM_MAX_WAIT", "180"))
+MAX_CONSECUTIVE_FAILURES = 5
 _last_call = 0.0
+
+
+class QuotaExhausted(Exception):
+    """The provider wants a long wait (e.g. a daily limit). Stop the run; the cache keeps all progress."""
+
+
+def retry_after_seconds(message: str) -> float | None:
+    """Best-effort parse of hints like 'Please try again in 6m49.4s' or 'try again in 45s'."""
+    m = re.search(r"try again in\s+(?:(\d+)h)?\s*(?:(\d+)m(?!s))?\s*(?:(\d+(?:\.\d+)?)s)?", message, re.I)
+    if not m or not any(m.groups()):
+        return None
+    hours, minutes, seconds = (float(x) if x else 0.0 for x in m.groups())
+    return hours * 3600 + minutes * 60 + seconds
 
 
 # ---------- API call with spacing and backoff ----------
 def call_with_backoff(system: str, user: str, max_retries: int = 5, base_delay: float = 4.0) -> str:
-    """Call the LLM; on temporary errors (rate limits, network) wait 4s, 8s, 16s... then retry."""
+    """Call the LLM. Short temporary errors: wait and retry. Long quota waits: raise QuotaExhausted."""
     global _last_call
     for attempt in range(max_retries + 1):
         wait = MIN_DELAY - (time.time() - _last_call)   # keep a gap between calls
@@ -55,10 +80,14 @@ def call_with_backoff(system: str, user: str, max_retries: int = 5, base_delay: 
         except (RuntimeError, KeyError, ImportError):
             raise                                       # config problems: retrying cannot help
         except Exception as e:                          # provider/network errors
+            msg = str(e)
+            hint = retry_after_seconds(msg)
+            if "per day" in msg.lower() or (hint is not None and hint > MAX_WAIT):
+                raise QuotaExhausted(msg[:300]) from e  # waiting a minute will not fix a daily limit
             if attempt == max_retries:
                 raise
-            delay = base_delay * (2 ** attempt) + random.uniform(0, 1)
-            log.warning("API error (%s). Retry %d/%d in %.0fs", str(e)[:120], attempt + 1, max_retries, delay)
+            delay = (hint + 1) if hint is not None else base_delay * (2 ** attempt) + random.uniform(0, 1)
+            log.warning("API error (%s). Retry %d/%d in %.0fs", msg[:500], attempt + 1, max_retries, delay)
             time.sleep(delay)
 
 
@@ -77,7 +106,9 @@ def extract_one(paper_id: str, abstract: str, max_attempts: int = 2) -> tuple[Ex
     provider = os.getenv("LLM_PROVIDER", "gemini").lower()
     model = os.getenv("LLM_MODEL", "")
     system, user = build_system_prompt(), build_user_prompt(abstract)
-    key = cache.make_key(provider, model, PROMPT_VERSION, system, user)
+    effort = os.getenv("LLM_REASONING_EFFORT", "")
+    model_key = f"{model}|effort={effort}" if effort else model   # unchanged key when unset: old cache stays valid
+    key = cache.make_key(provider, model_key, PROMPT_VERSION, system, user)
 
     for attempt in range(1, max_attempts + 1):
         cached = cache.get(key) if attempt == 1 else None   # on a retry, skip the cache
@@ -92,12 +123,12 @@ def extract_one(paper_id: str, abstract: str, max_attempts: int = 2) -> tuple[Ex
                 log.info("%s: cleaning dropped %d entities, %d relations",
                          paper_id, stats["entities_dropped"], stats["relations_dropped"])
             return result, ("cache" if cached is not None else "api")
-        except (RuntimeError, KeyError, ImportError):
+        except (RuntimeError, KeyError, ImportError, QuotaExhausted):
             raise
         except (ValueError, ValidationError) as e:           # bad JSON or schema mismatch
             log.warning("%s attempt %d: invalid output (%s)", paper_id, attempt, str(e)[:150])
         except Exception as e:                               # API still failing after all backoff retries
-            log.error("%s: API failed after retries (%s)", paper_id, str(e)[:150])
+            log.error("%s: API failed after retries (%s)", paper_id, str(e)[:500])
             return None, "failed"
     log.error("%s: invalid output after %d attempts", paper_id, max_attempts)
     return None, "failed"
@@ -125,14 +156,24 @@ def main() -> None:
         items = items[: args.n]
 
     results, failed, sources = [], [], Counter()
+    stop_reason, streak = None, 0
     started = time.time()
     try:
         for i, (pid, title, abstract) in enumerate(items, 1):
-            res, src = extract_one(pid, abstract)
+            try:
+                res, src = extract_one(pid, abstract)
+            except QuotaExhausted as e:
+                stop_reason = f"provider quota exhausted: {str(e)[:200]}"
+                break
             sources[src] += 1
             if res is None:
                 failed.append(pid)
+                streak += 1
+                if streak >= MAX_CONSECUTIVE_FAILURES:
+                    stop_reason = f"{streak} papers failed in a row"
+                    break
                 continue
+            streak = 0
             results.append(res.model_dump())
             log.info("[%d/%d] %s | %d entities, %d relations | %s",
                      i, len(items), pid, len(res.entities), len(res.relations), src)
@@ -150,6 +191,10 @@ def main() -> None:
         print(f"Real API calls   : {sources['api']}")
         print(f"Time             : {time.time() - started:.0f}s")
         print(f"Saved to         : {out_path}")
+        if stop_reason:
+            print(f"\nSTOPPED EARLY    : {stop_reason}")
+            print("Progress is saved. Rerun the same command after the limit resets; "
+                  "finished papers come from the cache at no cost.")
         if failed:
             print(f"Failed IDs       : {failed}  (rerun the same command to retry only these)")
 

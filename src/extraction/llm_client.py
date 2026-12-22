@@ -41,7 +41,13 @@ def call_llm(system: str, user: str) -> str:
     if provider == "groq":
         from groq import Groq
 
-        client = Groq(api_key=os.environ["GROQ_API_KEY"])
+        # max_retries=0: the SDK would otherwise retry 429 errors by itself, on top of the backoff in
+        # llm_extractor.py. That multiplies the calls and hides the real error message.
+        client = Groq(api_key=os.environ["GROQ_API_KEY"], max_retries=0)
+        extra = {}
+        effort = os.getenv("LLM_REASONING_EFFORT")   # optional: low / medium / high (reasoning models only)
+        if effort:
+            extra["reasoning_effort"] = effort
         resp = client.chat.completions.create(
             model=model,
             temperature=0,
@@ -50,6 +56,7 @@ def call_llm(system: str, user: str) -> str:
                 {"role": "system", "content": system},
                 {"role": "user", "content": user},
             ],
+            **extra,
         )
         return resp.choices[0].message.content
 

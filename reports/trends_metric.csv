@@ -1,0 +1,14 @@
+year,name,papers,share
+2026,ASR,2,0.04
+2026,F1,3,0.06
+2026,TTFT,2,0.04
+2023,accuracy,4,0.15384615384615385
+2026,accuracy,4,0.08
+2026,answer accuracy,3,0.06
+2026,completeness,2,0.04
+2026,correctness,2,0.04
+2022,faithfulness,1,0.125
+2023,faithfulness,1,0.038461538461538464
+2026,faithfulness,1,0.02
+2026,latency,3,0.06
+2026,nDCG@10,2,0.04

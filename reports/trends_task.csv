@@ -1,0 +1,17 @@
+year,name,papers,share
+2026,Clarifying SCIs,1,0.02
+2026,ESG KPI extraction,1,0.02
+2022,Event argument extraction,1,0.125
+2023,Generation-based QA,1,0.038461538461538464
+2022,ODQA,1,0.125
+2026,ODQA,1,0.02
+2023,QA,1,0.038461538461538464
+2026,QA,2,0.04
+2023,dialogue generation,2,0.07692307692307693
+2021,question answering,1,0.14285714285714285
+2023,question answering,1,0.038461538461538464
+2026,question answering,2,0.04
+2023,retrieval-augmented generation,2,0.07692307692307693
+2026,retrieval-augmented generation,3,0.06
+2021,slot filling,2,0.2857142857142857
+2023,slot filling,1,0.038461538461538464

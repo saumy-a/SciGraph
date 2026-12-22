@@ -1,0 +1,22 @@
+[
+  "Which datasets are mentioned in the most papers?",
+  "Which methods are mentioned in the most papers?",
+  "Which tasks are the most common?",
+  "How many papers were published each year?",
+  "Which methods were evaluated on {DATASET}?",
+  "Which datasets was {METHOD} evaluated on?",
+  "Which tasks is {METHOD} used for?",
+  "Which methods are used for {TASK}?",
+  "Which methods improve on {BASELINE}?",
+  "Which methods does {METHOD} improve on?",
+  "Which metrics are mentioned in papers that also mention {DATASET}?",
+  "Which papers mention {METHOD}?",
+  "List the papers that evaluate {METHOD} on {DATASET}.",
+  "How many papers mention {DATASET}?",
+  "Which methods were evaluated on the same datasets as {METHOD}?",
+  "What are the most common metrics?",
+  "Which methods were mentioned in papers published in 2024?",
+  "Which baselines are beaten by the most methods?",
+  "Which datasets are used by the most different methods?",
+  "Which paper mentions the most datasets?"
+]

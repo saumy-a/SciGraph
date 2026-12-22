@@ -1,0 +1,81 @@
+label,name,papers
+Method,RAG,57
+Method,BM25,3
+Method,gpt-4,2
+Method,FiD,2
+Method,Qwen3,2
+Method,BGE-M3,2
+Method,GRPO,2
+Method,Base-GRPO,1
+Method,Ball-tree,1
+Method,AS2,1
+Method,CARE,1
+Method,CARVE,1
+Method,CDA,1
+Method,CIDER,1
+Method,C2PA,1
+Method,Claude Opus 4.6,1
+Method,BugHunter,1
+Method,ChatGLM3,1
+Method,CacheBlend,1
+Method,BioinspiredLLM,1
+Task,retrieval-augmented generation,5
+Task,question answering,4
+Task,slot filling,3
+Task,QA,3
+Task,ODQA,2
+Task,dialogue generation,2
+Task,automated GUI testing,1
+Task,Multimodal retrieval-augmented generation,1
+Task,Event argument extraction,1
+Task,Voting Advice Applications,1
+Task,abstractive text summarization,1
+Task,answer questions about long videos,1
+Task,Task-oriented Conversational Modeling with Unstructured Knowledge Access,1
+Task,automated code generation,1
+Task,Information retrieval,1
+Task,classification,1
+Task,chatbots,1
+Task,bio-inspired materials design,1
+Task,content generation,1
+Task,automated radiology report writing,1
+Dataset,KILT,4
+Dataset,T-REx,2
+Dataset,zsRE,2
+Dataset,BigPatent,1
+Dataset,Chinese WeiboPolls,1
+Dataset,CodeAlpacaPy,1
+Dataset,Chatbot Arena,1
+Dataset,Conversations,1
+Dataset,DS3001,1
+Dataset,DSTC 9,1
+Dataset,English RedditPolls,1
+Dataset,FEVER,1
+Dataset,FUNSD,1
+Dataset,FaVIQ-Ambig,1
+Dataset,GeoPlan-Bench,1
+Dataset,FloDial,1
+Dataset,HotpotQA,1
+Dataset,Huatuo-26M,1
+Dataset,ICDAR RRC MP-DocVQA,1
+Dataset,Conala,1
+Metric,accuracy,8
+Metric,answer accuracy,3
+Metric,latency,3
+Metric,F1,3
+Metric,faithfulness,3
+Metric,ASR,2
+Metric,nDCG@10,2
+Metric,completeness,2
+Metric,precision,2
+Metric,recall,2
+Metric,TTFT,2
+Metric,correctness,2
+Metric,Hit@5,1
+Metric,GF,1
+Metric,Band Hit@1,1
+Metric,EM,1
+Metric,BLEU,1
+Metric,Citation-grounded response rate,1
+Metric,R^2,1
+Metric,Chunk Recovery Rate,1

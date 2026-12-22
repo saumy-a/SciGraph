@@ -1,0 +1,44 @@
+{
+  "Method": {
+    "FiD": [
+      "FiD",
+      "fid"
+    ],
+    "gpt-4": [
+      "GPT-4",
+      "gpt-4"
+    ],
+    "Qwen3": [
+      "Qwen 3",
+      "Qwen3"
+    ],
+    "RAG": [
+      "RAG",
+      "Rag",
+      "Retrieval Augmented Generation",
+      "rag",
+      "retrieval-augmented generation"
+    ]
+  },
+  "Task": {
+    "ODQA": [
+      "ODQA",
+      "open-domain question answering"
+    ],
+    "question answering": [
+      "question answering",
+      "question-answering"
+    ],
+    "retrieval-augmented generation": [
+      "retrieval augmented generation",
+      "retrieval-augmented generation"
+    ]
+  },
+  "Dataset": {},
+  "Metric": {
+    "ASR": [
+      "ASR",
+      "attack success rate"
+    ]
+  }
+}

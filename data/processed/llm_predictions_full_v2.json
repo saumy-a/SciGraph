@@ -3361,5 +3361,291 @@
         "tail": "reference-free evaluation"
       }
     ]
+  },
+  {
+    "paper_id": "2309.12132v2",
+    "entities": [
+      {
+        "text": "LLMs",
+        "type": "Method"
+      },
+      {
+        "text": "KGs",
+        "type": "Method"
+      },
+      {
+        "text": "NCKG",
+        "type": "Method"
+      },
+      {
+        "text": "GraphRAG",
+        "type": "Method"
+      },
+      {
+        "text": "contract risk identification",
+        "type": "Task"
+      },
+      {
+        "text": "contract review",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GraphRAG",
+        "relation": "USED_FOR",
+        "tail": "contract risk identification"
+      },
+      {
+        "head": "LLMs",
+        "relation": "USED_FOR",
+        "tail": "contract risk identification"
+      },
+      {
+        "head": "KGs",
+        "relation": "USED_FOR",
+        "tail": "contract risk identification"
+      }
+    ]
+  },
+  {
+    "paper_id": "2309.08788v2",
+    "entities": [
+      {
+        "text": "BioinspiredLLM",
+        "type": "Method"
+      },
+      {
+        "text": "bio-inspired materials design",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "BioinspiredLLM",
+        "relation": "USED_FOR",
+        "tail": "bio-inspired materials design"
+      }
+    ]
+  },
+  {
+    "paper_id": "2309.01431v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "RGB",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "RGB"
+      }
+    ]
+  },
+  {
+    "paper_id": "2309.01105v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "information storage and retrieval",
+        "type": "Task"
+      },
+      {
+        "text": "generative AI services",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "information storage and retrieval"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "generative AI services"
+      }
+    ]
+  },
+  {
+    "paper_id": "2308.10462v3",
+    "entities": [
+      {
+        "text": "PEFT",
+        "type": "Method"
+      },
+      {
+        "text": "ICL",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "automated code generation",
+        "type": "Task"
+      },
+      {
+        "text": "Conala",
+        "type": "Dataset"
+      },
+      {
+        "text": "CodeAlpacaPy",
+        "type": "Dataset"
+      },
+      {
+        "text": "APPS",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "PEFT",
+        "relation": "USED_FOR",
+        "tail": "automated code generation"
+      },
+      {
+        "head": "PEFT",
+        "relation": "EVALUATED_ON",
+        "tail": "Conala"
+      },
+      {
+        "head": "PEFT",
+        "relation": "EVALUATED_ON",
+        "tail": "CodeAlpacaPy"
+      },
+      {
+        "head": "PEFT",
+        "relation": "EVALUATED_ON",
+        "tail": "APPS"
+      },
+      {
+        "head": "PEFT",
+        "relation": "IMPROVES",
+        "tail": "ICL"
+      },
+      {
+        "head": "PEFT",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2308.00479v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "summarization",
+        "type": "Task"
+      },
+      {
+        "text": "content generation",
+        "type": "Task"
+      },
+      {
+        "text": "chatbots",
+        "type": "Task"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2307.06985v10",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "knowledge retrieval tasks",
+        "type": "Task"
+      },
+      {
+        "text": "relation identification",
+        "type": "Task"
+      },
+      {
+        "text": "elicitation",
+        "type": "Task"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2307.02694v5",
+    "entities": [
+      {
+        "text": "faithfulness",
+        "type": "Metric"
+      },
+      {
+        "text": "context relevance",
+        "type": "Metric"
+      },
+      {
+        "text": "retrieval-augmented generation",
+        "type": "Task"
+      },
+      {
+        "text": "regression",
+        "type": "Task"
+      },
+      {
+        "text": "classification",
+        "type": "Task"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2312.17264v1",
+    "entities": [
+      {
+        "text": "ESGReveal",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "extracting and analyzing Environmental, Social, and Governance (ESG) data",
+        "type": "Task"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "ESGReveal",
+        "relation": "USED_FOR",
+        "tail": "extracting and analyzing Environmental, Social, and Governance (ESG) data"
+      }
+    ]
   }
 ]
