@@ -1,81 +1,81 @@
 label,name,papers
-Method,RAG,57
-Method,BM25,3
-Method,gpt-4,2
+Method,RAG,217
+Method,GPT-4,15
+Method,ChatGPT,8
+Method,GraphRAG,8
+Method,GPT-4o,7
+Method,GPT-3.5,6
+Method,LLAMA-2,4
+Method,DPO,4
+Method,BM25,4
+Method,gpt-3.5-turbo,3
+Method,SFT,3
+Method,prompt engineering,3
+Method,LoRA,3
+Method,Mistral,3
+Method,GPT-4-Turbo,2
+Method,GPT,2
 Method,FiD,2
-Method,Qwen3,2
-Method,BGE-M3,2
 Method,GRPO,2
-Method,Base-GRPO,1
-Method,Ball-tree,1
-Method,AS2,1
-Method,CARE,1
-Method,CARVE,1
-Method,CDA,1
-Method,CIDER,1
-Method,C2PA,1
-Method,Claude Opus 4.6,1
-Method,BugHunter,1
-Method,ChatGLM3,1
-Method,CacheBlend,1
-Method,BioinspiredLLM,1
-Task,retrieval-augmented generation,5
-Task,question answering,4
+Method,DeepSeek-R1,2
+Method,CoT,2
+Task,question answering,14
+Task,retrieval-augmented generation,14
+Task,QA,10
+Task,multi-hop question answering,6
+Task,open-domain question answering,6
+Task,medical question answering,5
+Task,information retrieval,5
+Task,fact-checking,4
 Task,slot filling,3
-Task,QA,3
-Task,ODQA,2
+Task,open domain QA,3
+Task,hallucination detection,3
+Task,multi-hop reasoning,3
+Task,machine translation,2
+Task,knowledge retrieval tasks,2
+Task,hypothesis generation,2
+Task,ir,2
+Task,fact verification,2
 Task,dialogue generation,2
-Task,automated GUI testing,1
-Task,Multimodal retrieval-augmented generation,1
-Task,Event argument extraction,1
-Task,Voting Advice Applications,1
-Task,abstractive text summarization,1
-Task,answer questions about long videos,1
-Task,Task-oriented Conversational Modeling with Unstructured Knowledge Access,1
-Task,automated code generation,1
-Task,Information retrieval,1
-Task,classification,1
-Task,chatbots,1
-Task,bio-inspired materials design,1
-Task,content generation,1
-Task,automated radiology report writing,1
-Dataset,KILT,4
+Task,document retrieval,2
+Task,chatbot,2
+Dataset,KILT,5
+Dataset,HotpotQA,4
+Dataset,BioASQ,2
+Dataset,arXiv,2
+Dataset,SWE-bench Lite,2
+Dataset,Huatuo-26M,2
+Dataset,RAGTruth,2
+Dataset,PubMedQA,2
 Dataset,T-REx,2
+Dataset,Wikipedia,2
 Dataset,zsRE,2
-Dataset,BigPatent,1
-Dataset,Chinese WeiboPolls,1
-Dataset,CodeAlpacaPy,1
-Dataset,Chatbot Arena,1
-Dataset,Conversations,1
-Dataset,DS3001,1
-Dataset,DSTC 9,1
-Dataset,English RedditPolls,1
-Dataset,FEVER,1
-Dataset,FUNSD,1
-Dataset,FaVIQ-Ambig,1
-Dataset,GeoPlan-Bench,1
-Dataset,FloDial,1
-Dataset,HotpotQA,1
-Dataset,Huatuo-26M,1
-Dataset,ICDAR RRC MP-DocVQA,1
-Dataset,Conala,1
-Metric,accuracy,8
-Metric,answer accuracy,3
-Metric,latency,3
-Metric,F1,3
-Metric,faithfulness,3
+Dataset,NQ,2
+Dataset,CSQA2.0,1
+Dataset,COVID-19,1
+Dataset,Banking77,1
+Dataset,CMExam,1
+Dataset,CLERC,1
+Dataset,BABILong,1
+Dataset,AILA,1
+Dataset,BioKGBench,1
+Metric,accuracy,37
+Metric,recall,11
+Metric,F1,9
+Metric,precision,7
+Metric,answer accuracy,6
+Metric,latency,6
+Metric,faithfulness,5
+Metric,correctness,4
+Metric,ROUGE-1,4
+Metric,relevance,4
+Metric,em,3
+Metric,completeness,3
+Metric,BERTScore,3
+Metric,ROUGE,3
+Metric,hallucination rate,3
+Metric,F1-score,3
+Metric,context relevance,2
+Metric,consistency,2
 Metric,ASR,2
-Metric,nDCG@10,2
-Metric,completeness,2
-Metric,precision,2
-Metric,recall,2
-Metric,TTFT,2
-Metric,correctness,2
-Metric,Hit@5,1
-Metric,GF,1
-Metric,Band Hit@1,1
-Metric,EM,1
-Metric,BLEU,1
-Metric,Citation-grounded response rate,1
-Metric,R^2,1
-Metric,Chunk Recovery Rate,1
+Metric,AUROC,2

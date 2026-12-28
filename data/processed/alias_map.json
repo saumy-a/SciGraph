@@ -4,9 +4,56 @@
       "FiD",
       "fid"
     ],
-    "gpt-4": [
+    "gpt-3.5-turbo": [
+      "GPT-3.5 Turbo",
+      "GPT-3.5-Turbo",
+      "gpt-3.5-turbo"
+    ],
+    "GPT-4": [
       "GPT-4",
       "gpt-4"
+    ],
+    "GPT-4-Turbo": [
+      "GPT-4-Turbo",
+      "gpt-4-turbo"
+    ],
+    "GPT-4o": [
+      "GPT-4o",
+      "gpt-4o"
+    ],
+    "GraphRAG": [
+      "Graph RAG",
+      "GraphRAG"
+    ],
+    "LLAMA-2": [
+      "LLAMA-2",
+      "LLaMA-2",
+      "Llama 2",
+      "Llama2"
+    ],
+    "Llama-2-13b": [
+      "LLAMA-2-13B",
+      "Llama-2-13b"
+    ],
+    "LLAMA-3": [
+      "LLAMA-3",
+      "Llama-3"
+    ],
+    "Mixtral-8x7B": [
+      "Mixtral-8x7B",
+      "mixtral-8x7b"
+    ],
+    "OpenAI GPT-3.5-turbo": [
+      "OpenAI GPT-3.5-Turbo",
+      "OpenAI GPT-3.5-turbo"
+    ],
+    "Orca2": [
+      "Orca-2",
+      "Orca2"
+    ],
+    "PPO": [
+      "PPO",
+      "Proximal Policy Optimization"
     ],
     "Qwen3": [
       "Qwen 3",
@@ -16,29 +63,142 @@
       "RAG",
       "Rag",
       "Retrieval Augmented Generation",
+      "Retrieval-Augmented Generation",
       "rag",
+      "retrieval augmented generation",
       "retrieval-augmented generation"
+    ],
+    "Ragas": [
+      "RAGAS",
+      "Ragas"
+    ],
+    "Sentence transformers": [
+      "Sentence Transformers",
+      "Sentence transformers"
+    ],
+    "Spar": [
+      "SPAR",
+      "Spar"
+    ],
+    "TRACe": [
+      "TRACE",
+      "TRACe"
     ]
   },
   "Task": {
-    "ODQA": [
+    "medical question answering": [
+      "Medical question answering",
+      "biomedical question answering",
+      "medical Question Answering",
+      "medical question answering"
+    ],
+    "chatbot": [
+      "chatbot",
+      "chatbots"
+    ],
+    "fact-checking": [
+      "fact checking",
+      "fact-checking"
+    ],
+    "Information Extraction": [
+      "Information Extraction",
+      "information extraction"
+    ],
+    "information retrieval": [
+      "Information Retrieval",
+      "Information retrieval",
+      "information retrieval"
+    ],
+    "ir": [
+      "IR",
+      "ir"
+    ],
+    "knowledge retrieval tasks": [
+      "knowledge retrieval",
+      "knowledge retrieval tasks"
+    ],
+    "multi-hop question answering": [
+      "Multi-Hop Question Answering",
+      "multi-hop question answering",
+      "multihop question answering"
+    ],
+    "NER": [
+      "NER",
+      "Named Entity Recognition"
+    ],
+    "open-domain question answering": [
       "ODQA",
       "open-domain question answering"
+    ],
+    "open domain QA": [
+      "Open-domain QA",
+      "open domain QA",
+      "open-domain QA"
     ],
     "question answering": [
       "question answering",
       "question-answering"
     ],
     "retrieval-augmented generation": [
+      "RAG",
+      "Retrieval-augmented generation",
       "retrieval augmented generation",
       "retrieval-augmented generation"
+    ],
+    "VQA": [
+      "VQA",
+      "visual question answering"
     ]
   },
-  "Dataset": {},
+  "Dataset": {
+    "b.cari.com.my": [
+      "b.cari.com.my",
+      "c.cari.com.my"
+    ]
+  },
   "Metric": {
     "ASR": [
       "ASR",
       "attack success rate"
+    ],
+    "context relevance": [
+      "Context Relevance",
+      "context relevance"
+    ],
+    "correctness": [
+      "Correctness",
+      "correctness"
+    ],
+    "em": [
+      "EM",
+      "em"
+    ],
+    "F1": [
+      "$F_1$",
+      "F1"
+    ],
+    "faithfulness": [
+      "Faithfulness",
+      "faithfulness"
+    ],
+    "precision": [
+      "Precision",
+      "precision"
+    ],
+    "recall": [
+      "Recall",
+      "Recall@K",
+      "recall",
+      "recall@k"
+    ],
+    "ROUGE-1": [
+      "ROUGE F1",
+      "ROUGE-1",
+      "ROUGE-F1"
+    ],
+    "ROUGE scores": [
+      "ROUGE F-scores",
+      "ROUGE scores"
     ]
   }
 }

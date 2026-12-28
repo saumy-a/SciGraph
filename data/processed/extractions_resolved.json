@@ -179,7 +179,7 @@
         "type": "Method"
       },
       {
-        "text": "Information retrieval",
+        "text": "information retrieval",
         "type": "Task"
       },
       {
@@ -199,7 +199,7 @@
       {
         "head": "ENCORE",
         "relation": "USED_FOR",
-        "tail": "Information retrieval"
+        "tail": "information retrieval"
       },
       {
         "head": "ENCORE",
@@ -747,7 +747,7 @@
         "type": "Dataset"
       },
       {
-        "text": "EM",
+        "text": "em",
         "type": "Metric"
       },
       {
@@ -1811,7 +1811,7 @@
         "type": "Method"
       },
       {
-        "text": "ODQA",
+        "text": "open-domain question answering",
         "type": "Task"
       }
     ],
@@ -2646,7 +2646,7 @@
         "type": "Method"
       },
       {
-        "text": "ODQA",
+        "text": "open-domain question answering",
         "type": "Task"
       },
       {
@@ -2666,12 +2666,12 @@
       {
         "head": "RAG-end2end",
         "relation": "USED_FOR",
-        "tail": "ODQA"
+        "tail": "open-domain question answering"
       },
       {
         "head": "RAG",
         "relation": "USED_FOR",
-        "tail": "ODQA"
+        "tail": "open-domain question answering"
       },
       {
         "head": "RAG-end2end",
@@ -3086,7 +3086,7 @@
         "type": "Method"
       },
       {
-        "text": "gpt-4",
+        "text": "GPT-4",
         "type": "Method"
       },
       {
@@ -3187,7 +3187,7 @@
         "type": "Method"
       },
       {
-        "text": "medical Question Answering",
+        "text": "medical question answering",
         "type": "Task"
       },
       {
@@ -3209,7 +3209,7 @@
         "type": "Task"
       },
       {
-        "text": "fact checking",
+        "text": "fact-checking",
         "type": "Task"
       },
       {
@@ -3234,7 +3234,7 @@
       {
         "head": "SearChain",
         "relation": "USED_FOR",
-        "tail": "fact checking"
+        "tail": "fact-checking"
       }
     ]
   },
@@ -3545,7 +3545,7 @@
         "type": "Task"
       },
       {
-        "text": "chatbots",
+        "text": "chatbot",
         "type": "Task"
       }
     ],
@@ -3578,6 +3578,83 @@
     "relations": []
   },
   {
+    "paper_id": "2307.05915v2",
+    "entities": [
+      {
+        "text": "PGT",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ColBERTv2",
+        "type": "Method"
+      },
+      {
+        "text": "PPO",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4",
+        "type": "Method"
+      },
+      {
+        "text": "open-book question-answering",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "PGT",
+        "relation": "USED_FOR",
+        "tail": "open-book question-answering"
+      }
+    ]
+  },
+  {
+    "paper_id": "2307.04642v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "TRAQ",
+        "type": "Method"
+      },
+      {
+        "text": "conformal prediction",
+        "type": "Method"
+      },
+      {
+        "text": "Bayesian optimization",
+        "type": "Method"
+      },
+      {
+        "text": "open-domain question answering",
+        "type": "Task"
+      },
+      {
+        "text": "prediction set size",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "TRAQ",
+        "relation": "USED_FOR",
+        "tail": "open-domain question answering"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "open-domain question answering"
+      }
+    ]
+  },
+  {
     "paper_id": "2307.02694v5",
     "entities": [
       {
@@ -3604,6 +3681,201 @@
     "relations": []
   },
   {
+    "paper_id": "2401.00544v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "scientific data assimilation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "scientific data assimilation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2401.00396v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAGTruth",
+        "type": "Dataset"
+      },
+      {
+        "text": "GPT-4",
+        "type": "Method"
+      },
+      {
+        "text": "hallucination detection",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GPT-4",
+        "relation": "USED_FOR",
+        "tail": "hallucination detection"
+      }
+    ]
+  },
+  {
+    "paper_id": "2401.00280v3",
+    "entities": [
+      {
+        "text": "RoBERTa",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-3.5",
+        "type": "Method"
+      },
+      {
+        "text": "SFT",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "summarize TTPs",
+        "type": "Task"
+      },
+      {
+        "text": "precision",
+        "type": "Metric"
+      },
+      {
+        "text": "recall",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RoBERTa",
+        "relation": "USED_FOR",
+        "tail": "summarize TTPs"
+      },
+      {
+        "head": "GPT-3.5",
+        "relation": "USED_FOR",
+        "tail": "summarize TTPs"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "summarize TTPs"
+      },
+      {
+        "head": "SFT",
+        "relation": "USED_FOR",
+        "tail": "summarize TTPs"
+      },
+      {
+        "head": "RAG",
+        "relation": "IMPROVES",
+        "tail": "SFT"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.16262v2",
+    "entities": [
+      {
+        "text": "adaptive in-context learning paradigm",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "self-correction strategy",
+        "type": "Method"
+      },
+      {
+        "text": "auto-feedback mechanism",
+        "type": "Method"
+      },
+      {
+        "text": "personalized bundle generation",
+        "type": "Task"
+      },
+      {
+        "text": "underlying intent inference",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "adaptive in-context learning paradigm",
+        "relation": "USED_FOR",
+        "tail": "personalized bundle generation"
+      },
+      {
+        "head": "adaptive in-context learning paradigm",
+        "relation": "USED_FOR",
+        "tail": "underlying intent inference"
+      },
+      {
+        "head": "self-correction strategy",
+        "relation": "USED_FOR",
+        "tail": "personalized bundle generation"
+      },
+      {
+        "head": "self-correction strategy",
+        "relation": "USED_FOR",
+        "tail": "underlying intent inference"
+      },
+      {
+        "head": "auto-feedback mechanism",
+        "relation": "USED_FOR",
+        "tail": "personalized bundle generation"
+      },
+      {
+        "head": "auto-feedback mechanism",
+        "relation": "USED_FOR",
+        "tail": "underlying intent inference"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.15883v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "HyKGE",
+        "type": "Method"
+      },
+      {
+        "text": "HO Fragment Granularity-aware Rerank Module",
+        "type": "Method"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "explainability",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
     "paper_id": "2312.17264v1",
     "entities": [
       {
@@ -3611,7 +3883,7 @@
         "type": "Method"
       },
       {
-        "text": "gpt-4",
+        "text": "GPT-4",
         "type": "Method"
       },
       {
@@ -3632,6 +3904,7184 @@
         "head": "ESGReveal",
         "relation": "USED_FOR",
         "tail": "extracting and analyzing Environmental, Social, and Governance (ESG) data"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.15591v5",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "NGDBs",
+        "type": "Method"
+      },
+      {
+        "text": "CQA",
+        "type": "Method"
+      },
+      {
+        "text": "P-NGDB",
+        "type": "Method"
+      },
+      {
+        "text": "Query Answering",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "NGDBs",
+        "relation": "USED_FOR",
+        "tail": "Query Answering"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.15561v5",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ChatGPT",
+        "type": "Method"
+      },
+      {
+        "text": "automatically generating lay definitions",
+        "type": "Task"
+      },
+      {
+        "text": "README",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "automatically generating lay definitions"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.14335v3",
+    "entities": [
+      {
+        "text": "CAD",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Query-focused summarization",
+        "type": "Task"
+      },
+      {
+        "text": "ROUGE scores",
+        "type": "Metric"
+      },
+      {
+        "text": "FLOPs",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "CAD",
+        "relation": "USED_FOR",
+        "tail": "Query-focused summarization"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.14327v1",
+    "entities": [
+      {
+        "text": "fine-tuning",
+        "type": "Method"
+      },
+      {
+        "text": "prompt-tuning",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "retrieval augmented few-shot selection",
+        "type": "Method"
+      },
+      {
+        "text": "Abbreviation expansion",
+        "type": "Task"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "fine-tuning",
+        "relation": "USED_FOR",
+        "tail": "Abbreviation expansion"
+      },
+      {
+        "head": "prompt-tuning",
+        "relation": "USED_FOR",
+        "tail": "Abbreviation expansion"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "Abbreviation expansion"
+      },
+      {
+        "head": "retrieval augmented few-shot selection",
+        "relation": "USED_FOR",
+        "tail": "Abbreviation expansion"
+      },
+      {
+        "head": "retrieval augmented few-shot selection",
+        "relation": "IMPROVES",
+        "tail": "fine-tuning"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.14211v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "information retrieval",
+        "type": "Task"
+      },
+      {
+        "text": "data augmentation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "information retrieval"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "data augmentation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.13303v2",
+    "entities": [
+      {
+        "text": "RealGen",
+        "type": "Method"
+      },
+      {
+        "text": "traffic scenario generation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RealGen",
+        "relation": "USED_FOR",
+        "tail": "traffic scenario generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.11361v3",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "NoMIRACL",
+        "type": "Dataset"
+      },
+      {
+        "text": "LLAMA-2",
+        "type": "Method"
+      },
+      {
+        "text": "Orca2",
+        "type": "Method"
+      },
+      {
+        "text": "Mistral",
+        "type": "Method"
+      },
+      {
+        "text": "LLAMA-3",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4",
+        "type": "Method"
+      },
+      {
+        "text": "hallucination rate",
+        "type": "Metric"
+      },
+      {
+        "text": "error rate",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "LLAMA-2",
+        "relation": "EVALUATED_ON",
+        "tail": "NoMIRACL"
+      },
+      {
+        "head": "Orca2",
+        "relation": "EVALUATED_ON",
+        "tail": "NoMIRACL"
+      },
+      {
+        "head": "Mistral",
+        "relation": "EVALUATED_ON",
+        "tail": "NoMIRACL"
+      },
+      {
+        "head": "LLAMA-3",
+        "relation": "EVALUATED_ON",
+        "tail": "NoMIRACL"
+      },
+      {
+        "head": "GPT-4",
+        "relation": "EVALUATED_ON",
+        "tail": "NoMIRACL"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.10997v5",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Naive RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Advanced RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Modular RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2312.10904v2",
+    "entities": [
+      {
+        "text": "DRAGON-AI",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ontology generation",
+        "type": "Task"
+      },
+      {
+        "text": "precision",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "DRAGON-AI",
+        "relation": "USED_FOR",
+        "tail": "ontology generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.10466v1",
+    "entities": [
+      {
+        "text": "RIGHT",
+        "type": "Method"
+      },
+      {
+        "text": "ChatGPT",
+        "type": "Method"
+      },
+      {
+        "text": "mainstream hashtag recommendation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RIGHT",
+        "relation": "USED_FOR",
+        "tail": "mainstream hashtag recommendation"
+      },
+      {
+        "head": "RIGHT",
+        "relation": "IMPROVES",
+        "tail": "ChatGPT"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.09948v1",
+    "entities": [
+      {
+        "text": "ChatGPT",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Systematic reviews",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "ChatGPT",
+        "relation": "USED_FOR",
+        "tail": "Systematic reviews"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "Systematic reviews"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.07796v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2312.07104v2",
+    "entities": [
+      {
+        "text": "SGLang",
+        "type": "Method"
+      },
+      {
+        "text": "RadixAttention",
+        "type": "Method"
+      },
+      {
+        "text": "agent control",
+        "type": "Task"
+      },
+      {
+        "text": "logical reasoning",
+        "type": "Task"
+      },
+      {
+        "text": "few-shot learning",
+        "type": "Task"
+      },
+      {
+        "text": "JSON decoding",
+        "type": "Task"
+      },
+      {
+        "text": "retrieval-augmented generation",
+        "type": "Task"
+      },
+      {
+        "text": "multi-turn chat",
+        "type": "Task"
+      },
+      {
+        "text": "throughput",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "SGLang",
+        "relation": "USED_FOR",
+        "tail": "agent control"
+      },
+      {
+        "head": "SGLang",
+        "relation": "USED_FOR",
+        "tail": "logical reasoning"
+      },
+      {
+        "head": "SGLang",
+        "relation": "USED_FOR",
+        "tail": "few-shot learning"
+      },
+      {
+        "head": "SGLang",
+        "relation": "USED_FOR",
+        "tail": "JSON decoding"
+      },
+      {
+        "head": "SGLang",
+        "relation": "USED_FOR",
+        "tail": "retrieval-augmented generation"
+      },
+      {
+        "head": "SGLang",
+        "relation": "USED_FOR",
+        "tail": "multi-turn chat"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.06457v1",
+    "entities": [
+      {
+        "text": "MapReduce",
+        "type": "Method"
+      },
+      {
+        "text": "Identifying disease phenotypes",
+        "type": "Task"
+      },
+      {
+        "text": "F1",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "MapReduce",
+        "relation": "USED_FOR",
+        "tail": "Identifying disease phenotypes"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.05934v3",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "unsupervised fine-tuning",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "IMPROVES",
+        "tail": "unsupervised fine-tuning"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.05733v1",
+    "entities": [
+      {
+        "text": "DevBots",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "prompt engineering",
+        "type": "Method"
+      },
+      {
+        "text": "software development",
+        "type": "Task"
+      },
+      {
+        "text": "collaborative API design",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "DevBots",
+        "relation": "USED_FOR",
+        "tail": "software development"
+      },
+      {
+        "head": "DevBots",
+        "relation": "USED_FOR",
+        "tail": "collaborative API design"
+      },
+      {
+        "head": "prompt engineering",
+        "relation": "USED_FOR",
+        "tail": "collaborative API design"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "collaborative API design"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.05708v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Context Tuning",
+        "type": "Method"
+      },
+      {
+        "text": "Reciprocal Rank Fusion",
+        "type": "Method"
+      },
+      {
+        "text": "LambdaMART",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4",
+        "type": "Method"
+      },
+      {
+        "text": "tool retrieval",
+        "type": "Task"
+      },
+      {
+        "text": "plan generation",
+        "type": "Task"
+      },
+      {
+        "text": "recall",
+        "type": "Metric"
+      },
+      {
+        "text": "LLM-based planner accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "tool retrieval"
+      },
+      {
+        "head": "Context Tuning",
+        "relation": "USED_FOR",
+        "tail": "tool retrieval"
+      },
+      {
+        "head": "Context Tuning",
+        "relation": "USED_FOR",
+        "tail": "plan generation"
+      },
+      {
+        "head": "Reciprocal Rank Fusion",
+        "relation": "IMPROVES",
+        "tail": "GPT-4"
+      },
+      {
+        "head": "LambdaMART",
+        "relation": "IMPROVES",
+        "tail": "GPT-4"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.07559v2",
+    "entities": [
+      {
+        "text": "PaperQA",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "question answering",
+        "type": "Task"
+      },
+      {
+        "text": "LitQA",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "PaperQA",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      },
+      {
+        "head": "PaperQA",
+        "relation": "EVALUATED_ON",
+        "tail": "LitQA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2312.02073v3",
+    "entities": [
+      {
+        "text": "Fakepedia",
+        "type": "Dataset"
+      },
+      {
+        "text": "MGCT",
+        "type": "Method"
+      },
+      {
+        "text": "grounding abilities",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "MGCT",
+        "relation": "USED_FOR",
+        "tail": "grounding abilities"
+      }
+    ]
+  },
+  {
+    "paper_id": "2311.18397v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "IAG",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-3",
+        "type": "Method"
+      },
+      {
+        "text": "IAG-GPT",
+        "type": "Method"
+      },
+      {
+        "text": "IAG-Student",
+        "type": "Method"
+      },
+      {
+        "text": "ChatGPT",
+        "type": "Method"
+      },
+      {
+        "text": "open domain QA",
+        "type": "Task"
+      },
+      {
+        "text": "CSQA2.0",
+        "type": "Dataset"
+      },
+      {
+        "text": "StrategyQA",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "IAG",
+        "relation": "USED_FOR",
+        "tail": "open domain QA"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "open domain QA"
+      },
+      {
+        "head": "IAG",
+        "relation": "EVALUATED_ON",
+        "tail": "CSQA2.0"
+      },
+      {
+        "head": "IAG",
+        "relation": "EVALUATED_ON",
+        "tail": "StrategyQA"
+      },
+      {
+        "head": "IAG",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      },
+      {
+        "head": "IAG",
+        "relation": "IMPROVES",
+        "tail": "ChatGPT"
+      }
+    ]
+  },
+  {
+    "paper_id": "2311.17722v1",
+    "entities": [
+      {
+        "text": "Contrastive learning",
+        "type": "Method"
+      },
+      {
+        "text": "Sentence transformers",
+        "type": "Method"
+      },
+      {
+        "text": "information retrieval",
+        "type": "Task"
+      },
+      {
+        "text": "retrieval-augmented generation",
+        "type": "Task"
+      },
+      {
+        "text": "sentence comparison",
+        "type": "Task"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Sentence transformers",
+        "relation": "USED_FOR",
+        "tail": "information retrieval"
+      },
+      {
+        "head": "Sentence transformers",
+        "relation": "USED_FOR",
+        "tail": "retrieval-augmented generation"
+      },
+      {
+        "head": "Sentence transformers",
+        "relation": "USED_FOR",
+        "tail": "sentence comparison"
+      }
+    ]
+  },
+  {
+    "paper_id": "2311.17696v7",
+    "entities": [
+      {
+        "text": "KG-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "AI tutoring",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "KG-RAG",
+        "relation": "USED_FOR",
+        "tail": "AI tutoring"
+      }
+    ]
+  },
+  {
+    "paper_id": "2311.17330v2",
+    "entities": [
+      {
+        "text": "KG-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Llama-2-13b",
+        "type": "Method"
+      },
+      {
+        "text": "gpt-3.5-turbo",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4",
+        "type": "Method"
+      },
+      {
+        "text": "SPOKE",
+        "type": "Dataset"
+      },
+      {
+        "text": "MCQ",
+        "type": "Dataset"
+      },
+      {
+        "text": "token consumption",
+        "type": "Metric"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "KG-RAG",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      },
+      {
+        "head": "KG-RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "MCQ"
+      }
+    ]
+  },
+  {
+    "paper_id": "2311.15548v1",
+    "entities": [
+      {
+        "text": "DoLa",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2311.13878v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "OpenAI GPT-3.5-turbo",
+        "type": "Method"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2311.13538v5",
+    "entities": [
+      {
+        "text": "Alignedcot",
+        "type": "Method"
+      },
+      {
+        "text": "mathematical reasoning",
+        "type": "Task"
+      },
+      {
+        "text": "commonsense reasoning",
+        "type": "Task"
+      },
+      {
+        "text": "GSM8K",
+        "type": "Dataset"
+      },
+      {
+        "text": "GSM8K-Align",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Alignedcot",
+        "relation": "USED_FOR",
+        "tail": "mathematical reasoning"
+      },
+      {
+        "head": "Alignedcot",
+        "relation": "USED_FOR",
+        "tail": "commonsense reasoning"
+      }
+    ]
+  },
+  {
+    "paper_id": "2311.09476v2",
+    "entities": [
+      {
+        "text": "ARES",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "PPI",
+        "type": "Method"
+      },
+      {
+        "text": "KILT",
+        "type": "Dataset"
+      },
+      {
+        "text": "SuperGLUE",
+        "type": "Dataset"
+      },
+      {
+        "text": "AIS",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "ARES",
+        "relation": "EVALUATED_ON",
+        "tail": "KILT"
+      },
+      {
+        "head": "ARES",
+        "relation": "EVALUATED_ON",
+        "tail": "SuperGLUE"
+      },
+      {
+        "head": "ARES",
+        "relation": "EVALUATED_ON",
+        "tail": "AIS"
+      }
+    ]
+  },
+  {
+    "paper_id": "2311.09114v2",
+    "entities": [
+      {
+        "text": "ever",
+        "type": "Method"
+      },
+      {
+        "text": "short-form QA",
+        "type": "Task"
+      },
+      {
+        "text": "biography generation",
+        "type": "Task"
+      },
+      {
+        "text": "multi-hop reasoning",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "ever",
+        "relation": "USED_FOR",
+        "tail": "short-form QA"
+      },
+      {
+        "head": "ever",
+        "relation": "USED_FOR",
+        "tail": "biography generation"
+      },
+      {
+        "head": "ever",
+        "relation": "USED_FOR",
+        "tail": "multi-hop reasoning"
+      }
+    ]
+  },
+  {
+    "paper_id": "2311.07536v3",
+    "entities": [
+      {
+        "text": "GPT-4V",
+        "type": "Method"
+      },
+      {
+        "text": "Gemini",
+        "type": "Method"
+      },
+      {
+        "text": "VQA",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GPT-4V",
+        "relation": "USED_FOR",
+        "tail": "VQA"
+      },
+      {
+        "head": "Gemini",
+        "relation": "USED_FOR",
+        "tail": "VQA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2311.06102v1",
+    "entities": [
+      {
+        "text": "GPT-4",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Banking77",
+        "type": "Dataset"
+      },
+      {
+        "text": "financial intent detection",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GPT-4",
+        "relation": "USED_FOR",
+        "tail": "financial intent detection"
+      },
+      {
+        "head": "GPT-4",
+        "relation": "EVALUATED_ON",
+        "tail": "Banking77"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "financial intent detection"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "Banking77"
+      }
+    ]
+  },
+  {
+    "paper_id": "2311.05169v1",
+    "entities": [
+      {
+        "text": "GPT-3.5",
+        "type": "Method"
+      },
+      {
+        "text": "biomedical query-focused multi-document summarisation",
+        "type": "Task"
+      },
+      {
+        "text": "BioASQ 11b",
+        "type": "Dataset"
+      },
+      {
+        "text": "ROUGE-1",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GPT-3.5",
+        "relation": "USED_FOR",
+        "tail": "biomedical query-focused multi-document summarisation"
+      },
+      {
+        "head": "GPT-3.5",
+        "relation": "EVALUATED_ON",
+        "tail": "BioASQ 11b"
+      }
+    ]
+  },
+  {
+    "paper_id": "2311.04177v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ARM-RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2311.02775v3",
+    "entities": [
+      {
+        "text": "LLAMA-2",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "SFT",
+        "type": "Method"
+      },
+      {
+        "text": "DPO",
+        "type": "Method"
+      },
+      {
+        "text": "question answering",
+        "type": "Task"
+      },
+      {
+        "text": "Piazza",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "LLAMA-2",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      },
+      {
+        "head": "SFT",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      },
+      {
+        "head": "DPO",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "Piazza"
+      },
+      {
+        "head": "LLAMA-2",
+        "relation": "EVALUATED_ON",
+        "tail": "Piazza"
+      }
+    ]
+  },
+  {
+    "paper_id": "2310.15205v2",
+    "entities": [
+      {
+        "text": "Multiple Experts Fine-tuning Framework",
+        "type": "Method"
+      },
+      {
+        "text": "DISC-FinLLM",
+        "type": "Method"
+      },
+      {
+        "text": "DISC-FIN-SFT",
+        "type": "Dataset"
+      },
+      {
+        "text": "multi-turn question answering",
+        "type": "Task"
+      },
+      {
+        "text": "domain text processing",
+        "type": "Task"
+      },
+      {
+        "text": "mathematical computation",
+        "type": "Task"
+      },
+      {
+        "text": "retrieval-augmented generation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "DISC-FinLLM",
+        "relation": "USED_FOR",
+        "tail": "multi-turn question answering"
+      },
+      {
+        "head": "DISC-FinLLM",
+        "relation": "USED_FOR",
+        "tail": "domain text processing"
+      },
+      {
+        "head": "DISC-FinLLM",
+        "relation": "USED_FOR",
+        "tail": "mathematical computation"
+      },
+      {
+        "head": "DISC-FinLLM",
+        "relation": "USED_FOR",
+        "tail": "retrieval-augmented generation"
+      },
+      {
+        "head": "Multiple Experts Fine-tuning Framework",
+        "relation": "USED_FOR",
+        "tail": "multi-turn question answering"
+      },
+      {
+        "head": "Multiple Experts Fine-tuning Framework",
+        "relation": "USED_FOR",
+        "tail": "domain text processing"
+      },
+      {
+        "head": "Multiple Experts Fine-tuning Framework",
+        "relation": "USED_FOR",
+        "tail": "mathematical computation"
+      },
+      {
+        "head": "Multiple Experts Fine-tuning Framework",
+        "relation": "USED_FOR",
+        "tail": "retrieval-augmented generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2310.18344v1",
+    "entities": [
+      {
+        "text": "ChainPoll",
+        "type": "Method"
+      },
+      {
+        "text": "RealHall",
+        "type": "Dataset"
+      },
+      {
+        "text": "hallucination detection",
+        "type": "Task"
+      },
+      {
+        "text": "Adherence",
+        "type": "Metric"
+      },
+      {
+        "text": "correctness",
+        "type": "Metric"
+      },
+      {
+        "text": "AUROC",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "ChainPoll",
+        "relation": "USED_FOR",
+        "tail": "hallucination detection"
+      },
+      {
+        "head": "ChainPoll",
+        "relation": "EVALUATED_ON",
+        "tail": "RealHall"
+      }
+    ]
+  },
+  {
+    "paper_id": "2310.13848v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "FABULA",
+        "type": "Method"
+      },
+      {
+        "text": "neural intelligence report generation",
+        "type": "Task"
+      },
+      {
+        "text": "semantic relevance",
+        "type": "Metric"
+      },
+      {
+        "text": "coherency",
+        "type": "Metric"
+      },
+      {
+        "text": "data redundancy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "neural intelligence report generation"
+      },
+      {
+        "head": "FABULA",
+        "relation": "USED_FOR",
+        "tail": "neural intelligence report generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2310.11511v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Self-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ChatGPT",
+        "type": "Method"
+      },
+      {
+        "text": "Llama2-chat",
+        "type": "Method"
+      },
+      {
+        "text": "open domain QA",
+        "type": "Task"
+      },
+      {
+        "text": "fact verification",
+        "type": "Task"
+      },
+      {
+        "text": "factuality",
+        "type": "Metric"
+      },
+      {
+        "text": "citation accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Self-RAG",
+        "relation": "USED_FOR",
+        "tail": "open domain QA"
+      },
+      {
+        "head": "Self-RAG",
+        "relation": "USED_FOR",
+        "tail": "fact verification"
+      },
+      {
+        "head": "Self-RAG",
+        "relation": "IMPROVES",
+        "tail": "ChatGPT"
+      },
+      {
+        "head": "Self-RAG",
+        "relation": "IMPROVES",
+        "tail": "Llama2-chat"
+      }
+    ]
+  },
+  {
+    "paper_id": "2310.10760v1",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "paper_id": "2310.10445v1",
+    "entities": [
+      {
+        "text": "MechGPT",
+        "type": "Method"
+      },
+      {
+        "text": "knowledge retrieval tasks",
+        "type": "Task"
+      },
+      {
+        "text": "hypothesis generation",
+        "type": "Task"
+      },
+      {
+        "text": "connecting knowledge across disparate areas",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "MechGPT",
+        "relation": "USED_FOR",
+        "tail": "knowledge retrieval tasks"
+      },
+      {
+        "head": "MechGPT",
+        "relation": "USED_FOR",
+        "tail": "hypothesis generation"
+      },
+      {
+        "head": "MechGPT",
+        "relation": "USED_FOR",
+        "tail": "connecting knowledge across disparate areas"
+      }
+    ]
+  },
+  {
+    "paper_id": "2310.09089v2",
+    "entities": [
+      {
+        "text": "DCPT",
+        "type": "Method"
+      },
+      {
+        "text": "SFT",
+        "type": "Method"
+      },
+      {
+        "text": "DPO",
+        "type": "Method"
+      },
+      {
+        "text": "Qilin-Med",
+        "type": "Method"
+      },
+      {
+        "text": "Baichuan-7B",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Qilin-Med-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "medical question answering",
+        "type": "Task"
+      },
+      {
+        "text": "ChiMed",
+        "type": "Dataset"
+      },
+      {
+        "text": "CMExam",
+        "type": "Dataset"
+      },
+      {
+        "text": "Huatuo-26M",
+        "type": "Dataset"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "BLEU-1",
+        "type": "Metric"
+      },
+      {
+        "text": "ROUGE-1",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Qilin-Med",
+        "relation": "EVALUATED_ON",
+        "tail": "CMExam"
+      },
+      {
+        "head": "Qilin-Med",
+        "relation": "EVALUATED_ON",
+        "tail": "Huatuo-26M"
+      },
+      {
+        "head": "Qilin-Med-RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "CMExam"
+      },
+      {
+        "head": "Baichuan-7B",
+        "relation": "EVALUATED_ON",
+        "tail": "CMExam"
+      },
+      {
+        "head": "Qilin-Med",
+        "relation": "IMPROVES",
+        "tail": "Baichuan-7B"
+      }
+    ]
+  },
+  {
+    "paper_id": "2310.07793v5",
+    "entities": [
+      {
+        "text": "GenTKG",
+        "type": "Method"
+      },
+      {
+        "text": "temporal knowledge forecasting",
+        "type": "Task"
+      },
+      {
+        "text": "temporal relational forecasting",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GenTKG",
+        "relation": "USED_FOR",
+        "tail": "temporal knowledge forecasting"
+      },
+      {
+        "head": "GenTKG",
+        "relation": "USED_FOR",
+        "tail": "temporal relational forecasting"
+      }
+    ]
+  },
+  {
+    "paper_id": "2310.06225v2",
+    "entities": [
+      {
+        "text": "LLAMA-2",
+        "type": "Method"
+      },
+      {
+        "text": "GPT",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "er",
+        "type": "Method"
+      },
+      {
+        "text": "agriculture-related questions",
+        "type": "Task"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "LLAMA-2",
+        "relation": "USED_FOR",
+        "tail": "agriculture-related questions"
+      },
+      {
+        "head": "GPT",
+        "relation": "USED_FOR",
+        "tail": "agriculture-related questions"
+      },
+      {
+        "head": "GPT-4",
+        "relation": "USED_FOR",
+        "tail": "agriculture-related questions"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "agriculture-related questions"
+      },
+      {
+        "head": "er",
+        "relation": "USED_FOR",
+        "tail": "agriculture-related questions"
+      }
+    ]
+  },
+  {
+    "paper_id": "2310.05628v3",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "In-Context Learning",
+        "type": "Method"
+      },
+      {
+        "text": "Information Extraction",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "Information Extraction"
+      },
+      {
+        "head": "In-Context Learning",
+        "relation": "USED_FOR",
+        "tail": "Information Extraction"
+      }
+    ]
+  },
+  {
+    "paper_id": "2310.04963v3",
+    "entities": [
+      {
+        "text": "Meta Codellama",
+        "type": "Method"
+      },
+      {
+        "text": "Phind",
+        "type": "Method"
+      },
+      {
+        "text": "Deepseek Deepseek Coder",
+        "type": "Method"
+      },
+      {
+        "text": "OpenAI GPT-3.5-turbo",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4-Turbo",
+        "type": "Method"
+      },
+      {
+        "text": "Deepseek-Coder-33b-Instruct",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "code generation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Meta Codellama",
+        "relation": "USED_FOR",
+        "tail": "code generation"
+      },
+      {
+        "head": "Phind",
+        "relation": "USED_FOR",
+        "tail": "code generation"
+      },
+      {
+        "head": "Deepseek Deepseek Coder",
+        "relation": "USED_FOR",
+        "tail": "code generation"
+      },
+      {
+        "head": "OpenAI GPT-3.5-turbo",
+        "relation": "USED_FOR",
+        "tail": "code generation"
+      },
+      {
+        "head": "GPT-4-Turbo",
+        "relation": "USED_FOR",
+        "tail": "code generation"
+      },
+      {
+        "head": "Deepseek-Coder-33b-Instruct",
+        "relation": "USED_FOR",
+        "tail": "code generation"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "code generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2310.03184v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "QA",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "QA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2403.04317v2",
+    "entities": [
+      {
+        "text": "MAC",
+        "type": "Method"
+      },
+      {
+        "text": "RAGs",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "MAC",
+        "relation": "IMPROVES",
+        "tail": "RAGs"
+      }
+    ]
+  },
+  {
+    "paper_id": "2402.17081v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "LoRA",
+        "type": "Method"
+      },
+      {
+        "text": "QLoRA",
+        "type": "Method"
+      },
+      {
+        "text": "QIM",
+        "type": "Method"
+      },
+      {
+        "text": "chatbot",
+        "type": "Task"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "chatbot"
+      }
+    ]
+  },
+  {
+    "paper_id": "2402.16063v4",
+    "entities": [
+      {
+        "text": "CEG",
+        "type": "Method"
+      },
+      {
+        "text": "hallucination detection",
+        "type": "Task"
+      },
+      {
+        "text": "response regeneration",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "CEG",
+        "relation": "USED_FOR",
+        "tail": "hallucination detection"
+      },
+      {
+        "head": "CEG",
+        "relation": "USED_FOR",
+        "tail": "response regeneration"
+      }
+    ]
+  },
+  {
+    "paper_id": "2403.12077v1",
+    "entities": [
+      {
+        "text": "Bing Chat",
+        "type": "Method"
+      },
+      {
+        "text": "PerplexityAI",
+        "type": "Method"
+      },
+      {
+        "text": "YouChat",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2402.07179v3",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GGPP",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2402.16874v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "BERT",
+        "type": "Method"
+      },
+      {
+        "text": "Orca2",
+        "type": "Method"
+      },
+      {
+        "text": "UMAP",
+        "type": "Method"
+      },
+      {
+        "text": "document retrieval",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "UMAP",
+        "relation": "USED_FOR",
+        "tail": "document retrieval"
+      },
+      {
+        "head": "RAG",
+        "relation": "IMPROVES",
+        "tail": "BERT"
+      }
+    ]
+  },
+  {
+    "paper_id": "2402.05135v1",
+    "entities": [
+      {
+        "text": "CADReN",
+        "type": "Method"
+      },
+      {
+        "text": "NIE",
+        "type": "Task"
+      },
+      {
+        "text": "RIC200",
+        "type": "Dataset"
+      },
+      {
+        "text": "WK1K",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "CADReN",
+        "relation": "USED_FOR",
+        "tail": "NIE"
+      }
+    ]
+  },
+  {
+    "paper_id": "2402.03053v1",
+    "entities": [
+      {
+        "text": "LLAMA-2",
+        "type": "Method"
+      },
+      {
+        "text": "Mistral",
+        "type": "Method"
+      },
+      {
+        "text": "text-embedding-ada-002",
+        "type": "Method"
+      },
+      {
+        "text": "Semantic Similarity",
+        "type": "Task"
+      },
+      {
+        "text": "retrieval-augmented generation",
+        "type": "Task"
+      },
+      {
+        "text": "b.cari.com.my",
+        "type": "Dataset"
+      },
+      {
+        "text": "Malay news",
+        "type": "Dataset"
+      },
+      {
+        "text": "Malaysian Twitter test sets",
+        "type": "Dataset"
+      },
+      {
+        "text": "\"Melayu\" keyword research papers",
+        "type": "Dataset"
+      },
+      {
+        "text": "lom.agc.gov.my",
+        "type": "Dataset"
+      },
+      {
+        "text": "recall",
+        "type": "Metric"
+      },
+      {
+        "text": "Recall@5",
+        "type": "Metric"
+      },
+      {
+        "text": "Recall@10",
+        "type": "Metric"
+      },
+      {
+        "text": "Recall@3",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "LLAMA-2",
+        "relation": "USED_FOR",
+        "tail": "Semantic Similarity"
+      },
+      {
+        "head": "LLAMA-2",
+        "relation": "USED_FOR",
+        "tail": "retrieval-augmented generation"
+      },
+      {
+        "head": "LLAMA-2",
+        "relation": "EVALUATED_ON",
+        "tail": "b.cari.com.my"
+      },
+      {
+        "head": "LLAMA-2",
+        "relation": "EVALUATED_ON",
+        "tail": "Malay news"
+      },
+      {
+        "head": "LLAMA-2",
+        "relation": "EVALUATED_ON",
+        "tail": "Malaysian Twitter test sets"
+      },
+      {
+        "head": "LLAMA-2",
+        "relation": "EVALUATED_ON",
+        "tail": "\"Melayu\" keyword research papers"
+      },
+      {
+        "head": "LLAMA-2",
+        "relation": "EVALUATED_ON",
+        "tail": "lom.agc.gov.my"
+      },
+      {
+        "head": "text-embedding-ada-002",
+        "relation": "EVALUATED_ON",
+        "tail": "b.cari.com.my"
+      },
+      {
+        "head": "text-embedding-ada-002",
+        "relation": "EVALUATED_ON",
+        "tail": "Malay news"
+      },
+      {
+        "head": "text-embedding-ada-002",
+        "relation": "EVALUATED_ON",
+        "tail": "Malaysian Twitter test sets"
+      },
+      {
+        "head": "LLAMA-2",
+        "relation": "IMPROVES",
+        "tail": "text-embedding-ada-002"
+      }
+    ]
+  },
+  {
+    "paper_id": "2402.01733v1",
+    "entities": [
+      {
+        "text": "LLM-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GPT4.0",
+        "type": "Method"
+      },
+      {
+        "text": "LangChain",
+        "type": "Method"
+      },
+      {
+        "text": "Llamaindex",
+        "type": "Method"
+      },
+      {
+        "text": "Pinecone",
+        "type": "Method"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "IMPROVES",
+        "tail": "GPT4.0"
+      }
+    ]
+  },
+  {
+    "paper_id": "2407.00731v2",
+    "entities": [
+      {
+        "text": "ChatGPT",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "NER",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "ChatGPT",
+        "relation": "USED_FOR",
+        "tail": "NER"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "NER"
+      }
+    ]
+  },
+  {
+    "paper_id": "2407.00466v1",
+    "entities": [
+      {
+        "text": "BioKGBench",
+        "type": "Dataset"
+      },
+      {
+        "text": "KGCheck",
+        "type": "Task"
+      },
+      {
+        "text": "KGQA",
+        "type": "Task"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "BKGAgent",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "BKGAgent",
+        "relation": "USED_FOR",
+        "tail": "KGCheck"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "KGCheck"
+      }
+    ]
+  },
+  {
+    "paper_id": "2406.19493v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "SAPPhIRE",
+        "type": "Method"
+      },
+      {
+        "text": "factual accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "reliability",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2406.19309v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "information retrieval",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "information retrieval"
+      }
+    ]
+  },
+  {
+    "paper_id": "2406.19150v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAVEN",
+        "type": "Method"
+      },
+      {
+        "text": "image captioning",
+        "type": "Task"
+      },
+      {
+        "text": "VQA",
+        "type": "Task"
+      },
+      {
+        "text": "MSCOCO",
+        "type": "Dataset"
+      },
+      {
+        "text": "NoCaps",
+        "type": "Dataset"
+      },
+      {
+        "text": "CIDEr",
+        "type": "Metric"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAVEN",
+        "relation": "USED_FOR",
+        "tail": "image captioning"
+      },
+      {
+        "head": "RAVEN",
+        "relation": "USED_FOR",
+        "tail": "VQA"
+      },
+      {
+        "head": "RAVEN",
+        "relation": "EVALUATED_ON",
+        "tail": "MSCOCO"
+      },
+      {
+        "head": "RAVEN",
+        "relation": "EVALUATED_ON",
+        "tail": "NoCaps"
+      }
+    ]
+  },
+  {
+    "paper_id": "2407.11005v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "TRACe",
+        "type": "Method"
+      },
+      {
+        "text": "RoBERTa",
+        "type": "Method"
+      },
+      {
+        "text": "RAG evaluation task",
+        "type": "Task"
+      },
+      {
+        "text": "RAGBench",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "TRACe",
+        "relation": "USED_FOR",
+        "tail": "RAG evaluation task"
+      }
+    ]
+  },
+  {
+    "paper_id": "2406.17186v2",
+    "entities": [
+      {
+        "text": "GPT-4o",
+        "type": "Method"
+      },
+      {
+        "text": "CLERC",
+        "type": "Dataset"
+      },
+      {
+        "text": "ir",
+        "type": "Task"
+      },
+      {
+        "text": "retrieval-augmented generation",
+        "type": "Task"
+      },
+      {
+        "text": "ROUGE scores",
+        "type": "Metric"
+      },
+      {
+        "text": "recall@1000",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GPT-4o",
+        "relation": "USED_FOR",
+        "tail": "retrieval-augmented generation"
+      },
+      {
+        "head": "GPT-4o",
+        "relation": "EVALUATED_ON",
+        "tail": "CLERC"
+      }
+    ]
+  },
+  {
+    "paper_id": "2406.16367v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GECE",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2406.16167v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "FS-RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "FS-RAG",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2406.12069v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "AAG",
+        "type": "Method"
+      },
+      {
+        "text": "Satyrn",
+        "type": "Method"
+      },
+      {
+        "text": "Mistral-7B",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4 Code Interpreter",
+        "type": "Method"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Satyrn",
+        "relation": "IMPROVES",
+        "tail": "GPT-4 Code Interpreter"
+      }
+    ]
+  },
+  {
+    "paper_id": "2406.11830v1",
+    "entities": [
+      {
+        "text": "ERASE",
+        "type": "Method"
+      },
+      {
+        "text": "Mixtral-8x7B",
+        "type": "Method"
+      },
+      {
+        "text": "Llama-3-8B",
+        "type": "Method"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "ERASE",
+        "relation": "IMPROVES",
+        "tail": "Mixtral-8x7B"
+      },
+      {
+        "head": "ERASE",
+        "relation": "IMPROVES",
+        "tail": "Llama-3-8B"
+      }
+    ]
+  },
+  {
+    "paper_id": "2406.11460v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "TRACe",
+        "type": "Method"
+      },
+      {
+        "text": "KG Generator",
+        "type": "Method"
+      },
+      {
+        "text": "Autoregressive Reasoning Chain Constructor",
+        "type": "Method"
+      },
+      {
+        "text": "QA",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "TRACe",
+        "relation": "USED_FOR",
+        "tail": "QA"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "QA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2406.11357v2",
+    "entities": [
+      {
+        "text": "Refiner",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "QA",
+        "type": "Task"
+      },
+      {
+        "text": "answer accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "tokens reduction",
+        "type": "Metric"
+      },
+      {
+        "text": "improvement margin",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Refiner",
+        "relation": "USED_FOR",
+        "tail": "QA"
+      },
+      {
+        "head": "Refiner",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2406.10149v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "recurrent memory transformers",
+        "type": "Method"
+      },
+      {
+        "text": "BABILong",
+        "type": "Dataset"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2405.19893v1",
+    "entities": [
+      {
+        "text": "MetRag",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2405.00465v3",
+    "entities": [
+      {
+        "text": "BiomedRAG",
+        "type": "Method"
+      },
+      {
+        "text": "triple extraction",
+        "type": "Task"
+      },
+      {
+        "text": "relation extraction",
+        "type": "Task"
+      },
+      {
+        "text": "text classification",
+        "type": "Task"
+      },
+      {
+        "text": "link prediction",
+        "type": "Task"
+      },
+      {
+        "text": "question answering",
+        "type": "Task"
+      },
+      {
+        "text": "GIT",
+        "type": "Dataset"
+      },
+      {
+        "text": "ChemProt",
+        "type": "Dataset"
+      },
+      {
+        "text": "micro-F1",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "BiomedRAG",
+        "relation": "USED_FOR",
+        "tail": "triple extraction"
+      },
+      {
+        "head": "BiomedRAG",
+        "relation": "USED_FOR",
+        "tail": "relation extraction"
+      },
+      {
+        "head": "BiomedRAG",
+        "relation": "USED_FOR",
+        "tail": "text classification"
+      },
+      {
+        "head": "BiomedRAG",
+        "relation": "USED_FOR",
+        "tail": "link prediction"
+      },
+      {
+        "head": "BiomedRAG",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      },
+      {
+        "head": "BiomedRAG",
+        "relation": "EVALUATED_ON",
+        "tail": "GIT"
+      },
+      {
+        "head": "BiomedRAG",
+        "relation": "EVALUATED_ON",
+        "tail": "ChemProt"
+      }
+    ]
+  },
+  {
+    "paper_id": "2405.00449v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "KG",
+        "type": "Method"
+      },
+      {
+        "text": "KGE",
+        "type": "Method"
+      },
+      {
+        "text": "Bayesian inference",
+        "type": "Method"
+      },
+      {
+        "text": "Prediction of road users' behaviors",
+        "type": "Task"
+      },
+      {
+        "text": "Prediction of pedestrians' crossing actions",
+        "type": "Task"
+      },
+      {
+        "text": "Prediction of lane change maneuvers",
+        "type": "Task"
+      },
+      {
+        "text": "F1-score",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "Prediction of road users' behaviors"
+      },
+      {
+        "head": "KG",
+        "relation": "USED_FOR",
+        "tail": "Prediction of road users' behaviors"
+      },
+      {
+        "head": "KGE",
+        "relation": "USED_FOR",
+        "tail": "Prediction of road users' behaviors"
+      },
+      {
+        "head": "Bayesian inference",
+        "relation": "USED_FOR",
+        "tail": "Prediction of road users' behaviors"
+      }
+    ]
+  },
+  {
+    "paper_id": "2404.18077v2",
+    "entities": [
+      {
+        "text": "AIoT",
+        "type": "Method"
+      },
+      {
+        "text": "GAI",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GDMs",
+        "type": "Method"
+      },
+      {
+        "text": "low-carbon AIoT",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GAI",
+        "relation": "USED_FOR",
+        "tail": "low-carbon AIoT"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "low-carbon AIoT"
+      },
+      {
+        "head": "GDMs",
+        "relation": "USED_FOR",
+        "tail": "low-carbon AIoT"
+      }
+    ]
+  },
+  {
+    "paper_id": "2404.15939v3",
+    "entities": [
+      {
+        "text": "Telco-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2404.12065v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "CoRAG",
+        "type": "Method"
+      },
+      {
+        "text": "ToRAG",
+        "type": "Method"
+      },
+      {
+        "text": "fact-checking",
+        "type": "Task"
+      },
+      {
+        "text": "weighted F1-score",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "fact-checking"
+      },
+      {
+        "head": "CoRAG",
+        "relation": "USED_FOR",
+        "tail": "fact-checking"
+      },
+      {
+        "head": "ToRAG",
+        "relation": "USED_FOR",
+        "tail": "fact-checking"
+      }
+    ]
+  },
+  {
+    "paper_id": "2404.03514v2",
+    "entities": [
+      {
+        "text": "ARAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2404.02103v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ClapNQ",
+        "type": "Dataset"
+      },
+      {
+        "text": "Long-form Question Answering",
+        "type": "Task"
+      },
+      {
+        "text": "NQ",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "Long-form Question Answering"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "ClapNQ"
+      }
+    ]
+  },
+  {
+    "paper_id": "2409.19487v4",
+    "entities": [
+      {
+        "text": "HealthQ",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "CoT",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-3.5",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4",
+        "type": "Method"
+      },
+      {
+        "text": "Claude",
+        "type": "Method"
+      },
+      {
+        "text": "questioning capabilities",
+        "type": "Task"
+      },
+      {
+        "text": "ChatDoctor",
+        "type": "Dataset"
+      },
+      {
+        "text": "MTS-Dialog",
+        "type": "Dataset"
+      },
+      {
+        "text": "specificity",
+        "type": "Metric"
+      },
+      {
+        "text": "relevance",
+        "type": "Metric"
+      },
+      {
+        "text": "usefulness",
+        "type": "Metric"
+      },
+      {
+        "text": "ROUGE",
+        "type": "Metric"
+      },
+      {
+        "text": "ner",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "HealthQ",
+        "relation": "USED_FOR",
+        "tail": "questioning capabilities"
+      },
+      {
+        "head": "HealthQ",
+        "relation": "EVALUATED_ON",
+        "tail": "ChatDoctor"
+      },
+      {
+        "head": "HealthQ",
+        "relation": "EVALUATED_ON",
+        "tail": "MTS-Dialog"
+      }
+    ]
+  },
+  {
+    "paper_id": "2409.14206v1",
+    "entities": [
+      {
+        "text": "CORE",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GPT",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2409.12558v2",
+    "entities": [
+      {
+        "text": "SAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAD-Bench",
+        "type": "Dataset"
+      },
+      {
+        "text": "multi-turn dialogues",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "SAG",
+        "relation": "USED_FOR",
+        "tail": "multi-turn dialogues"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "multi-turn dialogues"
+      }
+    ]
+  },
+  {
+    "paper_id": "2409.11190v2",
+    "entities": [
+      {
+        "text": "SuperCoder2.0",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Repository File Level Map",
+        "type": "Method"
+      },
+      {
+        "text": "File Level Schematic Map",
+        "type": "Method"
+      },
+      {
+        "text": "CodeGeneration",
+        "type": "Method"
+      },
+      {
+        "text": "CodeEditing",
+        "type": "Method"
+      },
+      {
+        "text": "autonomous software development",
+        "type": "Task"
+      },
+      {
+        "text": "SWE-bench Lite",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "SuperCoder2.0",
+        "relation": "USED_FOR",
+        "tail": "autonomous software development"
+      },
+      {
+        "head": "SuperCoder2.0",
+        "relation": "EVALUATED_ON",
+        "tail": "SWE-bench Lite"
+      }
+    ]
+  },
+  {
+    "paper_id": "2409.08597v1",
+    "entities": [
+      {
+        "text": "LA-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ASR",
+        "type": "Task"
+      },
+      {
+        "text": "ASR accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "LA-RAG",
+        "relation": "USED_FOR",
+        "tail": "ASR"
+      }
+    ]
+  },
+  {
+    "paper_id": "2409.07431v2",
+    "entities": [
+      {
+        "text": "EntiGraph",
+        "type": "Method"
+      },
+      {
+        "text": "answer questions",
+        "type": "Task"
+      },
+      {
+        "text": "follow generic instructions",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "EntiGraph",
+        "relation": "USED_FOR",
+        "tail": "answer questions"
+      },
+      {
+        "head": "EntiGraph",
+        "relation": "USED_FOR",
+        "tail": "follow generic instructions"
+      }
+    ]
+  },
+  {
+    "paper_id": "2409.06595v3",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GroUSE",
+        "type": "Dataset"
+      },
+      {
+        "text": "GPT-4",
+        "type": "Method"
+      },
+      {
+        "text": "LLAMA-3",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GPT-4",
+        "relation": "EVALUATED_ON",
+        "tail": "GroUSE"
+      },
+      {
+        "head": "LLAMA-3",
+        "relation": "EVALUATED_ON",
+        "tail": "GroUSE"
+      },
+      {
+        "head": "LLAMA-3",
+        "relation": "IMPROVES",
+        "tail": "GPT-4"
+      }
+    ]
+  },
+  {
+    "paper_id": "2409.06450v1",
+    "entities": [
+      {
+        "text": "OmniTester",
+        "type": "Method"
+      },
+      {
+        "text": "Simulation of Urban Mobility",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "scenario generation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "OmniTester",
+        "relation": "USED_FOR",
+        "tail": "scenario generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2409.13709v1",
+    "entities": [
+      {
+        "text": "gpt-3.5-turbo-0.125",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4o",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4-Turbo",
+        "type": "Method"
+      },
+      {
+        "text": "llama3-80b",
+        "type": "Method"
+      },
+      {
+        "text": "llama3-7b",
+        "type": "Method"
+      },
+      {
+        "text": "gemma-7b",
+        "type": "Method"
+      },
+      {
+        "text": "Mixtral-8x7B",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "SemanticBERT",
+        "type": "Method"
+      },
+      {
+        "text": "Column Vocabulary Association",
+        "type": "Task"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "gpt-3.5-turbo-0.125",
+        "relation": "USED_FOR",
+        "tail": "Column Vocabulary Association"
+      },
+      {
+        "head": "GPT-4o",
+        "relation": "USED_FOR",
+        "tail": "Column Vocabulary Association"
+      },
+      {
+        "head": "GPT-4-Turbo",
+        "relation": "USED_FOR",
+        "tail": "Column Vocabulary Association"
+      },
+      {
+        "head": "llama3-80b",
+        "relation": "USED_FOR",
+        "tail": "Column Vocabulary Association"
+      },
+      {
+        "head": "llama3-7b",
+        "relation": "USED_FOR",
+        "tail": "Column Vocabulary Association"
+      },
+      {
+        "head": "gemma-7b",
+        "relation": "USED_FOR",
+        "tail": "Column Vocabulary Association"
+      },
+      {
+        "head": "Mixtral-8x7B",
+        "relation": "USED_FOR",
+        "tail": "Column Vocabulary Association"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "Column Vocabulary Association"
+      },
+      {
+        "head": "SemanticBERT",
+        "relation": "USED_FOR",
+        "tail": "Column Vocabulary Association"
+      }
+    ]
+  },
+  {
+    "paper_id": "2409.03708v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "BERT",
+        "type": "Method"
+      },
+      {
+        "text": "question answering",
+        "type": "Task"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "relevance",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      },
+      {
+        "head": "RAG",
+        "relation": "IMPROVES",
+        "tail": "BERT"
+      }
+    ]
+  },
+  {
+    "paper_id": "2409.02711v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "SuperTracy",
+        "type": "Method"
+      },
+      {
+        "text": "track and trace of parcels",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "SuperTracy",
+        "relation": "USED_FOR",
+        "tail": "track and trace of parcels"
+      }
+    ]
+  },
+  {
+    "paper_id": "2409.00636v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ACN",
+        "type": "Method"
+      },
+      {
+        "text": "RFO",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2408.14317v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "claim verification",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "claim verification"
+      }
+    ]
+  },
+  {
+    "paper_id": "2408.13533v4",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "NoiserBench",
+        "type": "Dataset"
+      },
+      {
+        "text": "hallucinations",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "hallucinations"
+      }
+    ]
+  },
+  {
+    "paper_id": "2408.05026v2",
+    "entities": [
+      {
+        "text": "GPT-2",
+        "type": "Method"
+      },
+      {
+        "text": "RETRO",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "code completion",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GPT-2",
+        "relation": "USED_FOR",
+        "tail": "code completion"
+      },
+      {
+        "head": "RETRO",
+        "relation": "USED_FOR",
+        "tail": "code completion"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "code completion"
+      }
+    ]
+  },
+  {
+    "paper_id": "2408.04259v2",
+    "entities": [
+      {
+        "text": "EfficientRAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "multi-hop question answering",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "EfficientRAG",
+        "relation": "USED_FOR",
+        "tail": "multi-hop question answering"
+      },
+      {
+        "head": "EfficientRAG",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2408.02811v1",
+    "entities": [
+      {
+        "text": "REGAI",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "REGAI",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2408.04645v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "prompt engineering",
+        "type": "Method"
+      },
+      {
+        "text": "BLEU-4",
+        "type": "Metric"
+      },
+      {
+        "text": "ROUGE",
+        "type": "Metric"
+      },
+      {
+        "text": "BERTScore",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2408.01084v2",
+    "entities": [
+      {
+        "text": "ACD",
+        "type": "Method"
+      },
+      {
+        "text": "open-domain question answering",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "ACD",
+        "relation": "USED_FOR",
+        "tail": "open-domain question answering"
+      }
+    ]
+  },
+  {
+    "paper_id": "2407.18553v2",
+    "entities": [
+      {
+        "text": "REAPER",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Chain-of-Thought",
+        "type": "Task"
+      },
+      {
+        "text": "latency",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "REAPER",
+        "relation": "USED_FOR",
+        "tail": "Chain-of-Thought"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "Chain-of-Thought"
+      }
+    ]
+  },
+  {
+    "paper_id": "2407.16833v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Gemini-1.5",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4",
+        "type": "Method"
+      },
+      {
+        "text": "Self-Route",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2407.15748v1",
+    "entities": [
+      {
+        "text": "MoRSE",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4",
+        "type": "Method"
+      },
+      {
+        "text": "Mixtral 7x8",
+        "type": "Method"
+      }
+    ],
+    "relations": [
+      {
+        "head": "MoRSE",
+        "relation": "IMPROVES",
+        "tail": "GPT-4"
+      },
+      {
+        "head": "MoRSE",
+        "relation": "IMPROVES",
+        "tail": "Mixtral 7x8"
+      }
+    ]
+  },
+  {
+    "paper_id": "2407.12888v1",
+    "entities": [
+      {
+        "text": "RUGGED",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "hypothesis generation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RUGGED",
+        "relation": "USED_FOR",
+        "tail": "hypothesis generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2407.10805v7",
+    "entities": [
+      {
+        "text": "ToG-2",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-3.5",
+        "type": "Method"
+      },
+      {
+        "text": "Llama-2-13b",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2407.04681v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "LLaVA",
+        "type": "Method"
+      },
+      {
+        "text": "Mipha",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2407.01178v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2412.13988v1",
+    "entities": [
+      {
+        "text": "QuestSecure",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "response accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2412.13924v1",
+    "entities": [
+      {
+        "text": "NLLB",
+        "type": "Method"
+      },
+      {
+        "text": "NLLB 1.3B",
+        "type": "Method"
+      },
+      {
+        "text": "LYRA",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "machine translation",
+        "type": "Task"
+      },
+      {
+        "text": "rare language translation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "LYRA",
+        "relation": "USED_FOR",
+        "tail": "machine translation"
+      },
+      {
+        "head": "LYRA",
+        "relation": "USED_FOR",
+        "tail": "rare language translation"
+      },
+      {
+        "head": "NLLB",
+        "relation": "USED_FOR",
+        "tail": "machine translation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2412.15280v1",
+    "entities": [
+      {
+        "text": "Context-DPO",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ConFiQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "context-faithfulness",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Context-DPO",
+        "relation": "USED_FOR",
+        "tail": "context-faithfulness"
+      }
+    ]
+  },
+  {
+    "paper_id": "2412.12358v1",
+    "entities": [
+      {
+        "text": "BioRAGent",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "medical question answering",
+        "type": "Task"
+      },
+      {
+        "text": "BioASQ",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "BioRAGent",
+        "relation": "USED_FOR",
+        "tail": "medical question answering"
+      },
+      {
+        "head": "BioRAGent",
+        "relation": "EVALUATED_ON",
+        "tail": "BioASQ"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "medical question answering"
+      }
+    ]
+  },
+  {
+    "paper_id": "2412.10906v1",
+    "entities": [
+      {
+        "text": "SusGen-30K",
+        "type": "Dataset"
+      },
+      {
+        "text": "TCFD-Bench",
+        "type": "Dataset"
+      },
+      {
+        "text": "SusGen-GPT",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4",
+        "type": "Method"
+      },
+      {
+        "text": "SusGen",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ESG report generation",
+        "type": "Task"
+      },
+      {
+        "text": "sustainability report generation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "SusGen",
+        "relation": "USED_FOR",
+        "tail": "sustainability report generation"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "sustainability report generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2412.10543v3",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "METIS",
+        "type": "Method"
+      },
+      {
+        "text": "generation latency",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2412.15235v1",
+    "entities": [
+      {
+        "text": "OG-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "question answering",
+        "type": "Task"
+      },
+      {
+        "text": "search",
+        "type": "Task"
+      },
+      {
+        "text": "fact-based reasoning",
+        "type": "Task"
+      },
+      {
+        "text": "recall",
+        "type": "Metric"
+      },
+      {
+        "text": "response correctness",
+        "type": "Metric"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "OG-RAG",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      },
+      {
+        "head": "OG-RAG",
+        "relation": "USED_FOR",
+        "tail": "search"
+      },
+      {
+        "head": "OG-RAG",
+        "relation": "USED_FOR",
+        "tail": "fact-based reasoning"
+      }
+    ]
+  },
+  {
+    "paper_id": "2412.07724v2",
+    "entities": [
+      {
+        "text": "Granite Guardian",
+        "type": "Method"
+      },
+      {
+        "text": "risk detection",
+        "type": "Task"
+      },
+      {
+        "text": "AUC",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Granite Guardian",
+        "relation": "USED_FOR",
+        "tail": "risk detection"
+      }
+    ]
+  },
+  {
+    "paper_id": "2412.16176v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Twilio",
+        "type": "Method"
+      },
+      {
+        "text": "AssemblyAI",
+        "type": "Method"
+      },
+      {
+        "text": "real-time transcription",
+        "type": "Task"
+      },
+      {
+        "text": "BLEU",
+        "type": "Metric"
+      },
+      {
+        "text": "ROUGE",
+        "type": "Metric"
+      },
+      {
+        "text": "precision",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2501.14733v1",
+    "entities": [
+      {
+        "text": "HyCE",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2412.06099v3",
+    "entities": [
+      {
+        "text": "DECO",
+        "type": "Method"
+      },
+      {
+        "text": "ENCO",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "incident resolution",
+        "type": "Task"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2412.06832v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "QA",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "QA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2412.05223v2",
+    "entities": [
+      {
+        "text": "Acurai",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4",
+        "type": "Method"
+      },
+      {
+        "text": "gpt-3.5-turbo",
+        "type": "Method"
+      },
+      {
+        "text": "RAGTruth",
+        "type": "Dataset"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Acurai",
+        "relation": "EVALUATED_ON",
+        "tail": "RAGTruth"
+      }
+    ]
+  },
+  {
+    "paper_id": "2412.05206v1",
+    "entities": [
+      {
+        "text": "RAArg",
+        "type": "Method"
+      },
+      {
+        "text": "Computational argumentation",
+        "type": "Task"
+      },
+      {
+        "text": "ConQRet",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAArg",
+        "relation": "USED_FOR",
+        "tail": "Computational argumentation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2412.04185v1",
+    "entities": [
+      {
+        "text": "ChatGPT",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "automated question generation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "automated question generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2411.19804v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Discovery Agent",
+        "type": "Method"
+      },
+      {
+        "text": "endpoint discovery",
+        "type": "Task"
+      },
+      {
+        "text": "RestBench",
+        "type": "Dataset"
+      },
+      {
+        "text": "recall",
+        "type": "Metric"
+      },
+      {
+        "text": "precision",
+        "type": "Metric"
+      },
+      {
+        "text": "F1",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "endpoint discovery"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "RestBench"
+      },
+      {
+        "head": "Discovery Agent",
+        "relation": "USED_FOR",
+        "tail": "endpoint discovery"
+      },
+      {
+        "head": "Discovery Agent",
+        "relation": "EVALUATED_ON",
+        "tail": "RestBench"
+      },
+      {
+        "head": "Discovery Agent",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2411.19539v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GraphRAG",
+        "type": "Method"
+      },
+      {
+        "text": "automobile failure analysis",
+        "type": "Task"
+      },
+      {
+        "text": "ROUGE-1",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "automobile failure analysis"
+      },
+      {
+        "head": "GraphRAG",
+        "relation": "USED_FOR",
+        "tail": "automobile failure analysis"
+      }
+    ]
+  },
+  {
+    "paper_id": "2410.21480v1",
+    "entities": [
+      {
+        "text": "AiSciVision",
+        "type": "Method"
+      },
+      {
+        "text": "VisRAG",
+        "type": "Method"
+      },
+      {
+        "text": "image classification",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "AiSciVision",
+        "relation": "USED_FOR",
+        "tail": "image classification"
+      }
+    ]
+  },
+  {
+    "paper_id": "2410.19572v5",
+    "entities": [
+      {
+        "text": "ChunkRAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "fact-checking",
+        "type": "Task"
+      },
+      {
+        "text": "multi-hop reasoning",
+        "type": "Task"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "ChunkRAG",
+        "relation": "USED_FOR",
+        "tail": "fact-checking"
+      },
+      {
+        "head": "ChunkRAG",
+        "relation": "USED_FOR",
+        "tail": "multi-hop reasoning"
+      },
+      {
+        "head": "ChunkRAG",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2410.15884v1",
+    "entities": [
+      {
+        "text": "Google Search API",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4o",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "news analysis",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Google Search API",
+        "relation": "USED_FOR",
+        "tail": "news analysis"
+      },
+      {
+        "head": "GPT-4o",
+        "relation": "USED_FOR",
+        "tail": "news analysis"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "news analysis"
+      }
+    ]
+  },
+  {
+    "paper_id": "2410.15277v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "BRIEF",
+        "type": "Method"
+      },
+      {
+        "text": "Flan-UL2",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-3.5",
+        "type": "Method"
+      },
+      {
+        "text": "open-domain question answering",
+        "type": "Task"
+      },
+      {
+        "text": "HotpotQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "em",
+        "type": "Metric"
+      },
+      {
+        "text": "F1",
+        "type": "Metric"
+      },
+      {
+        "text": "compression rate",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "BRIEF",
+        "relation": "USED_FOR",
+        "tail": "open-domain question answering"
+      },
+      {
+        "head": "BRIEF",
+        "relation": "EVALUATED_ON",
+        "tail": "HotpotQA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2503.23415v1",
+    "entities": [
+      {
+        "text": "ReAct",
+        "type": "Method"
+      },
+      {
+        "text": "DeCoRe",
+        "type": "Method"
+      },
+      {
+        "text": "DoLa",
+        "type": "Method"
+      },
+      {
+        "text": "CAD",
+        "type": "Method"
+      },
+      {
+        "text": "multi-hop question answering",
+        "type": "Task"
+      },
+      {
+        "text": "HotpotQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "F1",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "ReAct",
+        "relation": "USED_FOR",
+        "tail": "multi-hop question answering"
+      },
+      {
+        "head": "DeCoRe",
+        "relation": "USED_FOR",
+        "tail": "multi-hop question answering"
+      },
+      {
+        "head": "DoLa",
+        "relation": "USED_FOR",
+        "tail": "multi-hop question answering"
+      },
+      {
+        "head": "CAD",
+        "relation": "USED_FOR",
+        "tail": "multi-hop question answering"
+      },
+      {
+        "head": "ReAct",
+        "relation": "EVALUATED_ON",
+        "tail": "HotpotQA"
+      },
+      {
+        "head": "DoLa",
+        "relation": "EVALUATED_ON",
+        "tail": "HotpotQA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2503.16528v1",
+    "entities": [
+      {
+        "text": "HDLCoRe",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "CoT",
+        "type": "Method"
+      },
+      {
+        "text": "RTLLM2.0",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "HDLCoRe",
+        "relation": "EVALUATED_ON",
+        "tail": "RTLLM2.0"
+      }
+    ]
+  },
+  {
+    "paper_id": "2503.05185v2",
+    "entities": [
+      {
+        "text": "TMMHybridRAG",
+        "type": "Method"
+      },
+      {
+        "text": "FinTMMBench",
+        "type": "Dataset"
+      },
+      {
+        "text": "Information Extraction",
+        "type": "Task"
+      },
+      {
+        "text": "trend analysis",
+        "type": "Task"
+      },
+      {
+        "text": "sentiment analysis",
+        "type": "Task"
+      },
+      {
+        "text": "event detection",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "TMMHybridRAG",
+        "relation": "USED_FOR",
+        "tail": "Information Extraction"
+      },
+      {
+        "head": "TMMHybridRAG",
+        "relation": "USED_FOR",
+        "tail": "trend analysis"
+      },
+      {
+        "head": "TMMHybridRAG",
+        "relation": "USED_FOR",
+        "tail": "sentiment analysis"
+      },
+      {
+        "head": "TMMHybridRAG",
+        "relation": "USED_FOR",
+        "tail": "event detection"
+      },
+      {
+        "head": "TMMHybridRAG",
+        "relation": "EVALUATED_ON",
+        "tail": "FinTMMBench"
+      }
+    ]
+  },
+  {
+    "paper_id": "2503.00211v2",
+    "entities": [
+      {
+        "text": "SafeAuto",
+        "type": "Method"
+      },
+      {
+        "text": "PDCE",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Markov Logic Network",
+        "type": "Method"
+      },
+      {
+        "text": "autonomous driving",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "SafeAuto",
+        "relation": "USED_FOR",
+        "tail": "autonomous driving"
+      }
+    ]
+  },
+  {
+    "paper_id": "2502.21107v2",
+    "entities": [
+      {
+        "text": "cohort identification",
+        "type": "Task"
+      },
+      {
+        "text": "F1-score",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2504.05324v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "BM25",
+        "type": "Method"
+      },
+      {
+        "text": "Sentence transformers",
+        "type": "Method"
+      },
+      {
+        "text": "question answering",
+        "type": "Task"
+      },
+      {
+        "text": "HaluBench",
+        "type": "Dataset"
+      },
+      {
+        "text": "mean average precision",
+        "type": "Metric"
+      },
+      {
+        "text": "normalised discounted cumulative gain",
+        "type": "Metric"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "hallucination rate",
+        "type": "Metric"
+      },
+      {
+        "text": "rejection rate",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "BM25",
+        "relation": "EVALUATED_ON",
+        "tail": "HaluBench"
+      },
+      {
+        "head": "Sentence transformers",
+        "relation": "EVALUATED_ON",
+        "tail": "HaluBench"
+      }
+    ]
+  },
+  {
+    "paper_id": "2502.18915v3",
+    "entities": [
+      {
+        "text": "END",
+        "type": "Method"
+      },
+      {
+        "text": "retrieval-augmented generation",
+        "type": "Task"
+      },
+      {
+        "text": "table question-answering",
+        "type": "Task"
+      },
+      {
+        "text": "in-context learning",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "END",
+        "relation": "USED_FOR",
+        "tail": "retrieval-augmented generation"
+      },
+      {
+        "head": "END",
+        "relation": "USED_FOR",
+        "tail": "table question-answering"
+      },
+      {
+        "head": "END",
+        "relation": "USED_FOR",
+        "tail": "in-context learning"
+      }
+    ]
+  },
+  {
+    "paper_id": "2502.18017v2",
+    "entities": [
+      {
+        "text": "ViDoRAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GMM",
+        "type": "Method"
+      },
+      {
+        "text": "ViDoSeek",
+        "type": "Dataset"
+      },
+      {
+        "text": "QA",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "ViDoRAG",
+        "relation": "EVALUATED_ON",
+        "tail": "ViDoSeek"
+      }
+    ]
+  },
+  {
+    "paper_id": "2502.10497v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "LoRA",
+        "type": "Method"
+      },
+      {
+        "text": "DoRA",
+        "type": "Method"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "relevance",
+        "type": "Metric"
+      },
+      {
+        "text": "inference latency",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "DoRA",
+        "relation": "IMPROVES",
+        "tail": "LoRA"
+      },
+      {
+        "head": "DoRA",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2502.05878v3",
+    "entities": [
+      {
+        "text": "FinSrag",
+        "type": "Method"
+      },
+      {
+        "text": "FinSeer",
+        "type": "Method"
+      },
+      {
+        "text": "StockLLM",
+        "type": "Method"
+      },
+      {
+        "text": "financial time-series forecasting",
+        "type": "Task"
+      },
+      {
+        "text": "stock movement prediction",
+        "type": "Task"
+      },
+      {
+        "text": "prediction accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "FinSrag",
+        "relation": "USED_FOR",
+        "tail": "financial time-series forecasting"
+      },
+      {
+        "head": "FinSeer",
+        "relation": "USED_FOR",
+        "tail": "financial time-series forecasting"
+      },
+      {
+        "head": "StockLLM",
+        "relation": "USED_FOR",
+        "tail": "stock movement prediction"
+      }
+    ]
+  },
+  {
+    "paper_id": "2502.01714v1",
+    "entities": [
+      {
+        "text": "LLM-MAS",
+        "type": "Method"
+      },
+      {
+        "text": "LangChain",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2502.01298v1",
+    "entities": [
+      {
+        "text": "SparqLLM",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "SPARQL query generation",
+        "type": "Task"
+      },
+      {
+        "text": "query accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "SparqLLM",
+        "relation": "USED_FOR",
+        "tail": "SPARQL query generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2501.16382v1",
+    "entities": [
+      {
+        "text": "GraPPI",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "target id",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GraPPI",
+        "relation": "USED_FOR",
+        "tail": "target id"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "target id"
+      }
+    ]
+  },
+  {
+    "paper_id": "2502.15709v2",
+    "entities": [
+      {
+        "text": "TutorLLM",
+        "type": "Method"
+      },
+      {
+        "text": "ChatGPT",
+        "type": "Method"
+      },
+      {
+        "text": "Gemini",
+        "type": "Method"
+      },
+      {
+        "text": "Llama",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "MLFBK",
+        "type": "Method"
+      },
+      {
+        "text": "personalized learning recommendations",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "TutorLLM",
+        "relation": "USED_FOR",
+        "tail": "personalized learning recommendations"
+      }
+    ]
+  },
+  {
+    "paper_id": "2501.09136v4",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Agentic RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2501.08208v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ASTRID",
+        "type": "Method"
+      },
+      {
+        "text": "clinical question answering",
+        "type": "Task"
+      },
+      {
+        "text": "evaluating clinical QA systems",
+        "type": "Task"
+      },
+      {
+        "text": "context relevance",
+        "type": "Metric"
+      },
+      {
+        "text": "Refusal Accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "Conversational Faithfulness",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "clinical question answering"
+      },
+      {
+        "head": "ASTRID",
+        "relation": "USED_FOR",
+        "tail": "evaluating clinical QA systems"
+      }
+    ]
+  },
+  {
+    "paper_id": "2501.07837v1",
+    "entities": [
+      {
+        "text": "IDAS-LLM",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "fault handling",
+        "type": "Task"
+      },
+      {
+        "text": "railway driving knowledge assessment",
+        "type": "Dataset"
+      },
+      {
+        "text": "answer accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "recall rate",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "IDAS-LLM",
+        "relation": "USED_FOR",
+        "tail": "fault handling"
+      },
+      {
+        "head": "IDAS-LLM",
+        "relation": "EVALUATED_ON",
+        "tail": "railway driving knowledge assessment"
+      }
+    ]
+  },
+  {
+    "paper_id": "2506.17644v1",
+    "entities": [
+      {
+        "text": "CTFAgent",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Environmental Augmentation",
+        "type": "Method"
+      },
+      {
+        "text": "CTF challenge solving",
+        "type": "Task"
+      },
+      {
+        "text": "CTFKnow",
+        "type": "Dataset"
+      },
+      {
+        "text": "picoCTF2024",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "CTFAgent",
+        "relation": "USED_FOR",
+        "tail": "CTF challenge solving"
+      },
+      {
+        "head": "CTFAgent",
+        "relation": "EVALUATED_ON",
+        "tail": "picoCTF2024"
+      }
+    ]
+  },
+  {
+    "paper_id": "2506.07940v2",
+    "entities": [
+      {
+        "text": "Gradients",
+        "type": "Method"
+      },
+      {
+        "text": "HuggingFace AutoTrain",
+        "type": "Method"
+      },
+      {
+        "text": "TogetherAI",
+        "type": "Method"
+      },
+      {
+        "text": "Databricks",
+        "type": "Method"
+      },
+      {
+        "text": "Google Cloud",
+        "type": "Method"
+      },
+      {
+        "text": "fine-tuning",
+        "type": "Task"
+      },
+      {
+        "text": "retrieval-augmented generation",
+        "type": "Task"
+      },
+      {
+        "text": "person-specific generation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Gradients",
+        "relation": "USED_FOR",
+        "tail": "fine-tuning"
+      },
+      {
+        "head": "Gradients",
+        "relation": "USED_FOR",
+        "tail": "retrieval-augmented generation"
+      },
+      {
+        "head": "Gradients",
+        "relation": "USED_FOR",
+        "tail": "person-specific generation"
+      },
+      {
+        "head": "Gradients",
+        "relation": "IMPROVES",
+        "tail": "TogetherAI"
+      },
+      {
+        "head": "Gradients",
+        "relation": "IMPROVES",
+        "tail": "Databricks"
+      },
+      {
+        "head": "Gradients",
+        "relation": "IMPROVES",
+        "tail": "Google Cloud"
+      },
+      {
+        "head": "Gradients",
+        "relation": "IMPROVES",
+        "tail": "HuggingFace AutoTrain"
+      }
+    ]
+  },
+  {
+    "paper_id": "2506.05278v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Micro-Act",
+        "type": "Method"
+      },
+      {
+        "text": "question answering",
+        "type": "Task"
+      },
+      {
+        "text": "QA accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Micro-Act",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      }
+    ]
+  },
+  {
+    "paper_id": "2506.03939v1",
+    "entities": [
+      {
+        "text": "GraphRAG",
+        "type": "Method"
+      },
+      {
+        "text": "Graph Counselor",
+        "type": "Method"
+      },
+      {
+        "text": "AGIEM",
+        "type": "Method"
+      },
+      {
+        "text": "SR",
+        "type": "Method"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2506.03437v2",
+    "entities": [
+      {
+        "text": "Quake",
+        "type": "Method"
+      },
+      {
+        "text": "SVS",
+        "type": "Method"
+      },
+      {
+        "text": "DiskANN",
+        "type": "Method"
+      },
+      {
+        "text": "HNSW",
+        "type": "Method"
+      },
+      {
+        "text": "SCANN",
+        "type": "Method"
+      },
+      {
+        "text": "Vector search",
+        "type": "Task"
+      },
+      {
+        "text": "Wikipedia",
+        "type": "Dataset"
+      },
+      {
+        "text": "query latency",
+        "type": "Metric"
+      },
+      {
+        "text": "update latency",
+        "type": "Metric"
+      },
+      {
+        "text": "recall",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Quake",
+        "relation": "USED_FOR",
+        "tail": "Vector search"
+      },
+      {
+        "head": "Quake",
+        "relation": "EVALUATED_ON",
+        "tail": "Wikipedia"
+      },
+      {
+        "head": "Quake",
+        "relation": "IMPROVES",
+        "tail": "SVS"
+      },
+      {
+        "head": "Quake",
+        "relation": "IMPROVES",
+        "tail": "DiskANN"
+      },
+      {
+        "head": "Quake",
+        "relation": "IMPROVES",
+        "tail": "HNSW"
+      },
+      {
+        "head": "Quake",
+        "relation": "IMPROVES",
+        "tail": "SCANN"
+      }
+    ]
+  },
+  {
+    "paper_id": "2505.24388v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "ClueAnchor",
+        "type": "Method"
+      },
+      {
+        "text": "completeness",
+        "type": "Metric"
+      },
+      {
+        "text": "robustness",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "ClueAnchor",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2505.17447v1",
+    "entities": [
+      {
+        "text": "OpenAI-o1",
+        "type": "Method"
+      },
+      {
+        "text": "DeepSeek-R1",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "LeTS",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2505.15561v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2504.21252v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Discuss-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "MedRAG",
+        "type": "Method"
+      },
+      {
+        "text": "medical question answering",
+        "type": "Task"
+      },
+      {
+        "text": "BioASQ",
+        "type": "Dataset"
+      },
+      {
+        "text": "PubMedQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "answer accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Discuss-RAG",
+        "relation": "USED_FOR",
+        "tail": "medical question answering"
+      },
+      {
+        "head": "Discuss-RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "BioASQ"
+      },
+      {
+        "head": "Discuss-RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "PubMedQA"
+      },
+      {
+        "head": "Discuss-RAG",
+        "relation": "IMPROVES",
+        "tail": "MedRAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2504.15629v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "information retrieval",
+        "type": "Task"
+      },
+      {
+        "text": "summarization",
+        "type": "Task"
+      },
+      {
+        "text": "BERTScore",
+        "type": "Metric"
+      },
+      {
+        "text": "latency",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "information retrieval"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "summarization"
+      }
+    ]
+  },
+  {
+    "paper_id": "2504.14493v4",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "FinSage",
+        "type": "Method"
+      },
+      {
+        "text": "HyDE",
+        "type": "Method"
+      },
+      {
+        "text": "DPO",
+        "type": "Method"
+      },
+      {
+        "text": "question answering",
+        "type": "Task"
+      },
+      {
+        "text": "regulatory compliance analysis",
+        "type": "Task"
+      },
+      {
+        "text": "FinanceBench",
+        "type": "Dataset"
+      },
+      {
+        "text": "recall",
+        "type": "Metric"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "FinSage",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      },
+      {
+        "head": "FinSage",
+        "relation": "USED_FOR",
+        "tail": "regulatory compliance analysis"
+      },
+      {
+        "head": "FinSage",
+        "relation": "EVALUATED_ON",
+        "tail": "FinanceBench"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "regulatory compliance analysis"
+      }
+    ]
+  },
+  {
+    "paper_id": "2504.11197v2",
+    "entities": [
+      {
+        "text": "DRAGON",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Speculative Aggregation",
+        "type": "Method"
+      },
+      {
+        "text": "per-token latency",
+        "type": "Metric"
+      },
+      {
+        "text": "Time to First Token",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "DRAGON",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2504.01201v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "MedDistractQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2509.25299v1",
+    "entities": [
+      {
+        "text": "ID-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "HAis",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4o",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4o mini",
+        "type": "Method"
+      },
+      {
+        "text": "identity recall",
+        "type": "Metric"
+      },
+      {
+        "text": "simulation convergence time",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2509.14608v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Microsoft Copilot Tuning",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2509.14436v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "task completion time",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2509.07620v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2509.07666v1",
+    "entities": [
+      {
+        "text": "MoLoRAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "DocQA",
+        "type": "Task"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "retrieval precision",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "MoLoRAG",
+        "relation": "USED_FOR",
+        "tail": "DocQA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2508.20083v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "DisarmRAG",
+        "type": "Method"
+      },
+      {
+        "text": "QA",
+        "type": "Task"
+      },
+      {
+        "text": "success rate",
+        "type": "Metric"
+      },
+      {
+        "text": "stealthiness",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "DisarmRAG",
+        "relation": "USED_FOR",
+        "tail": "QA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2509.03536v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "PG-Agent",
+        "type": "Method"
+      },
+      {
+        "text": "GUI agents",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "GUI agents"
+      },
+      {
+        "head": "PG-Agent",
+        "relation": "USED_FOR",
+        "tail": "GUI agents"
+      }
+    ]
+  },
+  {
+    "paper_id": "2508.17222v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GraphRAG",
+        "type": "Method"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2508.15253v2",
+    "entities": [
+      {
+        "text": "CARE",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "QA",
+        "type": "Task"
+      },
+      {
+        "text": "fact-checking",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "CARE",
+        "relation": "USED_FOR",
+        "tail": "QA"
+      },
+      {
+        "head": "CARE",
+        "relation": "USED_FOR",
+        "tail": "fact-checking"
+      }
+    ]
+  },
+  {
+    "paper_id": "2508.15849v1",
+    "entities": [
+      {
+        "text": "MedCoT-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "medical question answering",
+        "type": "Task"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "interpretability",
+        "type": "Metric"
+      },
+      {
+        "text": "consistency",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "MedCoT-RAG",
+        "relation": "USED_FOR",
+        "tail": "medical question answering"
+      },
+      {
+        "head": "MedCoT-RAG",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2508.13816v1",
+    "entities": [
+      {
+        "text": "Natural Language Generation",
+        "type": "Task"
+      },
+      {
+        "text": "LLM-as-a-Judge",
+        "type": "Method"
+      },
+      {
+        "text": "retrieval-augmented generation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "LLM-as-a-Judge",
+        "relation": "USED_FOR",
+        "tail": "Natural Language Generation"
+      },
+      {
+        "head": "LLM-as-a-Judge",
+        "relation": "USED_FOR",
+        "tail": "retrieval-augmented generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2508.09755v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Qwen3-8B",
+        "type": "Method"
+      },
+      {
+        "text": "multi-hop question answering",
+        "type": "Task"
+      },
+      {
+        "text": "MuSiQue",
+        "type": "Dataset"
+      },
+      {
+        "text": "2WikiMultiHopQa",
+        "type": "Dataset"
+      },
+      {
+        "text": "HotpotQA",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "multi-hop question answering"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "MuSiQue"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "2WikiMultiHopQa"
+      },
+      {
+        "head": "RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "HotpotQA"
+      }
+    ]
+  },
+  {
+    "paper_id": "2508.10068v3",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "SaraCoder",
+        "type": "Method"
+      },
+      {
+        "text": "GraphCoder",
+        "type": "Method"
+      },
+      {
+        "text": "Repocoder",
+        "type": "Method"
+      },
+      {
+        "text": "CrossCodeEval",
+        "type": "Dataset"
+      },
+      {
+        "text": "RepoEval-Updated",
+        "type": "Dataset"
+      },
+      {
+        "text": "code completion",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "SaraCoder",
+        "relation": "USED_FOR",
+        "tail": "code completion"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "code completion"
+      },
+      {
+        "head": "SaraCoder",
+        "relation": "EVALUATED_ON",
+        "tail": "CrossCodeEval"
+      },
+      {
+        "head": "SaraCoder",
+        "relation": "EVALUATED_ON",
+        "tail": "RepoEval-Updated"
+      },
+      {
+        "head": "SaraCoder",
+        "relation": "IMPROVES",
+        "tail": "GraphCoder"
+      },
+      {
+        "head": "SaraCoder",
+        "relation": "IMPROVES",
+        "tail": "Repocoder"
+      }
+    ]
+  },
+  {
+    "paper_id": "2508.09323v2",
+    "entities": [
+      {
+        "text": "GPT-4o",
+        "type": "Method"
+      },
+      {
+        "text": "BioClinicalBERT",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "NER",
+        "type": "Task"
+      },
+      {
+        "text": "RareDis Corpus",
+        "type": "Dataset"
+      },
+      {
+        "text": "recall",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GPT-4o",
+        "relation": "USED_FOR",
+        "tail": "NER"
+      },
+      {
+        "head": "GPT-4o",
+        "relation": "EVALUATED_ON",
+        "tail": "RareDis Corpus"
+      },
+      {
+        "head": "BioClinicalBERT",
+        "relation": "EVALUATED_ON",
+        "tail": "RareDis Corpus"
+      },
+      {
+        "head": "GPT-4o",
+        "relation": "IMPROVES",
+        "tail": "BioClinicalBERT"
+      }
+    ]
+  },
+  {
+    "paper_id": "2508.06915v2",
+    "entities": [
+      {
+        "text": "QuiZSF",
+        "type": "Method"
+      },
+      {
+        "text": "ChronoRAG Base",
+        "type": "Method"
+      },
+      {
+        "text": "Multi-grained Series Interaction Learner",
+        "type": "Method"
+      },
+      {
+        "text": "Model Cooperation Coherer",
+        "type": "Method"
+      },
+      {
+        "text": "zero-shot forecasting",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "QuiZSF",
+        "relation": "USED_FOR",
+        "tail": "zero-shot forecasting"
+      }
+    ]
+  },
+  {
+    "paper_id": "2508.05266v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "DeepSeek-v3.2-Speciale",
+        "type": "Method"
+      },
+      {
+        "text": "VerilogEval",
+        "type": "Dataset"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "DeepSeek-v3.2-Speciale",
+        "relation": "EVALUATED_ON",
+        "tail": "VerilogEval"
+      }
+    ]
+  },
+  {
+    "paper_id": "2508.02611v1",
+    "entities": [
+      {
+        "text": "Meta-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "bug localization",
+        "type": "Task"
+      },
+      {
+        "text": "SWE-bench Lite",
+        "type": "Dataset"
+      },
+      {
+        "text": "correct localization rates",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Meta-RAG",
+        "relation": "USED_FOR",
+        "tail": "bug localization"
+      },
+      {
+        "head": "Meta-RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "SWE-bench Lite"
+      }
+    ]
+  },
+  {
+    "paper_id": "2508.05660v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GraphRAG",
+        "type": "Method"
+      },
+      {
+        "text": "VectorRAG",
+        "type": "Method"
+      },
+      {
+        "text": "Llama-3.3-70B",
+        "type": "Method"
+      },
+      {
+        "text": "Instruction-Tuned Agent",
+        "type": "Method"
+      },
+      {
+        "text": "DPO",
+        "type": "Method"
+      },
+      {
+        "text": "FAISS",
+        "type": "Method"
+      },
+      {
+        "text": "Neo4j",
+        "type": "Method"
+      },
+      {
+        "text": "all-MiniLM-L6-v2",
+        "type": "Method"
+      },
+      {
+        "text": "PubMed",
+        "type": "Dataset"
+      },
+      {
+        "text": "arXiv",
+        "type": "Dataset"
+      },
+      {
+        "text": "Google Scholar",
+        "type": "Dataset"
+      },
+      {
+        "text": "VS Context Recall",
+        "type": "Metric"
+      },
+      {
+        "text": "Context Precision",
+        "type": "Metric"
+      },
+      {
+        "text": "VS Faithfulness",
+        "type": "Metric"
+      },
+      {
+        "text": "VS Precision",
+        "type": "Metric"
+      },
+      {
+        "text": "KG Answer Relevance",
+        "type": "Metric"
+      },
+      {
+        "text": "faithfulness",
+        "type": "Metric"
+      },
+      {
+        "text": "KG Context Recall",
+        "type": "Metric"
+      },
+      {
+        "text": "VS Answer Relevance",
+        "type": "Metric"
+      },
+      {
+        "text": "precision",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2507.15025v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "code generation",
+        "type": "Task"
+      },
+      {
+        "text": "requirements handling",
+        "type": "Task"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2507.14485v1",
+    "entities": [
+      {
+        "text": "SSFE",
+        "type": "Method"
+      },
+      {
+        "text": "PRAG",
+        "type": "Method"
+      },
+      {
+        "text": "point cloud completion",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "SSFE",
+        "relation": "USED_FOR",
+        "tail": "point cloud completion"
+      },
+      {
+        "head": "PRAG",
+        "relation": "USED_FOR",
+        "tail": "point cloud completion"
+      }
+    ]
+  },
+  {
+    "paper_id": "2507.11894v1",
+    "entities": [
+      {
+        "text": "Google NQ",
+        "type": "Dataset"
+      },
+      {
+        "text": "document retrieval",
+        "type": "Task"
+      },
+      {
+        "text": "retrieval error probability",
+        "type": "Metric"
+      },
+      {
+        "text": "error rate",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2507.08945v1",
+    "entities": [
+      {
+        "text": "GraphRunner",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GRBench",
+        "type": "Dataset"
+      },
+      {
+        "text": "graph-based retrieval",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GraphRunner",
+        "relation": "USED_FOR",
+        "tail": "graph-based retrieval"
+      },
+      {
+        "head": "GraphRunner",
+        "relation": "EVALUATED_ON",
+        "tail": "GRBench"
+      }
+    ]
+  },
+  {
+    "paper_id": "2507.08432v1",
+    "entities": [
+      {
+        "text": "SHACL",
+        "type": "Method"
+      },
+      {
+        "text": "xpSHACL",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "SHACL validation",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "xpSHACL",
+        "relation": "USED_FOR",
+        "tail": "SHACL validation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2507.06838v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "SETR",
+        "type": "Method"
+      },
+      {
+        "text": "Chain-of-Thought",
+        "type": "Method"
+      },
+      {
+        "text": "multi-hop question answering",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "SETR",
+        "relation": "USED_FOR",
+        "tail": "multi-hop question answering"
+      }
+    ]
+  },
+  {
+    "paper_id": "2507.04854v1",
+    "entities": [
+      {
+        "text": "Grahak-Nyay",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GeneralQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "SectoralQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "SyntheticQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "NyayChat",
+        "type": "Dataset"
+      },
+      {
+        "text": "Judgments",
+        "type": "Dataset"
+      },
+      {
+        "text": "HAB",
+        "type": "Metric"
+      },
+      {
+        "text": "consumer grievance redressal",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Grahak-Nyay",
+        "relation": "USED_FOR",
+        "tail": "consumer grievance redressal"
+      }
+    ]
+  },
+  {
+    "paper_id": "2507.04069v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "AdaPCR",
+        "type": "Method"
+      },
+      {
+        "text": "open-domain question answering",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "AdaPCR",
+        "relation": "USED_FOR",
+        "tail": "open-domain question answering"
+      }
+    ]
+  },
+  {
+    "paper_id": "2602.23371v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Neo4j",
+        "type": "Method"
+      },
+      {
+        "text": "Legal research",
+        "type": "Task"
+      },
+      {
+        "text": "pass rate",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "Legal research"
+      }
+    ]
+  },
+  {
+    "paper_id": "2512.15922v3",
+    "entities": [
+      {
+        "text": "GraphRAG",
+        "type": "Method"
+      },
+      {
+        "text": "spreading activation algorithm",
+        "type": "Method"
+      },
+      {
+        "text": "multi-hop question answering",
+        "type": "Task"
+      },
+      {
+        "text": "answer correctness",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "spreading activation algorithm",
+        "relation": "USED_FOR",
+        "tail": "multi-hop question answering"
+      }
+    ]
+  },
+  {
+    "paper_id": "2512.12938v1",
+    "entities": [
+      {
+        "text": "Spar",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "retrieval",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Spar",
+        "relation": "USED_FOR",
+        "tail": "retrieval"
+      },
+      {
+        "head": "Spar",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2602.22215v1",
+    "entities": [
+      {
+        "text": "GYWI",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GraphRAG",
+        "type": "Method"
+      },
+      {
+        "text": "GPT-4o",
+        "type": "Method"
+      },
+      {
+        "text": "DeepSeek-V3",
+        "type": "Method"
+      },
+      {
+        "text": "Qwen3-8B",
+        "type": "Method"
+      },
+      {
+        "text": "Gemini 2.5",
+        "type": "Method"
+      },
+      {
+        "text": "scientific idea generation",
+        "type": "Task"
+      },
+      {
+        "text": "multiple-choice question",
+        "type": "Task"
+      },
+      {
+        "text": "arXiv",
+        "type": "Dataset"
+      },
+      {
+        "text": "novelty",
+        "type": "Metric"
+      },
+      {
+        "text": "feasibility",
+        "type": "Metric"
+      },
+      {
+        "text": "clarity",
+        "type": "Metric"
+      },
+      {
+        "text": "relevance",
+        "type": "Metric"
+      },
+      {
+        "text": "significance",
+        "type": "Metric"
+      },
+      {
+        "text": "reliability",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GYWI",
+        "relation": "USED_FOR",
+        "tail": "scientific idea generation"
+      },
+      {
+        "head": "GYWI",
+        "relation": "EVALUATED_ON",
+        "tail": "arXiv"
+      },
+      {
+        "head": "GYWI",
+        "relation": "IMPROVES",
+        "tail": "GPT-4o"
+      },
+      {
+        "head": "GYWI",
+        "relation": "IMPROVES",
+        "tail": "DeepSeek-V3"
+      },
+      {
+        "head": "GYWI",
+        "relation": "IMPROVES",
+        "tail": "Qwen3-8B"
+      },
+      {
+        "head": "GYWI",
+        "relation": "IMPROVES",
+        "tail": "Gemini 2.5"
+      }
+    ]
+  },
+  {
+    "paper_id": "2511.20227v1",
+    "entities": [
+      {
+        "text": "HKRAG",
+        "type": "Method"
+      },
+      {
+        "text": "open-domain visual question answering",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "HKRAG",
+        "relation": "USED_FOR",
+        "tail": "open-domain visual question answering"
+      }
+    ]
+  },
+  {
+    "paper_id": "2511.21729v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "retrieval-augmented generation",
+        "type": "Task"
+      },
+      {
+        "text": "abstention",
+        "type": "Metric"
+      },
+      {
+        "text": "hallucinations",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "retrieval-augmented generation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2601.16984v1",
+    "entities": [
+      {
+        "text": "TelcoAI",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "technical document understanding",
+        "type": "Task"
+      },
+      {
+        "text": "recall",
+        "type": "Metric"
+      },
+      {
+        "text": "claim recall",
+        "type": "Metric"
+      },
+      {
+        "text": "faithfulness",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "TelcoAI",
+        "relation": "USED_FOR",
+        "tail": "technical document understanding"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "technical document understanding"
+      }
+    ]
+  },
+  {
+    "paper_id": "2511.10902v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "OpenReview",
+        "type": "Dataset"
+      },
+      {
+        "text": "peer review simulation",
+        "type": "Task"
+      },
+      {
+        "text": "academic peer review",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "peer review simulation"
+      }
+    ]
+  },
+  {
+    "paper_id": "2511.08505v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "S-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "aggregative queries",
+        "type": "Task"
+      },
+      {
+        "text": "HOTELS",
+        "type": "Dataset"
+      },
+      {
+        "text": "WORLD CUP",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "S-RAG",
+        "relation": "USED_FOR",
+        "tail": "aggregative queries"
+      },
+      {
+        "head": "S-RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "HOTELS"
+      },
+      {
+        "head": "S-RAG",
+        "relation": "EVALUATED_ON",
+        "tail": "WORLD CUP"
+      },
+      {
+        "head": "S-RAG",
+        "relation": "IMPROVES",
+        "tail": "RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2511.04080v4",
+    "entities": [
+      {
+        "text": "GSE",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "G-SEO",
+        "type": "Method"
+      },
+      {
+        "text": "MRAG",
+        "type": "Method"
+      },
+      {
+        "text": "Caption Injection",
+        "type": "Method"
+      },
+      {
+        "text": "MRAMG",
+        "type": "Dataset"
+      },
+      {
+        "text": "G-EVAL",
+        "type": "Metric"
+      },
+      {
+        "text": "Generative Search",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GSE",
+        "relation": "USED_FOR",
+        "tail": "Generative Search"
+      },
+      {
+        "head": "Caption Injection",
+        "relation": "USED_FOR",
+        "tail": "Generative Search"
+      },
+      {
+        "head": "Caption Injection",
+        "relation": "EVALUATED_ON",
+        "tail": "MRAMG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2510.25816v1",
+    "entities": [
+      {
+        "text": "CLEAR",
+        "type": "Method"
+      },
+      {
+        "text": "semantic question answering",
+        "type": "Task"
+      },
+      {
+        "text": "F1",
+        "type": "Metric"
+      },
+      {
+        "text": "semantic similarity",
+        "type": "Metric"
+      },
+      {
+        "text": "win rate",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "CLEAR",
+        "relation": "USED_FOR",
+        "tail": "semantic question answering"
+      }
+    ]
+  },
+  {
+    "paper_id": "2510.24242v1",
+    "entities": [
+      {
+        "text": "Grace",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "remote sensing",
+        "type": "Task"
+      },
+      {
+        "text": "disaster monitoring",
+        "type": "Task"
+      },
+      {
+        "text": "average latency",
+        "type": "Metric"
+      },
+      {
+        "text": "inference accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "Grace",
+        "relation": "USED_FOR",
+        "tail": "remote sensing"
+      },
+      {
+        "head": "Grace",
+        "relation": "USED_FOR",
+        "tail": "disaster monitoring"
+      }
+    ]
+  },
+  {
+    "paper_id": "2510.22710v1",
+    "entities": [
+      {
+        "text": "RaCoT",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "RankRAG",
+        "type": "Method"
+      },
+      {
+        "text": "Self-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "PopQA",
+        "type": "Dataset"
+      },
+      {
+        "text": "TriviaQA-unfiltered",
+        "type": "Dataset"
+      },
+      {
+        "text": "latency",
+        "type": "Metric"
+      },
+      {
+        "text": "token overhead",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RaCoT",
+        "relation": "EVALUATED_ON",
+        "tail": "PopQA"
+      },
+      {
+        "head": "RaCoT",
+        "relation": "EVALUATED_ON",
+        "tail": "TriviaQA-unfiltered"
+      },
+      {
+        "head": "RaCoT",
+        "relation": "IMPROVES",
+        "tail": "RankRAG"
+      },
+      {
+        "head": "RaCoT",
+        "relation": "IMPROVES",
+        "tail": "Self-RAG"
+      }
+    ]
+  },
+  {
+    "paper_id": "2510.21656v1",
+    "entities": [
+      {
+        "text": "CMOMgen",
+        "type": "Method"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "Ontology matching",
+        "type": "Task"
+      },
+      {
+        "text": "F1-score",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "CMOMgen",
+        "relation": "USED_FOR",
+        "tail": "Ontology matching"
+      },
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "Ontology matching"
+      }
+    ]
+  },
+  {
+    "paper_id": "2510.19723v1",
+    "entities": [
+      {
+        "text": "LexGuide",
+        "type": "Method"
+      },
+      {
+        "text": "EUDial",
+        "type": "Dataset"
+      },
+      {
+        "text": "legal dialogue",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "LexGuide",
+        "relation": "USED_FOR",
+        "tail": "legal dialogue"
+      },
+      {
+        "head": "LexGuide",
+        "relation": "EVALUATED_ON",
+        "tail": "EUDial"
+      }
+    ]
+  },
+  {
+    "paper_id": "2510.17476v2",
+    "entities": [
+      {
+        "text": "MultiWikiHealthCare",
+        "type": "Dataset"
+      },
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "multilingual healthcare Q&A",
+        "type": "Task"
+      },
+      {
+        "text": "English Wikipedia",
+        "type": "Dataset"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "multilingual healthcare Q&A"
+      }
+    ]
+  },
+  {
+    "paper_id": "2510.15418v2",
+    "entities": [
+      {
+        "text": "MedGemma",
+        "type": "Method"
+      },
+      {
+        "text": "QLoRA",
+        "type": "Method"
+      },
+      {
+        "text": "Ragas",
+        "type": "Method"
+      },
+      {
+        "text": "generating high-fidelity captions",
+        "type": "Task"
+      },
+      {
+        "text": "classification accuracy",
+        "type": "Metric"
+      },
+      {
+        "text": "caption faithfulness",
+        "type": "Metric"
+      },
+      {
+        "text": "relevancy",
+        "type": "Metric"
+      },
+      {
+        "text": "correctness",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "MedGemma",
+        "relation": "USED_FOR",
+        "tail": "generating high-fidelity captions"
+      }
+    ]
+  },
+  {
+    "paper_id": "2510.14271v1",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "DEG-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "question answering",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "DEG-RAG",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      }
+    ]
+  },
+  {
+    "paper_id": "2510.10114v4",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "GraphRAG",
+        "type": "Method"
+      },
+      {
+        "text": "LinearRAG",
+        "type": "Method"
+      },
+      {
+        "text": "multi-hop reasoning",
+        "type": "Task"
+      }
+    ],
+    "relations": [
+      {
+        "head": "LinearRAG",
+        "relation": "USED_FOR",
+        "tail": "multi-hop reasoning"
+      }
+    ]
+  },
+  {
+    "paper_id": "2510.04392v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "PS-GRPO",
+        "type": "Method"
+      },
+      {
+        "text": "Con-RAG",
+        "type": "Method"
+      },
+      {
+        "text": "consistency",
+        "type": "Metric"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "paper_id": "2510.01600v2",
+    "entities": [
+      {
+        "text": "RAG",
+        "type": "Method"
+      },
+      {
+        "text": "question answering",
+        "type": "Task"
+      },
+      {
+        "text": "em",
+        "type": "Metric"
+      },
+      {
+        "text": "F1",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "RAG",
+        "relation": "USED_FOR",
+        "tail": "question answering"
+      }
+    ]
+  },
+  {
+    "paper_id": "2509.16584v2",
+    "entities": [
+      {
+        "text": "GPT-4o",
+        "type": "Method"
+      },
+      {
+        "text": "MedRaC",
+        "type": "Method"
+      },
+      {
+        "text": "medical calculations",
+        "type": "Task"
+      },
+      {
+        "text": "MedCalc-Bench",
+        "type": "Dataset"
+      },
+      {
+        "text": "accuracy",
+        "type": "Metric"
+      }
+    ],
+    "relations": [
+      {
+        "head": "GPT-4o",
+        "relation": "USED_FOR",
+        "tail": "medical calculations"
+      },
+      {
+        "head": "GPT-4o",
+        "relation": "EVALUATED_ON",
+        "tail": "MedCalc-Bench"
+      },
+      {
+        "head": "MedRaC",
+        "relation": "USED_FOR",
+        "tail": "medical calculations"
+      },
+      {
+        "head": "MedRaC",
+        "relation": "EVALUATED_ON",
+        "tail": "MedCalc-Bench"
       }
     ]
   }

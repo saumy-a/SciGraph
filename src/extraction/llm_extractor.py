@@ -6,6 +6,12 @@ Run from the repo root:
     python src/extraction/llm_extractor.py --n 3            # first 3 labeled abstracts
     python src/extraction/llm_extractor.py --all            # all 20 labeled abstracts
     python src/extraction/llm_extractor.py --source full --all
+    python src/extraction/llm_extractor.py --source full --sample 300   # year-balanced, recommended
+
+--sample N picks N papers in total, spread evenly over publication years. Papers already extracted
+(in the cache) are included for free and processed first; the rest are ordered so that ANY prefix is
+balanced across years. If the API quota runs out halfway, what you already have is still an even
+sample, not "everything from one month".
 
 Run the same command again later: papers already done come from the cache (zero API calls),
 and previously failed papers are retried.
@@ -29,7 +35,7 @@ import os
 import random
 import re
 import time
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 import pandas as pd
@@ -101,14 +107,21 @@ def parse_json(text: str) -> dict:
 
 
 # ---------- One paper ----------
-def extract_one(paper_id: str, abstract: str, max_attempts: int = 2) -> tuple[Extraction | None, str]:
-    """Returns (result, source) where source is 'cache', 'api' or 'failed'."""
+def make_cache_key(abstract: str) -> str:
+    """The key extract_one uses. Also lets us ask 'is this paper already done?' without an API call."""
     provider = os.getenv("LLM_PROVIDER", "gemini").lower()
     model = os.getenv("LLM_MODEL", "")
-    system, user = build_system_prompt(), build_user_prompt(abstract)
     effort = os.getenv("LLM_REASONING_EFFORT", "")
     model_key = f"{model}|effort={effort}" if effort else model   # unchanged key when unset: old cache stays valid
-    key = cache.make_key(provider, model_key, PROMPT_VERSION, system, user)
+    return cache.make_key(provider, model_key, PROMPT_VERSION,
+                          build_system_prompt(), build_user_prompt(abstract))
+
+
+def extract_one(paper_id: str, abstract: str, max_attempts: int = 2) -> tuple[Extraction | None, str]:
+    """Returns (result, source) where source is 'cache', 'api' or 'failed'."""
+    model = os.getenv("LLM_MODEL", "")
+    system, user = build_system_prompt(), build_user_prompt(abstract)
+    key = make_cache_key(abstract)
 
     for attempt in range(1, max_attempts + 1):
         cached = cache.get(key) if attempt == 1 else None   # on a retry, skip the cache
@@ -144,15 +157,53 @@ def load_items(source: str) -> list[tuple[str, str, str]]:
     return [(p["id"], p["title"], p["abstract"]) for p in papers]
 
 
+def balanced_selection(items: list[tuple[str, str, str]], n_total: int, seed: int = 42) -> list[tuple[str, str, str]]:
+    """Choose n_total papers spread evenly over publication years.
+
+    1. Papers already in the cache (already paid for) are always included, and come first.
+    2. Remaining slots are filled one at a time from whichever year currently has the FEWEST papers,
+       choosing randomly (fixed seed) inside that year.
+    Because of step 2, any prefix of the processing order is balanced across years.
+    """
+    year_of = {p["id"]: (p.get("published") or "unknown")[:4]
+               for p in json.loads(RAW.read_text(encoding="utf-8"))}
+    done, todo_by_year = [], defaultdict(list)
+    for item in items:
+        if cache.get(make_cache_key(item[2])) is not None:
+            done.append(item)
+        else:
+            todo_by_year[year_of.get(item[0], "unknown")].append(item)
+
+    rng = random.Random(seed)
+    for lst in todo_by_year.values():
+        rng.shuffle(lst)
+
+    counts = Counter(year_of.get(it[0], "unknown") for it in done)
+    new_order = []
+    while len(done) + len(new_order) < n_total and any(todo_by_year.values()):
+        year = min((y for y, lst in todo_by_year.items() if lst), key=lambda y: (counts[y], y))
+        new_order.append(todo_by_year[year].pop())
+        counts[year] += 1
+
+    log.info("Sample: %d already done (free) + %d new to extract", len(done), len(new_order))
+    log.info("Papers per year once complete: %s", dict(sorted(counts.items())))
+    return done + new_order
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--source", choices=["gold", "full"], default="gold")
     ap.add_argument("--n", type=int, default=3, help="number of papers (default 3)")
     ap.add_argument("--all", action="store_true", help="process every paper in the source")
+    ap.add_argument("--sample", type=int, help="year-balanced sample of N papers in total (needs --source full)")
     args = ap.parse_args()
 
     items = load_items(args.source)
-    if not args.all:
+    if args.sample:
+        if args.source != "full":
+            ap.error("--sample only works with --source full")
+        items = balanced_selection(items, args.sample)
+    elif not args.all:
         items = items[: args.n]
 
     results, failed, sources = [], [], Counter()

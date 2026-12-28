@@ -1,17 +1,37 @@
 year,name,papers,share
-2026,Clarifying SCIs,1,0.02
-2026,ESG KPI extraction,1,0.02
-2022,Event argument extraction,1,0.125
-2023,Generation-based QA,1,0.038461538461538464
-2022,ODQA,1,0.125
-2026,ODQA,1,0.02
-2023,QA,1,0.038461538461538464
+2023,QA,2,0.02564102564102564
+2024,QA,3,0.038461538461538464
+2025,QA,3,0.038461538461538464
 2026,QA,2,0.04
-2023,dialogue generation,2,0.07692307692307693
+2023,fact-checking,1,0.01282051282051282
+2024,fact-checking,2,0.02564102564102564
+2025,fact-checking,1,0.01282051282051282
+2023,hallucination detection,2,0.02564102564102564
+2024,hallucination detection,1,0.01282051282051282
+2023,information retrieval,2,0.02564102564102564
+2024,information retrieval,1,0.01282051282051282
+2025,information retrieval,1,0.01282051282051282
+2026,information retrieval,1,0.02
+2023,medical question answering,2,0.02564102564102564
+2024,medical question answering,1,0.01282051282051282
+2025,medical question answering,2,0.02564102564102564
+2024,multi-hop question answering,1,0.01282051282051282
+2025,multi-hop question answering,4,0.05128205128205128
+2026,multi-hop question answering,1,0.02
+2023,multi-hop reasoning,1,0.01282051282051282
+2024,multi-hop reasoning,1,0.01282051282051282
+2025,multi-hop reasoning,1,0.01282051282051282
+2022,open-domain question answering,1,0.125
+2023,open-domain question answering,1,0.01282051282051282
+2024,open-domain question answering,2,0.02564102564102564
+2025,open-domain question answering,1,0.01282051282051282
+2026,open-domain question answering,1,0.02
 2021,question answering,1,0.14285714285714285
-2023,question answering,1,0.038461538461538464
+2023,question answering,3,0.038461538461538464
+2024,question answering,3,0.038461538461538464
+2025,question answering,5,0.0641025641025641
 2026,question answering,2,0.04
-2023,retrieval-augmented generation,2,0.07692307692307693
+2023,retrieval-augmented generation,5,0.0641025641025641
+2024,retrieval-augmented generation,2,0.02564102564102564
+2025,retrieval-augmented generation,4,0.05128205128205128
 2026,retrieval-augmented generation,3,0.06
-2021,slot filling,2,0.2857142857142857
-2023,slot filling,1,0.038461538461538464

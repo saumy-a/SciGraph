@@ -1,11 +1,12 @@
 Papers collected : 3471
-Papers extracted : 92
-Missing          : 3379 (97.3%)
+Papers extracted : 300
+Missing          : 3171 (91.4%)
 
-Entities before cleaning: 478
-Entities after cleaning : 476
-Dropped by reason       : {'generic term': 2}
-Relations dropped (endpoint removed): 1
+Entities before cleaning: 1490
+Entities after cleaning : 1484
+Dropped by reason       : {'generic term': 6}
+Relations dropped (endpoint removed): 3
 
 Most frequently dropped entities (review: did we drop anything that is a real name?):
-     2  llms   [generic term]
+     4  llms   [generic term]
+     2  llm   [generic term]
