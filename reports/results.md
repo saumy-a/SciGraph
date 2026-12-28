@@ -71,3 +71,14 @@ Tested `python src/extraction/llm_extractor.py --n 3` (`data/processed/llm_test_
 
 - **Per-type gains in `v2`:** `Method` F1 `0.51 -> 0.87`, `Dataset` F1 `0.74 -> 0.91` (`1.00` recall), `Metric` F1 `0.32 -> 0.51`, `EVALUATED_ON` F1 `0.67 -> 0.97`, `USED_FOR` F1 `0.20 -> 0.37`.
 - **Decision:** Freeze `PROMPT_VERSION = "v2"` for the full dataset run (Day 10). Note that `v2` was tuned on the 20-abstract dev set; final unbiased numbers will come from the held-out `~100`-abstract evaluation set (Days 25–27).
+
+## Day 21: Cypher safety guard & NL2Cypher evaluation (`300`-paper graph)
+
+- **Safety guard tests (`pytest tests/ -v`):** `17 / 17` passed (`cypher_guard.py` blocks writes, procedure calls, comments, backticks, multi-statement queries; `neo4j_client.read()` enforces a read-only transaction as a second layer).
+- **20-question NL2Cypher test (`reports/nl2cypher_eval.csv`, `LLM_MIN_DELAY=7`):**
+  - **Ran without error:** `20 / 20` (`100%`)
+  - **Judged correct:** `19 / 20` (`95%`)
+- **Notable issues / edge cases:**
+  1. **Nested `paper_ids` on aggregation (Q19):** `collect(r.papers)` returns a list of lists rather than a flat list of IDs, so `paper_ids_from()` skips them and returns `0` supporting papers.
+  2. **Non-distinct count (Q14):** `count(p)` instead of `count(DISTINCT p)` could double-count if an entity name exists under multiple labels (though `'chatbot arena'` only exists as `Dataset`, so the count `1` was unaffected).
+  3. **Rate-limit sensitivity at default spacing:** With default `LLM_MIN_DELAY=2`, `6 / 20` questions failed with Groq `429` RPM errors; setting `LLM_MIN_DELAY=7` resolved all `6`.

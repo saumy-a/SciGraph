@@ -366,16 +366,16 @@ Update this as work progresses.
 
 - [x] Topic finalized: `Retrieval-Augmented Generation (RAG) in cs.CL, cs.IR, cs.AI, cs.LG`
 - [ ] Repo created and structured
-- [ ] Neo4j running (Docker/AuraDB)
+- [x] Neo4j running (Docker/AuraDB) (AuraDB instance `1a994cda` connected via `neo4j_client.py`)
 - [x] arXiv collection script working
 - [x] 2,000+ abstracts collected (3,471 abstracts in `data/raw/papers.json`)
 - [x] 20 abstracts hand-labeled (119 entities, 50 relations in `data/annotations/`)
 - [x] SciSpaCy baseline implemented (`v1: 0.09` typed / `0.14` span, `v2: 0.21` typed / `0.31` span on 20-abstract dev set; see `reports/results.md`)
 - [x] LLM extractor implemented (with caching) (`20/20` gold abstracts cached in `data/cache/llm/`, `0` failures)
-- [ ] Entity resolution implemented
-- [ ] Graph loaded into Neo4j
-- [ ] Analytics (PageRank, Louvain)
-- [ ] NL-to-Cypher interface
+- [x] Entity resolution implemented (`300` papers resolved -> `data/processed/extractions_resolved.json`)
+- [x] Graph loaded into Neo4j (`300` papers, `969` entity nodes, `624` relations)
+- [x] Analytics (PageRank, Louvain) (`reports/analytics_*.csv`, `trends_*.csv`)
+- [x] NL-to-Cypher interface (`20/20` ran, `19/20` judged correct; `17/17` guard tests pass)
 - [ ] 100 abstracts labeled
 - [ ] Evaluation complete (metrics table filled)
 - [ ] Streamlit dashboard complete
