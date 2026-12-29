@@ -1,6 +1,5 @@
 # Automated Knowledge Graph Construction from Research Papers using NLP and Large Language Models
 
-**Name:** [FILL]  **University / Course:** [FILL]  **Company / Mentor:** [FILL]
 **Internship period:** 01/12/2026 to 31/12/2026  **Repository:** https://github.com/saumy-a/SciGraph
 
 ---
