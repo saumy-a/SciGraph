@@ -7,9 +7,6 @@ knowledge graph, and lets you explore it visually or ask questions in plain Engl
 > Example question: *"Which methods were evaluated on Natural Questions?"* The answer comes back as a table of
 > methods with links to the supporting papers.
 
-**Live demo:** [FILL: link, or remove this line if not deployed]
-**Demo video:** [FILL: link]
-
 ![Dashboard screenshot](docs/screenshot.png)  <!-- [FILL: add a screenshot at docs/screenshot.png] -->
 
 ## What it does
