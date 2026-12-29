@@ -274,9 +274,9 @@ class Extraction(BaseModel):
 
 | Approach | Entity F1 | Relation F1 |
 |---|---|---|
-| SciSpaCy baseline | ? | ? |
-| LLM (structured output) | ? | ? |
-| LLM + entity resolution | ? | ? |
+| SciSpaCy baseline (v2, 40 held-out) | 0.25 | 0.01 |
+| LLM (structured output v2, 40 held-out) | 0.77 | 0.48 |
+| LLM + entity resolution (`--no-embed`, 300 papers) | 969 unique nodes | 624 relations |
 
 - Also report: error analysis (common failure cases), entity resolution quality, and NL-to-Cypher success rate on ~20 test questions.
 
@@ -377,9 +377,9 @@ Update this as work progresses.
 - [x] Analytics (PageRank, Louvain) (`reports/analytics_*.csv`, `trends_*.csv`)
 - [x] NL-to-Cypher interface (`20/20` ran, `19/20` judged correct; `17/17` guard tests pass)
 - [ ] 100 abstracts labeled
-- [ ] Evaluation complete (metrics table filled)
-- [ ] Streamlit dashboard complete
-- [ ] README and report written
+- [x] Evaluation complete (metrics table filled) (`20` dev + `40` held-out abstracts in `reports/eval_summary.csv`)
+- [x] Streamlit dashboard complete (`app/streamlit_app.py`)
+- [x] README and report written (`README.md`, `reports/report.md`, `reports/results.md`)
 - [ ] Demo video recorded
 - [ ] Final submission
 

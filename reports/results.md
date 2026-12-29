@@ -82,3 +82,16 @@ Tested `python src/extraction/llm_extractor.py --n 3` (`data/processed/llm_test_
   1. **Nested `paper_ids` on aggregation (Q19):** `collect(r.papers)` returns a list of lists rather than a flat list of IDs, so `paper_ids_from()` skips them and returns `0` supporting papers.
   2. **Non-distinct count (Q14):** `count(p)` instead of `count(DISTINCT p)` could double-count if an entity name exists under multiple labels (though `'chatbot arena'` only exists as `Dataset`, so the count `1` was unaffected).
   3. **Rate-limit sensitivity at default spacing:** With default `LLM_MIN_DELAY=2`, `6 / 20` questions failed with Groq `429` RPM errors; setting `LLM_MIN_DELAY=7` resolved all `6`.
+
+## Held-out evaluation & 300-paper graph summary
+
+| Approach | Split | Papers | Entity F1 (span) | Entity F1 (span + type) | Relation F1 |
+|---|---|---:|---:|---:|---:|
+| SciSpaCy v1 (naive) | held-out | 40 | 0.13 | 0.09 | 0.00 |
+| SciSpaCy v2 (name filter) | held-out | 40 | 0.30 | 0.25 | 0.01 |
+| LLM v2 (`openai/gpt-oss-120b`) | held-out | 40 | 0.77 | 0.77 | 0.48 |
+| LLM v2 (`openai/gpt-oss-120b`) | dev | 20 | 0.73 | 0.73 | 0.55 |
+
+- **Held-out per-type (`LLM v2`, `203` gold entities, `51` gold relations):** `Method: 0.85`, `Dataset: 0.83`, `Metric: 0.75`, `Task: 0.53`; `IMPROVES: 0.72`, `EVALUATED_ON: 0.55`, `USED_FOR: 0.36`.
+- **Cleaning & resolution (`300` papers, `--no-embed`):** `1,490 -> 1,484` cleaned entities (`6` generic `llm`/`llms` dropped), `1,483` after resolution (`436` Methods, `211` Tasks, `147` Datasets, `175` Metrics, `624` relations).
+- **Graph analytics (`reports/`):** Top PageRank entities are `Chatbot Arena` (`0.0184`, `17` incoming), `RAG` (`0.0107`, `20` incoming), and `question answering` (`0.0081`, `14` incoming). Louvain found communities led by RAG/QA (`95` nodes), LLM Arena benchmarks (`32` nodes), and hallucination/enterprise RAG (`29` nodes). Note: `--no-embed` was used for resolution to fit the timeline, so semantic-only paraphrases remain unmerged.

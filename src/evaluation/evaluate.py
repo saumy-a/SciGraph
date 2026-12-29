@@ -14,6 +14,7 @@ Gold papers that have no prediction (for example an LLM failure) count as "predi
 so failures lower recall instead of silently disappearing.
 """
 import argparse
+import csv
 import json
 import re
 from pathlib import Path
@@ -40,12 +41,27 @@ def main() -> None:
     ap.add_argument("--pred", required=True)
     ap.add_argument("--name", default=None)
     ap.add_argument("--per-paper", action="store_true", help="show the 5 weakest papers")
+    ap.add_argument("--split", choices=["all", "dev", "heldout"], default="all",
+                    help="dev = the first --dev-size papers (used while tuning the prompt); heldout = the rest")
+    ap.add_argument("--dev-size", type=int, default=20)
+    ap.add_argument("--save", action="store_true", help="append a summary row to reports/eval_summary.csv")
     args = ap.parse_args()
     name = args.name or Path(args.pred).stem
 
-    gold_ids = list(pd.read_csv(ANN / "to_label.csv")["paper_id"])
+    all_ids = list(pd.read_csv(ANN / "to_label.csv")["paper_id"])
     gold_e = pd.read_csv(ANN / "entities.csv", dtype=str).fillna("")
     gold_r = pd.read_csv(ANN / "relations.csv", dtype=str).fillna("")
+
+    # A paper counts as labeled once it has entity rows, or is listed in no_entities.txt
+    # (abstracts whose correct answer really is "nothing to extract").
+    empty_file = ANN / "no_entities.txt"
+    declared_empty = set(empty_file.read_text(encoding="utf-8").split()) if empty_file.exists() else set()
+    labeled = set(gold_e["paper_id"]) | declared_empty
+    dev_ids = set(all_ids[: args.dev_size])
+    gold_ids = [pid for pid in all_ids if pid in labeled
+                and (args.split == "all" or (args.split == "dev") == (pid in dev_ids))]
+    print(f"Split '{args.split}': evaluating on {len(gold_ids)} labeled papers "
+          f"({len(all_ids) - len(labeled & set(all_ids))} papers not labeled yet are ignored)")
     preds = {p["paper_id"]: p for p in json.loads(Path(args.pred).read_text(encoding="utf-8"))}
 
     missing = [pid for pid in gold_ids if pid not in preds]
@@ -99,6 +115,21 @@ def main() -> None:
     print("\nMarkdown row for reports/results.md:")
     print("| Approach | Entity F1 (span) | Entity F1 (span+type) | Relation F1 |")
     print(f"| {name} | {rows[0][1][2]:.2f} | {rows[1][1][2]:.2f} | {rows[2][1][2]:.2f} |")
+
+    if args.save:
+        out = Path("reports/eval_summary.csv")
+        out.parent.mkdir(exist_ok=True)
+        is_new = not out.exists()
+        (sp, sr, sf), (_, _, tf), (rp, rr, rf) = rows[0][1], rows[1][1], rows[2][1]
+        with open(out, "a", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            if is_new:
+                w.writerow(["approach", "split", "papers", "entity_span_precision", "entity_span_recall",
+                            "entity_span_f1", "entity_typed_f1", "relation_precision", "relation_recall",
+                            "relation_f1"])
+            w.writerow([name, args.split, len(gold_ids), f"{sp:.3f}", f"{sr:.3f}", f"{sf:.3f}",
+                        f"{tf:.3f}", f"{rp:.3f}", f"{rr:.3f}", f"{rf:.3f}"])
+        print(f"Appended a row to {out}")
 
     if args.per_paper:
         scored = []

@@ -118,3 +118,206 @@ paper_id,entity_text,entity_type
 2109.07263v2,retrieval-augmented generation,Method
 2109.07263v2,task-oriented dialogs,Task
 2109.07263v2,FloDial,Dataset
+2210.12777v4,Re$^3$Writer,Method
+2210.12777v4,ChatGPT,Method
+2210.12777v4,retrieval-augmented generation,Method
+2210.12777v4,generating patient discharge instructions,Task
+2210.12777v4,fluency,Metric
+2210.12777v4,faithfulness,Metric
+2210.12777v4,comprehensiveness,Metric
+2310.07793v5,GenTKG,Method
+2310.07793v5,retrieval-augmented generation,Method
+2310.07793v5,temporal relational forecasting,Task
+2310.07793v5,temporal knowledge forecasting,Task
+2406.17186v2,GPT-4o,Method
+2406.17186v2,CLERC,Dataset
+2406.17186v2,information retrieval,Task
+2406.17186v2,ROUGE,Metric
+2406.17186v2,recall@1000,Metric
+2512.12938v1,SPAR,Method
+2512.12938v1,RAG,Method
+2512.12938v1,accuracy,Metric
+2611.36349v1,KVFocus,Method
+2611.36349v1,RAG,Method
+2611.36349v1,Mistral,Method
+2611.36349v1,Qwen2.5,Method
+2611.36349v1,Qwen3,Method
+2611.36349v1,TTFT,Metric
+2109.03754v2,Retrieval Augmented Generation,Method
+2109.03754v2,salience detection,Task
+2109.03754v2,Shmoop,Dataset
+2202.01110v2,retrieval-augmented text generation,Method
+2202.01110v2,retrieval-augmented generation,Method
+2202.01110v2,dialogue response generation,Task
+2202.01110v2,machine translation,Task
+2312.13303v2,RealGen,Method
+2312.13303v2,retrieval augmented generation,Method
+2312.13303v2,traffic scenario generation,Task
+2406.11357v2,Refiner,Method
+2406.11357v2,RAG,Method
+2406.11357v2,single-hop and multi-hop QA,Task
+2406.11357v2,answer accuracy,Metric
+2510.22710v1,RaCoT,Method
+2510.22710v1,RAG,Method
+2510.22710v1,RankRAG,Method
+2510.22710v1,Self-RAG,Method
+2510.22710v1,PopQA,Dataset
+2510.22710v1,TriviaQA-unfiltered,Dataset
+2510.22710v1,latency,Metric
+2510.22710v1,token overhead,Metric
+2612.02668v1,RAG,Method
+2612.02668v1,generate assignments,Task
+2612.02668v1,hallucination rate,Metric
+2108.13934v2,slot filling,Task
+2108.13934v2,zero-shot slot filling,Task
+2108.13934v2,dense passage retrieval,Method
+2108.13934v2,retrieval augmented generation,Method
+2108.13934v2,T-REx,Dataset
+2108.13934v2,zsRE,Dataset
+2108.13934v2,KILT,Dataset
+2108.13934v2,TACRED,Dataset
+2207.03030v1,retrieval-augmented generation,Method
+2207.03030v1,FiD,Method
+2207.03030v1,knowledge-intensive tasks,Task
+2207.03030v1,KILT,Dataset
+2312.05934v3,unsupervised fine-tuning,Method
+2312.05934v3,RAG,Method
+2312.05934v3,knowledge-intensive tasks,Task
+2406.10149v2,BABILong,Dataset
+2406.10149v2,Retrieval-Augmented Generation,Method
+2406.10149v2,recurrent memory transformers,Method
+2406.10149v2,single-fact question answering,Task
+2406.10149v2,accuracy,Metric
+2602.22215v1,GYWI,Method
+2602.22215v1,RAG,Method
+2602.22215v1,GraphRAG,Method
+2602.22215v1,GPT-4o,Method
+2602.22215v1,DeepSeek-V3,Method
+2602.22215v1,Qwen3-8B,Method
+2602.22215v1,Gemini 2.5,Method
+2602.22215v1,scientific idea generation,Task
+2602.22215v1,novelty,Metric
+2602.22215v1,feasibility,Metric
+2602.22215v1,clarity,Metric
+2602.22215v1,relevance,Metric
+2602.22215v1,significance,Metric
+2602.22215v1,reliability,Metric
+2612.03679v1,LEAN,Method
+2612.03679v1,RAG,Method
+2612.03679v1,context compression,Task
+2612.03679v1,answer quality,Metric
+2612.03679v1,compression rate,Metric
+2612.03679v1,compression latency,Metric
+2210.02627v1,RAG,Method
+2210.02627v1,RAG-end2end,Method
+2210.02627v1,ODQA,Task
+2210.02627v1,domain adaptation,Task
+2307.04642v2,RAG,Method
+2307.04642v2,TRAQ,Method
+2307.04642v2,conformal prediction,Method
+2307.04642v2,Bayesian optimization,Method
+2307.04642v2,open-domain question answering,Task
+2307.04642v2,prediction set size,Metric
+2412.13988v1,RAG,Method
+2412.13988v1,QuestSecure,Method
+2412.13988v1,response accuracy,Metric
+2412.13988v1,operational efficiency,Metric
+2501.08208v2,ASTRID,Method
+2501.08208v2,RAG,Method
+2501.08208v2,clinical question answering,Task
+2501.08208v2,CR,Metric
+2501.08208v2,RA,Metric
+2501.08208v2,CF,Metric
+2501.08208v2,factual accuracy,Metric
+2612.01130v2,RAG,Method
+2612.01130v2,BM25,Method
+2612.01130v2,Qwen2.5-1.5B,Method
+2612.01130v2,Llama-3.2-1B,Method
+2612.01130v2,Phi-3 Mini Q4,Method
+2612.01130v2,AILA,Dataset
+2612.01130v2,structural usability rate,Metric
+2612.01130v2,citation-grounded response rate,Metric
+2612.01130v2,citation precision,Metric
+2612.01130v2,throughput,Metric
+2612.01130v2,time to first token,Metric
+2211.07067v1,R-GQA,Method
+2211.07067v1,JointEnc,Method
+2211.07067v1,Event argument extraction,Task
+2211.07067v1,few-shot learning,Task
+2305.01526v1,Huatuo-26M,Dataset
+2305.01526v1,RAG,Method
+2305.01526v1,medical Question Answering,Task
+2407.00731v2,ChatGPT,Method
+2407.00731v2,RAG,Method
+2407.00731v2,clinical NER,Task
+2407.00731v2,token-level NER,Task
+2509.14436v1,RAG,Method
+2509.14436v1,information-seeking and writing,Task
+2509.14436v1,task completion time,Metric
+2509.14436v1,information density,Metric
+2509.14436v1,information diversity,Metric
+2612.01288v1,CARVE,Method
+2612.01288v1,RAG,Method
+2612.01288v1,CacheBlend,Method
+2612.01288v1,F1,Metric
+2612.01288v1,TTFT,Metric
+2305.06983v2,FLARE,Method
+2305.06983v2,active retrieval augmented generation,Method
+2305.06983v2,generation of long texts,Task
+2407.15748v1,MoRSE,Method
+2407.15748v1,RAG,Method
+2407.15748v1,GPT-4,Method
+2407.15748v1,Mixtral 7x8,Method
+2407.15748v1,relevance,Metric
+2407.15748v1,correctness,Metric
+2509.25299v1,ID-RAG,Method
+2509.25299v1,GPT-4o,Method
+2509.25299v1,GPT-4o mini,Method
+2509.25299v1,persona coherence,Task
+2509.25299v1,identity recall,Metric
+2509.25299v1,simulation convergence time,Metric
+2612.01304v1,prompt engineering,Method
+2612.01304v1,retrieval-augmented generation,Method
+2612.01304v1,fine-tuning,Method
+2612.01304v1,automated generation of XR learning scenarios,Task
+2612.01304v1,semantic fidelity,Metric
+2612.01304v1,structural coherence,Metric
+2312.16262v2,adaptive in-context learning,Method
+2312.16262v2,retrieval augmented generation,Method
+2312.16262v2,personalized bundle generation,Task
+2312.16262v2,intent inference,Task
+2407.16833v2,RAG,Method
+2407.16833v2,Gemini-1.5,Method
+2407.16833v2,GPT-4,Method
+2407.16833v2,Self-Route,Method
+2407.16833v2,LC,Method
+2502.10497v2,RAG,Method
+2502.10497v2,LoRA,Method
+2502.10497v2,DoRA,Method
+2502.10497v2,accuracy,Metric
+2502.10497v2,relevance,Metric
+2502.10497v2,inference latency,Metric
+2612.02208v1,GovernRAG,Method
+2612.02208v1,RAG,Method
+2612.02208v1,task success,Metric
+2310.04963v3,Codellama,Method
+2310.04963v3,Deepseek Coder,Method
+2310.04963v3,GPT-3.5-Turbo,Method
+2310.04963v3,GPT-4-Turbo,Method
+2310.04963v3,RAG,Method
+2310.04963v3,Deepseek-Coder-33b-Instruct,Method
+2310.04963v3,code generation,Task
+2412.10543v3,RAG,Method
+2412.10543v3,METIS,Method
+2412.10543v3,generation latency,Metric
+2508.06915v2,QuiZSF,Method
+2508.06915v2,RAG,Method
+2508.06915v2,ChronoRAG Base,Method
+2508.06915v2,zero-shot forecasting,Task
+2612.02851v1,RAG,Method
+2612.02851v1,vector RAG,Method
+2612.02851v1,correctness,Metric
+2612.02851v1,context recall,Metric
+2612.02851v1,groundedness,Metric
+2309.17415v3,RAG,Method
+2309.17415v3,knowledge-intensive tasks,Task

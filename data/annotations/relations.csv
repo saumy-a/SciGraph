@@ -49,3 +49,54 @@ paper_id,head,relation,tail
 2611.41053v1,RAG,USED_FOR,ESG KPI extraction
 2109.07263v2,FloNet,USED_FOR,task-oriented dialogs
 2109.07263v2,retrieval-augmented generation,USED_FOR,task-oriented dialogs
+2210.12777v4,Re$^3$Writer,USED_FOR,generating patient discharge instructions
+2310.07793v5,GenTKG,USED_FOR,temporal relational forecasting
+2310.07793v5,GenTKG,USED_FOR,temporal knowledge forecasting
+2406.17186v2,GPT-4o,EVALUATED_ON,CLERC
+2202.01110v2,retrieval-augmented text generation,USED_FOR,dialogue response generation
+2202.01110v2,retrieval-augmented text generation,USED_FOR,machine translation
+2312.13303v2,RealGen,USED_FOR,traffic scenario generation
+2406.11357v2,Refiner,USED_FOR,single-hop and multi-hop QA
+2510.22710v1,RaCoT,EVALUATED_ON,PopQA
+2510.22710v1,RaCoT,EVALUATED_ON,TriviaQA-unfiltered
+2510.22710v1,RaCoT,IMPROVES,RankRAG
+2510.22710v1,RaCoT,IMPROVES,Self-RAG
+2612.02668v1,RAG,USED_FOR,generate assignments
+2108.13934v2,retrieval augmented generation,USED_FOR,zero-shot slot filling
+2108.13934v2,dense passage retrieval,USED_FOR,zero-shot slot filling
+2207.03030v1,FiD,EVALUATED_ON,KILT
+2207.03030v1,retrieval-augmented generation,USED_FOR,knowledge-intensive tasks
+2312.05934v3,RAG,IMPROVES,unsupervised fine-tuning
+2312.05934v3,RAG,USED_FOR,knowledge-intensive tasks
+2312.05934v3,unsupervised fine-tuning,USED_FOR,knowledge-intensive tasks
+2406.10149v2,Retrieval-Augmented Generation,EVALUATED_ON,BABILong
+2406.10149v2,Retrieval-Augmented Generation,USED_FOR,single-fact question answering
+2406.10149v2,recurrent memory transformers,EVALUATED_ON,BABILong
+2602.22215v1,GYWI,USED_FOR,scientific idea generation
+2612.03679v1,LEAN,USED_FOR,context compression
+2210.02627v1,RAG,USED_FOR,ODQA
+2210.02627v1,RAG-end2end,USED_FOR,ODQA
+2210.02627v1,RAG-end2end,USED_FOR,domain adaptation
+2210.02627v1,RAG-end2end,IMPROVES,RAG
+2307.04642v2,TRAQ,USED_FOR,open-domain question answering
+2501.08208v2,RAG,USED_FOR,clinical question answering
+2612.01130v2,Qwen2.5-1.5B,EVALUATED_ON,AILA
+2612.01130v2,Llama-3.2-1B,EVALUATED_ON,AILA
+2612.01130v2,Phi-3 Mini Q4,EVALUATED_ON,AILA
+2612.01130v2,BM25,EVALUATED_ON,AILA
+2211.07067v1,R-GQA,USED_FOR,Event argument extraction
+2407.00731v2,ChatGPT,USED_FOR,token-level NER
+2407.00731v2,RAG,USED_FOR,token-level NER
+2612.01288v1,CARVE,IMPROVES,CacheBlend
+2305.06983v2,FLARE,USED_FOR,generation of long texts
+2407.15748v1,MoRSE,IMPROVES,GPT-4
+2407.15748v1,MoRSE,IMPROVES,Mixtral 7x8
+2509.25299v1,ID-RAG,USED_FOR,persona coherence
+2612.01304v1,retrieval-augmented generation,USED_FOR,automated generation of XR learning scenarios
+2312.16262v2,retrieval augmented generation,USED_FOR,personalized bundle generation
+2407.16833v2,LC,IMPROVES,RAG
+2502.10497v2,DoRA,IMPROVES,LoRA
+2502.10497v2,DoRA,IMPROVES,RAG
+2310.04963v3,RAG,USED_FOR,code generation
+2508.06915v2,QuiZSF,USED_FOR,zero-shot forecasting
+2309.17415v3,RAG,USED_FOR,knowledge-intensive tasks

@@ -55,3 +55,10 @@
 2611.41053v1 | "a multi-layer completeness framework" has no proper name and was skipped as Method; its three named completeness metrics and "factual accuracy" were labeled as Metric.
 
 2109.07263v2 | Skipped (FloNet, EVALUATED_ON, FloDial): while "unseen flowcharts" in the experiments sentence likely refers to FloDial, FloDial is not explicitly named as the evaluation dataset in that sentence.
+
+2406.17186v2 | Paper frames "retrieval-augmented generation (RAG)" as a backbone task; omitted as Method here to stay consistent with explicit text.
+2512.12938v1 | "synthesized enterprise-scale file system containing a large corpus of biomedical literature" is unnamed, so no Dataset/EVALUATED_ON added.
+2611.36349v1 | "seven datasets" is unnamed, so no Dataset/EVALUATED_ON added.
+2109.03754v2 | "our salience detection model" has no proper name, so no EVALUATED_ON relation to Shmoop was added.
+2602.22215v1 | "GYWI significantly outperforms mainstream LLMs" uses generic phrase "mainstream LLMs", so no IMPROVES edges were added.
+2612.02851v1 | "DS3001 Foundations of Machine Learning" is a university course corpus used in the paper rather than a named benchmark dataset, so no Dataset entity was added.

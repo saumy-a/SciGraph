@@ -1,0 +1,20 @@
+# Everything needed to run the full pipeline locally (collection, extraction, resolution, evaluation, tests).
+# Install with:  pip install -r requirements-pipeline.txt
+-r requirements.txt
+
+arxiv
+pydantic
+rapidfuzz
+numpy
+networkx
+scikit-learn
+spacy
+scispacy
+pytest
+
+# Optional: only for the embedding stage of entity resolution (large download, pulls in PyTorch)
+# sentence-transformers
+
+# SciSpaCy model (installed separately, same link used during development):
+#   pip install https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_core_sci_md-0.5.4.tar.gz
+# Use Python 3.10 or 3.11; SciSpaCy is picky about newer versions.

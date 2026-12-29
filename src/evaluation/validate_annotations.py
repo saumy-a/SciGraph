@@ -26,23 +26,22 @@ errors, warnings = [], []
 # ---- Entity checks ----
 for i, r in ents.iterrows():
     row = f"entities.csv row {i + 2}"
-    pid, etype, etext = r["paper_id"], r["entity_type"], r["entity_text"]
-    if pid not in abstracts:
-        errors.append(f"{row}: unknown paper_id '{pid}'")
+    if r.paper_id not in abstracts:
+        errors.append(f"{row}: unknown paper_id '{r.paper_id}'")
         continue
-    if etype not in ENTITY_TYPES:
-        errors.append(f"{row}: invalid type '{etype}' (use {sorted(ENTITY_TYPES)})")
-    if not etext:
+    if r.entity_type not in ENTITY_TYPES:
+        errors.append(f"{row}: invalid type '{r.entity_type}' (use {sorted(ENTITY_TYPES)})")
+    if not r.entity_text:
         errors.append(f"{row}: empty entity_text")
-    elif etext not in abstracts[pid]:
-        if etext.lower() in abstracts[pid].lower():
-            warnings.append(f"{row}: '{etext}' matches only ignoring case; copy the exact text")
+    elif r.entity_text not in abstracts[r.paper_id]:
+        if r.entity_text.lower() in abstracts[r.paper_id].lower():
+            warnings.append(f"{row}: '{r.entity_text}' matches only ignoring case; copy the exact text")
         else:
-            errors.append(f"{row}: '{etext}' not found in the abstract")
+            errors.append(f"{row}: '{r.entity_text}' not found in the abstract")
 
 dups = ents[ents.duplicated(["paper_id", "entity_text"], keep=False)]
 for _, r in dups.drop_duplicates(["paper_id", "entity_text"]).iterrows():
-    warnings.append(f"duplicate entity '{r['entity_text']}' in {r['paper_id']}")
+    warnings.append(f"duplicate entity '{r.entity_text}' in {r.paper_id}")
 
 # ---- Relation checks ----
 entity_lookup = {(r.paper_id, r.entity_text) for r in ents.itertuples()}
@@ -55,28 +54,29 @@ expected = {
 
 for i, r in rels.iterrows():
     row = f"relations.csv row {i + 2}"
-    pid, rel, head, tail = r["paper_id"], r["relation"], r["head"], r["tail"]
-    if rel not in RELATION_TYPES:
-        errors.append(f"{row}: invalid relation '{rel}'")
+    if r.relation not in RELATION_TYPES:
+        errors.append(f"{row}: invalid relation '{r.relation}'")
         continue
-    for side, text in (("head", head), ("tail", tail)):
-        if (pid, text) not in entity_lookup:
-            errors.append(f"{row}: {side} '{text}' is not in entities.csv for {pid}")
-    h_type = entity_type_lookup.get((pid, head))
-    t_type = entity_type_lookup.get((pid, tail))
-    if h_type and t_type and (h_type, t_type) != expected[rel]:
+    for side, text in (("head", r["head"]), ("tail", r["tail"])):
+        if (r.paper_id, text) not in entity_lookup:
+            errors.append(f"{row}: {side} '{text}' is not in entities.csv for {r.paper_id}")
+    h_type = entity_type_lookup.get((r["paper_id"], r["head"]))
+    t_type = entity_type_lookup.get((r["paper_id"], r["tail"]))
+    if h_type and t_type and (h_type, t_type) != expected[r.relation]:
         errors.append(
-            f"{row}: {rel} should be {expected[rel][0]} -> {expected[rel][1]}, "
+            f"{row}: {r.relation} should be {expected[r.relation][0]} -> {expected[r.relation][1]}, "
             f"but got {h_type} -> {t_type}"
         )
 
 # ---- Coverage ----
-for pid in abstracts:
-    if pid not in set(ents.paper_id):
-        warnings.append(f"{pid}: no entities labeled yet")
+empty_file = ANN / "no_entities.txt"
+declared_empty = set(empty_file.read_text(encoding="utf-8").split()) if empty_file.exists() else set()
+labeled = (set(ents.paper_id) | declared_empty) & set(abstracts)
+unlabeled = [pid for pid in abstracts if pid not in labeled]
 
 # ---- Report ----
 print(f"Papers: {len(abstracts)} | Entities: {len(ents)} | Relations: {len(rels)}")
+print(f"Labeled: {len(labeled)} / {len(abstracts)} (still to label: {len(unlabeled)})")
 print("Entities by type:", ents.entity_type.value_counts().to_dict())
 print("Relations by type:", rels.relation.value_counts().to_dict())
 print(f"\n{len(errors)} errors, {len(warnings)} warnings\n")

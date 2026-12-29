@@ -1,0 +1,11 @@
+# Dashboard + deployment dependencies (this is the file Streamlit Community Cloud installs).
+# The streamlit / pyvis / plotly versions are the ones tested locally.
+streamlit==1.69.0
+pyvis==0.3.2
+plotly==7.3.0
+pandas
+neo4j
+python-dotenv
+certifi
+groq
+google-genai

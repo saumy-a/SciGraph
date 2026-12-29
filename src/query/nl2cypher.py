@@ -60,6 +60,8 @@ RULES
 5. Add ORDER BY when ranking, and LIMIT (at most 50).
 6. Give columns readable aliases.
 7. If the question cannot be answered from this schema, return {"cypher": "UNSUPPORTED"}.
+8. Count papers with count(DISTINCT p). To return supporting papers of a relationship, return r.papers itself,
+   never collect(r.papers).
 
 Reply with ONLY a JSON object: {"cypher": "<the query>"}
 
@@ -68,7 +70,7 @@ Question: Which methods were evaluated on Natural Questions?
 {"cypher": "MATCH (m:Method)-[r:EVALUATED_ON]->(d:Dataset) WHERE toLower(d.name) = 'natural questions' RETURN m.name AS method, r.count AS papers, r.papers AS paper_ids ORDER BY papers DESC LIMIT 25"}
 
 Question: Which datasets are mentioned in the most papers?
-{"cypher": "MATCH (p:Paper)-[:MENTIONS]->(d:Dataset) RETURN d.name AS dataset, count(p) AS papers ORDER BY papers DESC LIMIT 15"}
+{"cypher": "MATCH (p:Paper)-[:MENTIONS]->(d:Dataset) RETURN d.name AS dataset, count(DISTINCT p) AS papers ORDER BY papers DESC LIMIT 15"}
 
 Question: Which methods improve on BM25?
 {"cypher": "MATCH (m:Method)-[r:IMPROVES]->(b:Method) WHERE toLower(b.name) = 'bm25' RETURN m.name AS method, r.count AS papers, r.papers AS paper_ids ORDER BY papers DESC LIMIT 25"}
@@ -99,15 +101,20 @@ def generate(question: str, prev: str | None = None, error: str | None = None) -
     return parse_cypher(call_llm(SYSTEM_PROMPT, user))
 
 
+def _flatten_strings(value):
+    """Yield every string in a value that may be a string or a (nested) list of strings."""
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, list):
+        for item in value:
+            yield from _flatten_strings(item)
+
+
 def paper_ids_from(rows: list[dict]) -> list[str]:
     ids = []
     for r in rows:
         for key in ("paper_ids", "paper_id"):
-            v = r.get(key)
-            if isinstance(v, list):
-                ids += [x for x in v if isinstance(x, str)]
-            elif isinstance(v, str):
-                ids.append(v)
+            ids.extend(_flatten_strings(r.get(key)))   # handles collect(r.papers) -> list of lists
     return list(dict.fromkeys(ids))[:MAX_PAPERS]       # unique, keep order
 
 
